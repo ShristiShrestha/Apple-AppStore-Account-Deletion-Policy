@@ -1,0 +1,970 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+%Template version as of 6/27/2024
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+
+\usepackage{tabularx}
+%\usepackage{cite}
+%\usepackage{amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{multicol}
+\usepackage{pgfplots}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{makecell}
+\usepackage{framed}
+\usepackage{listings}
+\usepackage{array}
+\usepackage{lineno}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{framed}
+\usepackage{enumitem}
+\usepackage{pgf-pie}
+\usetikzlibrary{patterns}
+\usetikzlibrary{pgfplots.statistics}
+\usepackage{csquotes}
+\usepackage{relsize}
+\usepackage{float}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usetikzlibrary{arrows}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usetikzlibrary{positioning, arrows.meta}
+\usepackage{textcase}
+%\usepackage[table]{xcolor}
+%\usepackage{pgfplots}
+\usepackage[skins]{tcolorbox}
+%\pgfplotsset{compat=1.8}
+%\usepgfplotslibrary{statistics}
+%\usepackage{graphicx}
+%\usepackage{adjustbox}
+%\tcbuselibrary{skins}
+\usepackage{venndiagram}
+\usepackage{adjustbox}
+\usepackage{MnSymbol,bbding,pifont}
+%\usepackage{soul}  % For \sethlcolor
+%\usepackage{setspace}
+%\renewcommand{\baselinestretch}{1.0}
+\usepackage{amsmath,soul}
+\usepackage{soulpos}
+\usepackage{csvsimple}
+\usepackage{booktabs}
+\usepackage[normalem]{ulem} % for underlining text
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\title{``Let Me Delete My Account" - A Study of the Apple's Account Deletion Feature Requirement \\
+%{\footnotesize \textsuperscript{*}Note: Sub-titles are not captured for https://ieeexplore.ieee.org  and
+%should not be used}
+%\thanks{Identify applicable funding agency here. If none, delete this.}
+}
+
+%1\textsuperscript{st} removed from name
+
+\author{\IEEEauthorblockN{Shristi Shrestha}
+\IEEEauthorblockA{\textit{Department of Electrical and Computer Engineering} \\
+%\textit{Louisiana State University}\\
+%City, Country \\
+sshre35@lsu.edu}
+\and
+\IEEEauthorblockN{Anas Mahmoud}
+\IEEEauthorblockA{\textit{Department of Electrical and Computer Engineering} \\
+%\textit{Louisiana State University}\\
+%City, Country \\
+amahmo4@lsu.edu
+}
+}
+
+	\newcommand{\emptycircle}{\tikz{\draw (0,0) circle (0.4em);}}
+
+% (0,0) -- (90:0.3em) arc => start from (0,0), draw a vertical 90 arc (00:00 clock)
+% (90:-90:0.3em) -- cycle => continue the vertical arc and go 90 clockwise (-ve, 3:00)
+\newcommand{\quartercircle}{\tikz{\draw (0,0) circle (0.4em); \fill[black] (0,0) -- (0:0.4em) arc (0:90:0.4em) -- cycle;}}
+
+% (0,0) -- (90:0.3em) arc => start from (0,0), draw a vertical 90 arc (00:00 clock)
+% (90:-90:0.3em) -- cycle => continue the vertical arc and go 90 clockwise (-ve, 6:00)
+\newcommand{\halfcircle}{\tikz{\draw (0,0) circle (0.4em); \fill[black] (0,0) -- (90:0.4em) arc (90:-90:0.4em) -- cycle;}}
+
+% (0,0) -- (90:0.3em) arc => start from (0,0), draw a vertical 90 arc (00:00 clock)
+% (90:-180:0.3em) -- (0,0) => continue the vertical arc and go 180 clockwise (-ve, 9:00)
+\newcommand{\threequartercircle}{\tikz{\draw (0,0) circle (0.4em); \fill[black] (0,0) -- (90:0.4em) arc (90:-180:0.4em) -- (0,0);}}
+
+\newcommand{\fullcircle}{\tikz{\fill[black] (0,0) circle (0.4em);}}
+
+\newcommand{\leftborderbox}[1]{
+	\begin{tcolorbox}[colback=gray!10,colframe=black,
+		%width=0.5\textwidth,
+		left=5pt,
+		top=5pt,
+		%bottom=0pt,
+		before upper=\strut,
+		enhanced, frame hidden, borderline west = {1.25pt}{0pt}{black!85}]
+		\linespread{0.9}\selectfont % lineheight /line spacing
+		{#1}
+	\end{tcolorbox}
+}
+
+\newcommand{\allborderbox}[1]{
+	\begin{tcolorbox}[colback=gray!10,colframe=gray!10!black,
+		borderline = {0.55pt}{1pt}{black!90},
+		%colback=gray!5,colframe=gray!40!black,
+		%width=0.45\textwidth,
+		%borderline west = {1.25pt}{0pt}{black!50},
+		left=7pt,
+		top=4pt,
+		%bottom=0pt,
+		before upper=\strut,
+		enhanced, frame hidden]
+		{#1}
+	\end{tcolorbox}
+}
+
+\maketitle
+
+\begin{abstract}
+On June 30, 2022, Apple enforced a new developer policy requiring applications (apps) in the App Store that support account creation must also support user-initiated account deletion within the app. According to Apple, the new policy intends to give end-users more control of the data they share with their apps. However, the impact of such policy on the state of practice is yet to be assessed. To bridge this gap, in this paper, we investigate the impact of enforcing the account deletion policy on app interface design in the mobile app market. We aim to measure the policy's adherence level across application domains, identify different design patterns of account deletion, and provide guidelines and best practices for app developers. Our analysis uses a dataset of 50 apps sampled from 10 app store categories. Our results show that various design patterns are used to implement the account deletion feature. Dark patterns are present in most apps, violating Apple's guidelines for accessibility and transparency. Based on our findings, we suggest several strategies and measures to enforce the policy better and help app developers comply with minimum overhead.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Account deletion, Mobile Applications, Privacy, Software Design, Dark Patterns.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The proliferation of mobile applications (app) over the past decade has imposed unprecedented challenges on end-users privacy. App developers frequently deploy extreme privacy-invading tactics to collect users’ data. App users, on the other hand, hardly take any sufficient measures to protect their information~\cite{}. This phenomenon is commonly known as the privacy paradox, or the discrepancy between people’s privacy attitudes and their actual behaviors. In particular, due to a plethora of cognitive biases, individuals are unlikely to act rationally when facing privacy-sensitive decisions, even when they perceive the risks to their privacy to be significant~\cite{}.
+
+App stores enforce various measures and policies to protect app users’ privacy. Submitted apps undergo rigorous
+reviews to ensure that they meet app stores’ standards for security, privacy, and overall quality. In addition, app stores demand all published apps to provide and maintain a privacy policy in which their data collection practices are clearly described~\cite{}. To further increase user awareness, app stores have recently rolled out privacy labels ~\cite{}, a form of discrete descriptors that are intended to provide app consumers with glance-able summaries of the types of user’s data their apps collect~\cite{}. Despite these measures, malicious and privacy-invasive apps commonly find their way to app store listings~\cite{}.
+
+As a part of their continuous effort to protect users’ privacy, in June 30, 2022, Apple enforced a new developer policy requiring all apps that include account creation features to also provide features for account deletion. Apple define deleting an account as “removes the account from the developer’s records, along with any data associated with the account that the developer isn’t legally required to maintain.” The intention is to provide app users with full control of their information and their data footprint. Apple defines a set of guidelines to integrate account deletion in apps. These guidelines emphasize the transparency and accessibility of the feature. Developers must adhere to these guidelines to avoid rejection and prevent delays in the review process.
+
+Account deletion has been studied in recent literature~\cite{}. Existing work aims to uncover the design patterns and developer perception of account deletion in privacy-sensitive application domains, particularly social media. However, the impact of Apple’s new policy on the state of practice has yet to be investigated. To bridge this gap, in this paper, we aim to measure the impact of enforcing such policy on the state of practice and policy in the mobile app market. Our objectives are to assess the level of adherence to the policy and the integration guidelines across different application domains, identify the design patterns used to implement the deletion feature, and suggest best practices for integration. To conduct our analysis, we manually examine the account deletion features of 50 different apps sampled from 10 categories of app stores. In addition, we conduct a survey with 14 app developers to gain insights into their perception of the policy and their impact on their workflow and app design decisions. In particular, this paper makes the following contributions:
+
+\begin{itemize}
+	\item {We categorize the main patterns used in account deletion and identify dark patterns}
+	\item {We shed light on the current state of practice when it comes to account deletion}
+	\item {We propose several guidelines to help current and future app developer comply with the policy}
+\end{itemize}
+
+The remainder of the paper is structured as follows. Section~\ref{sec:mot_rqs} provides background information and our research questions. Section~\ref{sec:data_analysis} describes our data and qualitative analysis. Section~\ref{sec:findings} presents our results. Section~\ref{sec:discussion} discusses the implications of our main findings. Section~\ref{sec:threats} addresses potential threats to our study. Section~\ref{sec:conclusion} concludes the paper. 
+
+\section{Motivation and Research Questions}
+\label{sec:mot_rqs}
+Existing studies on account deletion implementation reveal dark patterns, such as hidden deletion and zombie accounts, which created a barrier to execute among users. Since the Apple's new requirement of account deletion feature in mobile apps, there is a gap in literature that addresses how the requirement impacted existing apps on the app store. We bridge this gap by conducting a qualitative analysis of the deletion feature on apps from the app store. To guide our study, we formulate the following research questions:
+
+\begin{itemize}
+	\item \textbf{RQ1:~Do apps comply with the App Store account deletion feature requirement policy?~}{Under this research question, we seek to assess the level of compliance with the Apple's policy. Our goal is to examine the current state of practice and assess whether it is possible to be approved without providing an actual account deletion feature.}
+	
+	%BEFORE: How accessible is the account deletion feature to end users?
+	\item \textbf{RQ2:~To what extent apps follow the App Store design guidelines on account deletion feature?~}{According to Apple, the process for initiating and confirming deletion should be straightforward and transparent. To examine the level of adherence to these standards, we examine the usability of the feature from an end-user perspective.}
+	
+	\item \textbf{RQ3:~Do the privacy policies of apps reflect the account deletion policy?~}{Under this research question, we seek to identify how account deletion is addressed in apps’ privacy policies. Our objective is to study the influence of the Apple's policy on on apps in exercising users' privacy choices.}
+	
+	\item \textbf{\hl{RQ4:~How do app developers perceive the account deletion policy?~}}\hl{To answer this question, we conduct an interview with mobile app developers. Our goal is to understand different strategies that developers employ to comply with the policy.}
+\end{itemize}
+
+\section{Data and Approach}
+\label{sec:data_analysis}
+In this section, we describe our data, outline our analysis approach, and discuss evaluation protocol.  
+
+\subsection{Data}
+\label{subsec:data}
+Our data collection tool place in July of 2024. We examined the top ten categories from the "Most Popular Apple Appstore Categories in 2023," published by Business of Apps ~\footnote{https://www.businessofapps.com/data/app-stores/}. Of the 13 most popular categories, we included ten apps from ten categories except from Games, Utilities, and Finance. Gaming apps are intentionally disregarded to focus on apps that impact daily productivity, well-being, and social interactions. Utility apps are discarded, as we found most apps offering services like Virtual Private Networks (VPNs) which also incorporated a pay-to-use service model on entry. Finance apps are excluded, as we found most apps asking for sensitive personal information, such as Social Security Number (SSN) and/or a user's driver license. 
+
+We selected five apps in each category. To diversify our app selection, we handpicked apps ranking 1st, 20th, 40th, 60th, and 80th in their respective categories.  The goal is to capture apps from a wide range of success levels. Table~\ref{Tab:apps_summary} summarizes our app dataset. The average rating of apps in each category is above four stars, and the total number of user reviews ranges from hundreds to millions. Except for the LifeStyle and the Food \& Drinks, apps in other categories are not chosen exactly from the predefined ranks. Instead, selected apps differ 1-3 steps above/below the intended rank. For instance, under the Productivity category, {Grammarly} app (38th) is chosen instead of {Arvin Logo} (39th), {WireVPN} (40th), and {VPN Bucks} (41st) apps. The reasons for such exclusions are summarized below:
+
+\begin{itemize}
+	\item {no account creation process}
+	\item {a lack of freemium model on app entry}
+	\item {a requirement of sensitive data (e.g. SSN)}
+	\item {services intended for specific devices, such as TV, Auto}
+\end{itemize}
+
+\begin{table}[th]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{A summary of our apps dataset.}
+	\smallskip 
+	\begin{tabular}{l c c c}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{Category} & \textbf{App Ranks} & \textbf{Avg. Rating} & \textbf{Reviews Range} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		
+		LifeStyle & 1,20,40,60,80 & 4.62 & 62.6K - 5M \\
+		\rowcolor{gray!10} Social Networking & 1,20,40,60,81 & 4.54 & 19.4K - 1M \\
+		
+		Productivity & 1,20,38,60,81 & 4.74 & 22K - 2.1M \\
+		\rowcolor{gray!10}Business & 1,22,40,59,80 & 4.80 & 522 - 3M \\
+		
+		Education & 1,20,40,59,80 & 4.74 & 122K - 3.1M \\
+		\rowcolor{gray!10}Health & 1,22,39,62,80 & 4.68 & 485 - 229K \\
+		
+		Entertainment & 1,20,40,59,80 & 4.82 & 21.8K - 17.1M \\
+		\rowcolor{gray!10}Travel & 1,20,40,59,80 & 4.74 & 283K - 1.5M \\
+		
+		Shopping & 1,20,40,61,80 & 4.76 & 172K - 5.3M \\
+		\rowcolor{gray!10}Food \& Drinks & 1,20,40,60,80 & 4.82 & 16.9K - 4.5M \\ 
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:apps_summary}
+\end{table}
+
+\subsection{Approach}
+\label{subsec:approach}
+To conduct our analysis, two judges are tasked with reviewing each app manually, collect screenshots, and log their experiences. All judges hold professional degrees in software development and have an average of 3 years in mobile app design and development. A meeting is held initially to draft an evaluation framework as judges examine each app independently. In the meeting, each judge installs three random apps of their choice, sets up an account, and explores the app for at least 2-3 minutes. Then, judges navigate to the account delete feature and log their experiences. Drawing from Apple's~\footnote{https://developer.apple.com/support/offering-account-deletion-in-your-app/} guidelines for deletion feature and findings of our initial meeting, we \st{established five evaluation factors, each} \hl{assess the deletion feature on four aspects} described as follows:
+
+\begin{itemize}
+	% discovery to completion interactions, intermediate steps, deletion mechanisms
+	\item \textbf{Compliance:~}{Hosting a feature that initiates account deletion is not enough, as users could be re-directed away from the app during the process. To enable appropriate user experience, Apple suggests to provide the feature within the app. From Apple's guidelines, we identified two factors to examine compliance: completion mechanisms and intermediate steps required to complete the process. Depending on apps, adding a link to app website or asking users to call customer support is allowed. Table~\ref{Tab:eval_code_intermediate_steps} summarizes three intermediate steps identified in our initial deletion experiment.}
+	
+	\item \textbf{Discoverability:~}{Ideally, account deletion should be provided under account or settings~\cite{}. Feature discoverability can be quantified in terms of distance of the feature from an app's entry location. In apps, we proxy distance as the number of interactions taken to find the intended feature. An interaction is a screen tab, a button click, a scroll, or an input. Another aspect of discoverability is a user's ability to predict the feature location without actually navigating to it. We assess feature location intuition by analyzing the interfaces that eclipse the feature from the direct view.}
+
+	\item \textbf{Informativeness:~}{Apple recommends information, such as time to completion, ways to unsubscribe services and deletion updates for manual deletion, be presented to users. Liu et al. also reported that users expect to know what happens to their account data and services, including the time to delete the account~\cite{Liu22}. \st{Use of dedicated resources documenting the deletion related information easily accessible to users}. Murillo et al. recommended other topics including backend, backup and anonymization, ~\cite{Murillo18}, to \hl{be included in the deletion related resources to} aid \hl{users} in data deletion related decision-making processes. Table~\ref{Tab:eval_code_info_to_users} presents nine kinds of information identified in our initial meeting \st{and}~\hl{that} are useful for account deletion decisions.}
+	
+	\item \textbf{Design Patterns:~}{In the context of privacy, design patterns are reusable solutions for commonly occurring problems in software engineering and describe how a privacy-preserving feature can be implemented~\cite{Bosch16}. As a part of our usability study, we seek to identify design patterns adopted for account deletion after the Apple's policy enforcement. Within these patterns, we also look for potential traces of account deletion dark patterns. A dark pattern is an interface a design tactic where a feature is intentionally engineered to compromise users privacy or prevent them from having full control over their data~\cite{}. An account deletion dark pattern is an interface element that deliberately makes the account deletion options inaccessible, thus unnecessarily raising the barrier to account deletion~\cite{Bosch16}.}
+\end{itemize}
+
+\begin{table}[h]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{Intermediate steps involved in account deletion identified in our initial app analysis. Apple allows including these steps to prevent accidental deletion.}
+	\smallskip 
+	\begin{tabular}{c l l}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{ID} & \textbf{Steps} & \textbf{Description} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		O1 & Confirm Action & to verify user's intent to delete their account \\
+		\rowcolor{gray!10} O2 & Gather Reasons  & to understand users' choice to leave the app \\
+		O3 & Verify Account & to allow only "right" users delete "right" accounts \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:eval_code_intermediate_steps}
+\end{table}
+
+\begin{table}[h]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{Nine types of information apps presented to users during account deletion as identified in our initial app analysis.}
+	\smallskip 
+	\begin{tabular}{c p{0.08\textwidth} p{0.32\textwidth}}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{ID} & \textbf{Type} & \textbf{Description} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		I1 & Instructions & include intermediate steps informing users beforehand (or during) account deletion \\
+		\rowcolor{gray!10} I2 & Precautions & are task recommendations, such as transfer balances and cancel subscriptions, to be handled before account deletion \\
+		I3 &  Consequences & include information of data and services that will be lost after account termination \\
+		\rowcolor{gray!10} I4 & Completion time & is the time period during which apps completely remove accounts (and their data) from the platform and their (servers) \\
+		I5 & Undo Period & is a grace duration during which users can revoke their account deletion requests \\
+		\rowcolor{gray!10} I8 & Undo Choices & are methods to re-gain access to user accounts that are either pending (for deletion) or completely removed \\
+		I6 & Notifications & are ways developers communicate deletion status updates to the user \\
+		\rowcolor{gray!10} I7 & Alternatives & are options users can use to disengage with the app rather than deleting their accounts \\
+		I9 & More Info & are additional resources such as Help pages for users who are interested  account deletion details \\		
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:eval_code_info_to_users}
+\end{table}
+
+\st{Four}~\hl{For} our detailed analysis, judges examine each app on their iPhone 13 (17.5.1 iOS version) phones. Starting from the home screen (entry), judges look for the account deletion feature by searching texts like "delete account" under the Account and the Settings pages. If needed, resources beyond the app are also explored, such as Frequently Asked Questions (FAQs), Customer Support Chat, and privacy policies. Screens within apps are captured and stored in their respective app folder. All screenshots are provided in our supplemental data. Each judge conduct their analysis separately covering \st{five dimensions}~\hl{four aspects} as described before. A second meeting is held to discuss the main findings. A detailed list of evaluation metrics is provided in our supplemental data, that each judge use to code their findings.
+
+\section{Findings}
+\label{sec:findings}
+In general, we found most apps in our data allowing users to initiate account deletion, which indicates compliance with the Apple's \hl{feature} requirement. However, we found several violations of Apple's design guidelines provided to enhance transparency and user experience. In what follows, we present our findings:
+
+%previous title: Compliance with the Apple's Policy
+\subsection{Compliance with the Feature Requirement}
+\label{subsec:rq_1_findings}
+We found that most apps host the account deletion \st{functionality} \hl{feature} in the mobile \st{version}\hl{platforms}, however, the functionality may not be fully supported within the app~\hl{environment}. Table~\ref{Tab:feature_support_reasons} presents five apps that support the deletion feature in app, but failed in execution.~\hl{Of them,} Two apps do not support the feature at all. We faced various issues in the remaining three apps which resulted in \st{complete}~\hl{failed} deletion attempts. For example, in the Kohl's app, the button to send the deletion request is hidden at the bottom of the page which could not be reached despite scrolling the page multiple times. In the Spirit Airlines app, account deletion is only allowed for users residing in six specified states. This condition was unknown to our judges prior to evaluation and there is no option to provide ``other" state. Consequently, our deletion request was denied from the app developers.
+
+\begin{table}[ht]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{Five apps that exhibit issues with task completion after the feature is discovered in the app. The empty circle icon indicates the feature is not supported in the mobile app. The half circle icon indicates the feature is partly supported.}
+	\smallskip 
+	\begin{tabular}{l c p{0.25\textwidth}}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{App} & \textbf{Supported} & \textbf{Reasons} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		AARP & \halfcircle & requires users to call the customer support (phone number is provided) \\
+		\rowcolor{gray!10} \parbox{1.5cm}{Square Point\\ Of Sale} & \emptycircle & leads to the app's privacy policy page, only supported in web version \\
+		Spirit Airlines & \halfcircle & deletion only for residents in six states \\
+		\rowcolor{gray!10} Kohl's & \halfcircle & confirmation button is unreachable due to UI issue \\
+		Olive Garden  & \emptycircle & leads to the app's privacy policy page, only supported in web version \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}			
+	\end{tabular}
+	\label{Tab:feature_support_reasons}
+\end{table}
+
+% NOTE: these come under different deletion design mechanisms (we grouped these into five categories)
+Table~\ref{Tab:deletion_mechanisms} presents nine apps that employ various account deletion mechanisms. As a result, users are required to perform different activities to achieve the deletion goal like re-authenticate, switch to default browser, open up email, and send/reply an email. Of them, six apps switch users to other apps on the phone. Apple explicitly state that the feature be integrated within the mobile app to ensure quality user experience. Four apps link to device's default browser apps from an email to either confirm the user action or submit a deletion request via a privacy form. One app, Cold Stone, opens up a default mail app with a deletion email template. The Fetch app, on the other hand, requires sending a deletion request via a privacy form, as well as, sending a reply to the developer's email to confirm the previous deletion request. 
+
+\begin{table*}[ht]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{[REMOVE THIS] Nine apps with different design mechanisms used for account deletion. Acronyms stand for Send Email (SE), Email Confirmation (EC), Reply Developer's Email (RE), Privacy Form (PF), links to Privacy Policy (PP), Call Support (CS), Browser View (BV), and Switch Apps (SA).}
+	\smallskip 
+	\begin{tabular}{l c c c c c c c c l}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		
+		\textbf{App} & \textbf{SE} & \textbf{EC} & \textbf{RE} & \textbf{PF} & \textbf{PP} & \textbf{CS} & \textbf{BV} & \textbf{SA} & \textbf{Explanation} \\
+		
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		Pinterest & & $\checkmark$ & & & & & $\checkmark$ & $\checkmark$ & a confirmation email, link opens in the device's default browser app \\
+		\rowcolor{gray!10} Grammarly & & & & & & & $\checkmark$ &  & a browser view is loaded within the app and asks users to re-login \\
+		Duolingo & & $\checkmark$ & & & & & $\checkmark$ & $\checkmark$ & confirmation email, link opens in the device's default browser app \\
+		\rowcolor{gray!10} Patreon & & & & $\checkmark$ & & & & & a privacy form is loaded in a browser view within the app \\
+		Cinemark & & $\checkmark$ & & & & & $\checkmark$ & $\checkmark$ & a confirmation email, link opens in the device's default browser app \\
+		\rowcolor{gray!10} Fetch & & & & $\checkmark$ & & & & & a privacy form is loaded in a browser view within the app \\
+		\rowcolor{gray!10} & & $\checkmark$ & & & & & & $\checkmark$ & also requires sending a reply to the developer's email \\
+		Slice Pizza & & & & & & & $\checkmark$ & & a privacy form is loaded in a browser view within app \\
+		\rowcolor{gray!10} Spirit Airlines & & & & & & & $\checkmark$ & $\checkmark$ & a privacy form is loaded in the device's default browser app \\
+		Cold Stone & $\checkmark$ & & & & & & & $\checkmark$ & automatically switches to the device's mail app with a deletion email template \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}			
+	\end{tabular}
+	\label{Tab:deletion_mechanisms}
+\end{table*}
+
+\leftborderbox{All apps host a feature to initiate account deletion, however, most apps fail to comply with the complete integration of the feature within the mobile environment. In five apps, account deletion failed due to incomplete feature and inaccessibility issues. \st{In nine app, we identified several forms of account deletion mechanisms that also violate the compliance requirement by requiring users to switch to external apps on the phone}.}
+
+\subsection{Feature Discoverability}
+Figure~\ref{Fig:feature_discovery_interactions} presents the distribution of number of interactions required to reach the account deletion feature. Interaction includes clicks, page scrolls and both.~\st{50\% of our apps}~\hl{Out of 50 apps, 25} need 2-3 clicks to locate the feature. Also, 58\% require scrolling at least once, and 12\% in more than one locations within the app. Based on overall interactions, three apps (Fashion Nova, Opal ScreenTime, and TikTok) host the feature at the farthest locations requiring 7, 6, and 6 interactions respectively. Two apps (Imprint Learn and Cold Stone) have the feature at the nearest locations, only requiring one click. 
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.37\textwidth, trim=0 15 0 10, clip]{pdfs/discovery-interactions-boxplots.pdf}
+	\caption{An overview of the user interactions required in our apps to locate account deletion feature. Interactions include the number of clicks, the number of scrolls in a screen, and the combination of both (total).}
+	\label{Fig:feature_discovery_interactions}
+\end{figure}
+
+Different nomenclatures are used to denote account deletion feature in our apps~(Table~\ref{Tab:deletion_feature_names}). "Delete Account" is the most repeated \st{norm}~\hl{term}. Seven apps use slightly different variant terms such as "close account," "delete data and account," and "request account deletion." Four apps use terms like "deactivate account," "delete my workspace," and "deactivate or delete profile," which operationally differ from permanently terminating user accounts (and their data). Although deleting an account closes the user's access to app services, what happens to data related to account and user activity is unknown to many users~\cite{Schaffner22}. \hl{By using confusing terms, apps can further mislead users into reinforcing their belief systems regarding account deletion.}
+
+\begin{table}[ht]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.22}
+	\caption{A summary of nomenclatures used to denote account deletion in our apps with the respective numbers of supporting apps.}
+	\smallskip 
+	\begin{tabular}{l c}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{Feature Name} & \textbf{Total Apps} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		delete account & 40 \\
+		close account & 3 \\
+		delete data and account	& 2 \\
+		deactivate account & 1 \\
+		deactivate or delete profile & 1 \\
+		request account deletion & 1 \\
+		delete my workspace	& 1 \\
+		delete my data & 1 \\	
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}			
+	\end{tabular}
+	\label{Tab:deletion_feature_names}
+\end{table}
+
+Locating a feature requires more than physical interactions; users also prepare a mental picture of the navigation path based on elements shown currently on the interface. Parent elements that embed the functionality plays a crucial role to determine how easily users can infer the feature without actually navigating. In \st{74\%}~\hl{37} apps, we found the first page to be Account or Settings. In 44\% apps, the second page identified is the nested Settings or Account page~\st{that hid or include the feature}~\hl{indicating that the feature is embedded in an anticipated location}. Besides, we also identified 13 uncommon paths~\st{explored to locate the account deletion choice}~\hl{that hid the deletion feature}~(Table~\ref{Tab:deletion_breadcrumbs}). For instance, the {Fashion Nova} app requires users to go through unlikely interfaces like "Help Center", "I want to edit," "Personal Details," and "Account ownership and control." Our initial experience was confusing and time-consuming because we had to re-visit the "Help Center" page as we could not find the feature at all in our first try~\st{in common locations like Account and Settings}~\hl{under pages like ``Accounts"}.
+
+% TODO: address how delete my account changes to "erase my data" when privacy forms are loaded
+
+\begin{table}[ht]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.25}
+	\caption{A list of 13 uncommon interfaces that embed the account deletion feature compared to other apps in our dataset.}
+	\smallskip 
+	\begin{tabular}{l l}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{App} & \textbf{Navigation Path} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		Miles Travel & Settings --$>$ Privacy \\
+		\rowcolor{gray!15} Resideo & Exit icon --$>$ Exit Resideo \\
+		BeReal & Profile --$>$ Settings --$>$ Other \\
+		\rowcolor{gray!15} Securus & More --$>$ My Settings --$>$ Security \\
+		ChatGPT & Settings --$>$ Data Control \\
+		\rowcolor{gray!15} Opal Screen Time & Profile --$>$ Settings --$>$ FAQ --$>$ Advanced Features \\
+		Amazon Business & Settings --$>$ Business Settings \\
+		\rowcolor{gray!15} Toca Boca & Settings --$>$ More Options \\
+		AirBnB & Settings --$>$ Privacy and Sharing \\
+		Spirit Airlines & Account --$>$ Help \\
+		\rowcolor{gray!15} Fetch & My Account --$>$ Help Center \\
+		Fashion Nova & \parbox{6cm}{Account --$>$ Help Center --$>$ I want to edit --$>$ Personal Details --$>$ Account ownership and control} \\
+		\rowcolor{gray!15}McDonald's & More --$>$ Profile --$>$ Personal Settings \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}		
+	\end{tabular}
+	\label{Tab:deletion_breadcrumbs}
+\end{table}
+
+% more fitted to be included in the Discussion Section rather than presenting as findings
+%Our findings suggest that entry to account deletion lacks a uniform practice among our apps. Issues with feature discoverability include hosting the feature at variable distances from the entry point, using confusing feature names, and in difficult-to-anticipate locations. These findings also align with previous studies on users' ability to perceive their privacy choices~\cite{Liu22}\cite{Habib20}. Liu et al. further suggest a unified setting in a standard location reachable within three clicks: {"Settings --$>$  Account Security --$>$ Account Deletion"}~\cite{Liu22}. Based on the first two screens of discovery paths and 80\% of apps using "delete account," most apps conform to the suggested design.  However, a standard design mechanism needs exploring for a better user experience with their deletion tasks.
+
+\leftborderbox{Most apps host the account deletion functionality three interactions away from the app's entry point. Few apps hide the feature at unintuitive locations, which further hinders the seamless app navigation. While most use "delete account" name to denote the feature, few apps use confusing names to indicate account deletion that are operationally different.}
+
+% previously "Informative User Experience"
+\subsection{Informative User Interfaces}
+We investigated how apps guide users in their deletion task by collecting types of information presented to users. Table~\ref{Tab:eval_code_info_to_users} summarizes nine types of information based on Apple's guidelines and our initial analysis. Figure~\ref{Fig:info_to_users_matrix} summarizes the number of apps that show combinations of information throughout the deletion process. For example, three apps provide a step-by-step guide to deletion (I1) and recommended activities before account deletion (I2). The numbers in bold letters diagonally represent the number of apps sharing information in that row.
+
+Most apps (39/50) notify the consequences of account deletion (I3). Details vary from "Your account data will be deleted, including payment info, activity history, and transactions" to generic statements (13/50) like "all your data will be deleted." Also, the majority of apps do not communicate important information, such as deletion instructions (I1), time to complete deletion (I4), and ways to undo account deletion (I6). 12/50 apps add links to resources like privacy policy and Help pages (I9) where users can learn about data deletion. Similarly, 10/50 recommend pre-activities (I2) for conflict-free deletion. Most apps only communicate three types of information (I3, I9, and I2) while ignoring other relevant details, such as alternatives to account deletion (I8), a grace revoke period during which users can undo their deletion (I5), notification mechanisms on deletion updates (I7), and completion period (I4).	
+
+Each cell in Fig.~\ref{Fig:info_to_users_matrix} represents the frequency of apps that share information given in the corresponding row and column. The most repeated combinations are {I9 $X$ I3} and {I3 $X$ I2}; each supported by only 11/50 and 10/50 apps, respectively. {I3 $X$ I2} combination is interpreted as apps that recommend pre-activities (I2) and also inform users of the effects of deletion on account data and service accesses (I3). Even though 39/50 (78\%) apps inform about the deletion consequences (I3), only ten share details on account deletion through resources like help pages and privacy policies (I9). Besides, even though 6/50 apps pre-instruct the deletion process (I1), none state any methods on how to undo the deletion (I7). Also, while 8/50 apps offer methods to cancel deletion (I8), only seven of them specify a grace period (I5). One app (Cinemark) does not specify the method part, instead asks the user to ignore the confirmation link sent via an email to revoke the previous deletion request.
+
+%TODO: add the following figures:
+% 1. X axis: I1 to I9 (types of information presented), Y axis: number of apps
+% 2. X axis: 1 to 9 (#types of information presented to users), Y axis: number of apps
+
+\begin{figure}[ht]
+	%\footnotesize
+	\begin{tikzpicture}[scale=0.5, rotate=0]
+		\foreach \y [count=\n] in {
+			{6, 0, 0, 0, 0, 0, 0, 0, 0},
+			{3, 10, 0, 0, 0, 0, 0, 0, 0},
+			{4, 10, 39, 0, 0, 0, 0, 0, 0},
+			{2, 4, 9, 10, 0, 0, 0, 0, 0},
+			{1, 3, 7, 4, 7, 0, 0, 0, 0},
+			{1, 1, 4, 2, 2, 4, 0, 0, 0},
+			{0, 2, 6, 2, 2, 1, 6, 0, 0},
+			{2, 3, 8, 5, 7, 3, 2, 8, 0},
+			{2, 3, 11, 4, 5, 3, 2, 5, 12},
+		} {
+			% last row
+			\ifnum\n<2{
+				\foreach \x in {1, 2, 3, 4, 5, 6, 7, 8, 9}{
+					\node[minimum size=4mm, font=\footnotesize] at (\x, -10) {I\x};
+				}
+			}\fi
+			
+			% heatmap tiles
+			\foreach \x [count=\m] in \y {
+				\ifnum\m=\n
+				\def\intensity{0} % bck for diagonal
+				\def\outline{white} % border for diagonal
+				\else
+				\pgfmathsetmacro{\intensity}{(\x/50)*180} % 180 is chosen to increase the intensity for a better view
+				\def\outline{white}
+				\fi
+				
+				
+				
+				\node[fill=gray!\intensity!white, draw=\outline, minimum size=4mm, text=black, font=\footnotesize] at (\m,-\n) { \ifnum\m>\n {} \else \ifnum\m=\n {\textbf{\x}} \else {\x} \fi \fi};
+			}
+		}
+		
+		% first col
+		\foreach \a [count=\i] in {1, 2, 3, 4, 5, 6, 7, 8, 9} {
+			\node[anchor=east, minimum size=4mm, font=\footnotesize] at (0.25,-\i) {
+				
+				\ifnum\a=1 \def\titlename{I1. Deletion Instructions} \fi
+				\ifnum\a=2 \def\titlename{I2. Recommend pre-activities} \fi
+				\ifnum\a=3 \def\titlename{I3. Consequences of deletion} \fi
+				\ifnum\a=4 \def\titlename{I4. Complete deletion period} \fi
+				\ifnum\a=5 \def\titlename{I5. Time to cancel deletion} \fi
+				\ifnum\a=6 \def\titlename{I6. Updates Notification} \fi
+				\ifnum\a=7 \def\titlename{I7. Alternatives to deletion} \fi
+				\ifnum\a=8 \def\titlename{I8. Methods to cancel deletion} \fi
+				\ifnum\a=9 \def\titlename{I9. Assistive resources/links} \fi
+				
+				{\titlename}
+				
+			};
+		}
+		
+	\end{tikzpicture}
+	\caption{Distribution of number of apps with types of information (I1 to I9) shown to users throughout the account deletion process (Refer to Table~\ref{Tab:eval_code_info_to_users}). Each cell represents the number of apps presenting the corresponding row*column combination of information types. Bold diagonal values represent the total number of apps that show the type of information given on the corresponding row.}
+	\label{Fig:info_to_users_matrix}
+\end{figure}
+
+% TODO: remove the following paragraph and listed individual information type findings
+In a survey of around 600 people, Liu et al. reported that users expect to know about the effects of data deletion (I3) and the period used to complete the deletion~(I4)~\cite{Liu22}. While I3 is more common in our apps, I4 is not. We also found that many apps fail to provide other relevant information for making deletion decisions. Furthermore, as depicted in Fig.~\ref{Fig:info_to_users_matrix}, small proportions of apps offer combinations of information, indicating that apps lack an informative environment for account deletion. We also noticed variations in the specifics of each type of information displayed to users, which are discussed below:
+
+\begin{itemize}
+	\item \textbf{Instructions for deletion (I1):~}{Only 5/50 apps provide instructions on account deletion. {Microsoft Word} and {Imprint} apps are more descriptive with step-by-step directions, whereas {Rosetta Stone} and {Cinemark} apps use unclear statements such as \textit{"confirm your request by clicking on the link sent to your in your email and follow the steps forward."} and {"may require additional identity verification steps"} respectively. Although the {Square Point of Sale} app does not support the feature within the app, it provides instructions (on account deactivation) for web app users.}
+	
+	\item \textbf{Recommend activities before deletion (I2):~}{Deleting user accounts also prevents users from accessing apps' services in the future. Only 10/50 apps recommend pre-activities before deletion in our apps to avoid future conflicts. Activities include reminding users to cancel subscriptions. Few apps suggest checking data; for example, the {Temu} app suggests reviewing post-sale orders, ongoing transactions, and unused coupons before such items become unavailable after account removal. The app allows downloading user data and holds on deletion until the download is complete.}
+	
+	\item \textbf{Consequences of account deletion (I3):~} {39/50 apps (78\%) inform users of the consequences associated with account deletion (I3), such as losing access to app services and removing associated account data. However, 14 of them lack the complete picture and use statements like \textit{"Deleting your account will remove all of your data"} or \textit{"You won't be able to sign in."} Furthermore, 25/50 apps remind users that the deletion is permanent and irreversible after deletion.}
+	
+	\item \textbf{Complete deletion period (I4):~}{Only 10/50 apps specify a specific time frame, ranging from 48 hours to 30 days, during or after which they delete the requested account completely. Eight apps use the stated period for completion. However, two apps schedule the deletion after the period and implement restrictions on account access during that time. For instance, Threads, an Instagram app, hides the account for 30 days and schedules deletion after those days.}
+	
+	\item \textbf{Grace period and methods to cancel deletion (I5, I8):~}{Due to the explicit mention of irreversible account deletion in 50\% of our apps, we further studied whether apps provide options to overcome accidental deletion. 7/50 apps specify a grace period that ranges from 7 to 60 days. Methods to revoke deletion are logging into the app, ignoring the deletion confirmation link received in an email, and using a dedicated cancellation link received alongside the deletion link.}
+	
+	\item \textbf{Ways to communicate deletion updates (I6):~}{Few apps, such as ChatGPT, restrict the use of accounts marked for deletion without informing users whether the deletion is complete. In our data, only two apps (Duolingo and Patreon) mention that they notify of the deletion updates via email. On the other hand, Airbnb asks users to assume the completion of the deletion request if they do not hear from the app. When apps do not communicate updates on data deletion activities, users are unaware of whether their deletion requests will be fulfilled.}
+	
+	\item \textbf{Alternatives to account deletion (I7):~}{6/50 apps offer alternatives to account deletion, such as "deactivate account." {Fiverr} and {TikTok} apps provide two options for disassociating from the app before even initiating the deletion. At the same time, the rest of the apps offer account deactivation later in the deletion process. For instance, {the Hily dating app} offers choices after providing reasons for deletion and reading through a success story of using the app.}
+	
+	\item \textbf{Links to assistive resources (I9):~}{11/50 apps offer direct links within their interfaces to resources like contact information, Frequently Asked Questions (FAQs), a Help Center, and Privacy Policies. Four apps provide information about account deletion, whereas three apps add links to their privacy policies. Similarly, four apps offer email addresses and links to access contact support to help users with their deletion tasks.}
+	
+\end{itemize}
+
+\leftborderbox{Two most common types of information presented to users include the consequences of account deletion and links to additional resources such as privacy policies and Help pages. However, apps also fail to provide other relevant information for deletion decisions, such as time to completion, ways to undo account deletion, notification methods on deletion updates. However, alternatives to account deletion, which could favor app developers in shifting user attention, is missing in most apps. Furthermore, details of each type of information vary across apps, raising concerns whether apps commit to a guided user experience and fulfill users queries on account deletion.}
+
+\subsection{Design Patterns}
+\label{sec:deletion_patterns}
+According to Apple, users should be able to initiate the deletion of their accounts within the app. Apps can include intermediate steps like re-authentication and email confirmation to ensure intentional deletion. Also, apps in highly regulated industries can use additional customer service flows to confirm and facilitate the deletion process. Based on the user's control over the submission of a deletion request in our apps, we classify the entire account deletion design flow into two categories:
+
+\begin{itemize}
+	\item  \textbf{Self-service deletion:~}{refers to users submitting their account deletion requests through simple interactions like tapping and typing generic inputs. If needed, apps may also ask users to enter their personal information or re-authenticate their accounts. Users control the submission of their requests, from start to finish, and do not require assistance from the app support.}
+	\item  \textbf{Communication-driven deletion:~}{involves users communicating with app support by making a phone call or replying to an email from the app. Apps also send a link in an email that users click to confirm their deletion. As users wait for a response from the app support, the entire deletion process becomes asynchronous.}
+\end{itemize}
+
+% TODO: refactor connecting the first paragraph on this subsection to "design patterns" followed by our five design patterns
+Design patterns offers a useful way to describe the current status of account deletion adoption in mobile apps. Originally introduced by Christopher Alexander to solve recurring problems in architecture, design patterns have been adapted to human-computer interaction (HCI) as structured solutions for user interface (UI) challenges~\cite{Christopher1977}\cite{Coram1996}. Studies define patterns by breaking them down into components such as formal names, problems, proposed solutions, and use case scenarios~\cite{Knote16}. For example, auto-complete (\textit{name}) is used to reduce frequent typing (\textit{problem}) which maintains a set of common words or phrases (\textit{solution}) and is often used in mobile keyboard-based input interfaces (\textit{use-case scenario})~\cite{Nilsson09}. 
+
+% studies have been conducted to collect and categorize patterns~\cite{Tidwell10}\cite{Neil14}. 
+In our apps, we identified five types of deletion patterns based on the complexity of submitting a deletion request. Table~\ref{Tab:apps_deletion_patterns} summarizes these patterns. Each pattern shows how apps ensure authorized users delete their accounts.  We describe these patterns in detail as follows: 
+
+\begin{table*}[th]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{A summary of account deletion design patterns identified based on the complexity of sending a deletion request.}
+	\smallskip 
+	\begin{tabular}{p{0.1\textwidth} l c l p{0.46\textwidth}}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{Pattern} & \textbf{Interactions} & \textbf{Apps} & \textbf{Example App} & \textbf{Description}\\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		
+		\multirow{2}{*}{\parbox{1.5cm}{Basic \\ Interactions}} & clicks and taps  & 20 & McDonald's & simply tap the buttons to submit a deletion request \\
+		& type generic keywords & 2 & Fiverr Freelance & enter "DELETE" to confirm and submit a deletion request \\
+		\hline
+		
+		\multirow{4}{*}{\parbox{2cm}{Account \\ Verification based Deletion}} & social sign in & 5 & TikTok & requires re-logging into the account using services like Google \\
+		& account email & 1 & Planet Fitness  & asks account email address to confirm deletion \\
+		& account password & 6 & Threads & asks account password to confirm deletion \\
+		& one time password & 4 &  Airbnb & sends a security code to user's email address to confirm deletion \\
+		\hline
+		
+		\multirow{2}{*}{\parbox{2cm}{Deletion as a \\ Privacy Right}} & privacy form & 5 & Patreon & loads a form-like interface asking request type and user's personal info \\
+		& privacy policy & 1 & Olive Garden & opens privacy policy page with no further directions \\
+		\hline
+		
+		\multirow{3}{*}{\parbox{2cm}{Email \\ Confirmation based Deletion}} & send email & 1 & Cold Stone & asks to send an email pre-filled with account related information \\
+		& reply to developer's email & 2 & Fetch & requires replying to the developer's email to confirm deletion \\
+		& email a confirmation link & 5 & Duolingo & sends a link which upon clicking finalizes the user's deletion request \\
+		\hline
+		
+		Live Support & call customer support & 1 & AARP & provides a phone number to call and submit a deletion request \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:apps_deletion_patterns}
+\end{table*}
+
+% simplified, quick in-app
+\subsubsection{Basic Interactions} This pattern employs simplified interfaces that allow users to submit their deletion requests with minimal effort. The deletion feature is implemented entirely within apps, and user verification or action confirmation only involves simple interactions like clicks and type generic keywords. Out of 50 apps, 22 use this pattern (48\%), in which users need to click twice on average to complete the deletion task. One app (Fiverr Freelance) requires the most interactions, which involves asking users to select one of two options ``deactivate" or ``delete account," choosing one of the listed reasons for leaving the app, typing ``delete," and finally, hitting the confirmation button. Apps acknowledge users' deletion requests by informing them that ``the request is under review" on the screen or via email.
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.35\textwidth, trim=30 50 30 50, clip, scale=1]{pdfs/patterns/basic-interactions.pdf}
+	\label{fig:basic_interactions}
+	\caption{Basic interactions pattern involving simple taps and generic text input to complete account deletion.}
+\end{figure}
+
+\subsubsection{Account Verification aided Deletion} In this pattern, apps employ different mechanisms to verify user accounts before sending a deletion request. The mechanisms include providing account information, re-logging into the account using third-party services, or entering a one-time password (OTP) sent to the user's email or from a multi-factor authentication (MFA) app. Apps may also use a phone number during account creation and send an OTP for account verification. In our apps, 15 employ this pattern, in which one app asks for the email address associated with the account, six apps ask for the account's password, and four apps send an OTP to the user's account email. Similarly, five apps use social sign-in services such as Microsoft and Google, depending on the service used for account creation. Upon verification, apps acknowledge completion of the deletion within apps.
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.49\textwidth, trim=20 30 30 50, clip, scale=1]{pdfs/patterns/account-verified-deletion.pdf}
+	\label{fig:account_verifications}
+	\caption{Account verification based pattern uses re-authentication and security confirmation for account deletion.}
+\end{figure}
+
+\subsubsection{Account Deletion as a Privacy Choice} Apps allow users to exercise their privacy rights using a form-like interface where users provide their personal information and a privacy right they want to exercise. Apps also enable users to exercise privacy rights on behalf of other individuals, such as parents correcting personal information of their children. In our analysis, we found five apps using privacy forms to collect users' account deletion requests. Four apps provide deletion (or erasure) of personal data as the request type for account deletion. In the form, users provide personally identifiable information such as email, name, country, state, and phone number, as the app uses such data to verify users. 
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.49\textwidth, trim=30 40 30 60, clip, scale=1]{pdfs/patterns/privacy-based-deletion.pdf}
+	\label{fig:account_deletion_as_privacy_choice}
+	\caption{Account deletion as a privacy choice pattern redirects users to use privacy form or policy to submit a deletion request.}
+\end{figure}
+
+\subsubsection{Email-based Deletion} This pattern requires users to use their email app to confirm their deletion requests. One app loads the default mail app with a deletion email template, and users tap the send button to submit the request. The template includes the user's email, name, phone number, request detail, and device type (iOS for iPhones). Two apps ask users to confirm their deletion actions by replying to the developer's email. Similarly, five apps send a confirmation link that either confirms the deletion or opens up a page on a default browser app for users to proceed. 
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.49\textwidth, trim=30 40 30 30, clip, scale=1]{pdfs/patterns/email-based-deletion.pdf}
+	\label{fig:email_based_deletion}
+	\caption{Email-based pattern involving users to use their mail app to complete account deletion.}
+\end{figure}
+
+\subsubsection{Live Support based Deletion} This pattern involves users communicating directly with the app support in (near) real-time to submit their account deletion requests. The request can be made through a live chat or a phone call with a representative. The AARP app provides a customer support phone number when initiating account deletion.During the call, the support asks for the user's name, email address, and zip code. Additionally, the agent verifies whether the user has any previous subscriptions linked to the account and informs the user that global email marketing will be disabled upon successfully deleting the account. The app also sends an email with a link that directs users to the submitted request. The request contains details like, ``Your personal information has been deleted from AARP," and that ``the global email marketing has been disabled."
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.49\textwidth, trim=30 60 30 60, clip, scale=1]{pdfs/patterns/live-based-deletion.pdf}
+	\label{fig:live_deletion}
+	\caption{Live support based deletion pattern requires communicating with the app support for account deletion.}
+\end{figure}
+
+We also found four apps employing more than one pattern in their feature implementation. These four apps first collect deletion requests via a privacy form and further verify the requests through another pattern. The Slice Pizza app uses a security code sent to the user's email address to confirm the request. The Fetch app requires a confirmation reply to the developer's email. In two apps, Rosetta Stone and Spirit Airlines require users to confirm by tapping the links sent to their email addresses. We also found four apps for which we could not complete the deletion process due to incomplete functionality or interface issues. Account deletion issues in these apps are summarized as follows:
+
+\begin{itemize}
+	\item In the Kohl's app, the button to submit the deletion request is located at the bottom of the page, making it difficult to access even after scrolling multiple times.
+	
+	\item In the Spirit Airlines app, account deletion is only permitted for users residing in seven states. Our account address did not match with any of those states. 
+	
+	\item In the Square Point of Sale app, the deletion element is named "deactivate account" and leads to the app's Help page, which provides instructions for account deactivation in the web application.
+	
+	\item The Olive Garden app directs users to its privacy policy page which lacks instructions on deleting users' accounts.
+\end{itemize}
+
+%For instance, the recent scrutiny of TikTok revealed that the app set users' profile as public by default, including children~\cite{Brignull10}. Although the app allowed visibility change through in a popup notification, however, the visibility of the privacy-protecting choice ("Go private") was subdued influencing users to choose the less-private "Skip" option (continue to public profile). 
+
+\subsection{Dark Patterns}
+\label{sec:dark_patterns}
+
+Patterns, introduced initially to solve design problems~\cite{Christopher1977}, can also be misused to exploit end-users~\cite{Susser19}. Brignull introduced the concept of ``dark patterns," that are deceptive designs created to benefit designers~\cite{Brignull10}. These patterns influence user behaviors in a predictable way, guiding them away from their original goals~\cite{Brignull15}. Studies have explored dark patterns in fields of e-commerce sites~\cite{Mathur19}, cookie consent collection mechanisms~\cite{Soe20}, and privacy-protecting settings~\cite{Bosch16}. Account deletion functionality is also another area vulnerable to dark patterns. According to Apple's guidelines, account deletion should remove all user data and activities. For apps that rely on user data for profiling and marketing, facilitating an easy account deletion is counterproductive to their business. Studies have shown that apps use shady practices to divert users from permanently removing their accounts. Strategies include confusing designs to mislead users about the deletion process~\cite{Gray20}\cite{Gray18}. In more extreme cases, users are forced to abandon the process mid-way, being redirected or interrupted~\cite{Liu22}\cite{Schaffner22}\cite{Gunawan21}.
+
+%Roach Motel~\cite{Brignull10} is a dark pattern found in e-commerce sites deliberately makes unfavorable (to their business) processes (e.g. unsubscribe) complex forcing users to stay on the platform~\cite{Council18}. 
+
+As a part of our usability study, we seek to identify dark patterns adopted for account deletion after Apple's policy enforcement. An account deletion dark pattern is an interface element purposefully engineered to make the account deletion options inaccessible and unnecessarily difficult~\cite{Bosch16}. While there is no definitive method to identify a dark pattern~\cite{Soe20}, scholars have employed various strategies to identify one, such as examining the attributes and characteristics~\cite{M20}\cite{Mathur21}, analyzing influence mechanisms (e.g. force, sneak)~\cite{Gray24}\cite{Mathur21}, and studying effects on end-users (e.g. waste of time)~\cite{Bongard21}\cite{Gray21}. We examine designs that overlook users' efforts to confirm the deletion of their accounts. Both static aspects of interface elements and users' interactions over time are analyzed. To classify a design as a dark pattern, we analyze the interface based on three criteria:
+
+%Temporal dark patterns influence users over time. An example is "Nagging," where users are constantly reminded to perform a specific task repeatedly~\cite{Gray21}. In our analysis, we found three types of temporal dark patterns, identified based on interactions and information found in apps. Our main findings on these patterns are:
+
+\begin{itemize}
+	\item \textbf{Accessibility:~}{concerns the ease of locating the account deletion feature in the app. If a design makes the  feature inaccessible or difficult to access, then it is a dark pattern.}
+	\item \textbf{Transparency:~}{is viewed as information presented to users related to account deletion on app interfaces. If an app does not provide account deletion related options or information clearly, then its design is a dark pattern.}
+	\item \textbf{Composition:~}{structure, aesthetics, and placement of interface components in the app. If a design purposefully nudges users into abandoning (or accidentally ignoring) account deletion through certain elements' framing, style, or positioning, it is considered a dark pattern.}
+\end{itemize}
+
+% Similarly, the {Down Hookup \& Dating} app uses emoticons that evoke different reactions for different actions: sad for deletion and happy for continuous usage of the app~(Fig.~\ref{Fig:confirmshaming_patterns}). 
+\subsubsection{Confirmshaming}
+This pattern uses emotion-evoking tactics through textual and visual elements. The goal is to trick users into feeling shame, guilt, fear, and anxiety~\cite {Brignull10}. For instance, the {To Good To Go} app uses a ``sad" icon with a text suggesting users might miss out on important opportunity if they delete their accounts~(Fig.~\ref{Fig:confirmshaming_patterns}, left). Similarly, apps also try to convince users using deletion-abandoning texts, like ``Give another chance," ``Nevermind," ``Nope, Go Back," and ``Changed my mind" on action-oriented elements (e.g. buttons). The wordings of these texts are persuasive and informal, whereas texts used in deletion-oriented elements are neutral and formal. Such discrepancies indicate that apps are trying to sway users through persuasion and emotional appeal.
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-too-good.pdf}
+	\hspace{5pt}
+	\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-hily.pdf}
+	\caption{Examples of Confirmshaming pattern that use emojis (left) and deletion-abandoning texts on deletion-confirming buttons (right) to influence users into choosing the non-deletion option.}
+	\label{Fig:confirmshaming_patterns}
+\end{figure}
+
+\subsubsection{Interface Interference}
+Under this pattern, system interfaces are altered to influence users into choosing specific actions over others~\cite{Gray18}. Brignull et al. describe this type of manipulation as Visual Interference, where the interface style and visual presentation steer users toward confident choices. In our apps, we discovered deceptive interfaces that led to aesthetic changes and disrupted the typical user experience. Aesthetic interference leverages style choices to alter the visibility of an element, such as background color and text sizes~\cite{Gray18}. We also found apps that disorient users by altering the placement of interface elements. We describe these interface-based manipulations with examples below:
+
+\textit{Aesthetic Manipulation:}~Designers use attention-grabbing and asymmetric styles (e.g., colors, font weights) on selective elements to nudge users towards the intended choice~\cite{Gaver1991}\cite{Gray18}. In our apps, we found this pattern at varying intensity levels: mild and aggressive. Fig.~\ref{Fig:aesthetic_patterns}~(left) illustrates a mild form of manipulation from the Securus app. The screen shows two buttons of the same colors in the background and the text. However, the bold ``Cancel" button looks more prominent than the ``Confirm" button. Fig.~\ref{Fig:aesthetic_patterns}~(right) shows an aggressive form of this pattern from the Grammarly app. The screen shows a confirmation dialogue in which the ``No, take me back" button is visually more appealing than the ``Yes, continue with account deletion" button. 
+
+\begin{figure}[ht]
+	\centering
+	\raisebox{0.25\height}{\includegraphics[width=0.15\textwidth, trim=0 5 0 5, clip]{pdfs/dark-patterns/mild-aesthetic-securus.pdf}}
+	\hspace{5pt}
+	\includegraphics[width=0.15\textwidth, trim=0 5 0 5, clip]{pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf}
+	\caption{Examples of Aesthetic Manipulation that use asymmetric styles to emphasize non-deletion elements (Cancel) through heavier fonts and a darker background color.}
+	\label{Fig:aesthetic_patterns}
+\end{figure}
+
+% Four apps implement this type of obstruction by positioning elements at less normative locations. 
+% subsection{Aesthetic Obstruction}
+% Under this pattern, apps employ aesthetic manipulation to disrupt normative user experience and hindering seamless app navigation. A design is obstructive when users are interrupted or blocked from achieving their goals due to adding unnecessary friction~\cite{Mathur19}\cite{Gray18}.
+Another example of aesthetic manipulation is the use of smaller texts on deletion-oriented elements, eventually affecting the element's visibility. Fig.~\ref{Fig:obstructive_patterns} (right) shows an example from the Eventbrite app where the text on the "close account" element is smaller than the rest of the elements shown on the screen. Besides, we also found instances of spatial manipulation in which the deletion-confirming element is placed at less normative location. Fig.~\ref{Fig:obstructive_patterns} (left) shows an example from the Contractor+ app in which the ``confirm \& delete" button is positioned on the left and appears visually subdued by the ``Cancel" button on the right. 
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.15\textwidth, trim=0 3 0 20, clip]{pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf}
+	\hspace{5pt}
+	\includegraphics[width=0.15\textwidth, trim=0 3 0 0, clip]{pdfs/dark-patterns/obstructive-eventbrite.pdf}
+	\caption{Other examples of Aesthetic Manipulation pattern that place deletion-focused elements at less normative locations (left) and use smaller texts (right).}
+	\label{Fig:obstructive_patterns}
+\end{figure}
+
+\textit{Hidden Information:~}This pattern includes hiding or delaying options or content relevant to users~\cite{Gray18}. Some examples from literature are Hidden Costs~\cite{Brignull10}, Price Comparison Prevention~\cite{Brignull10}, and Hidden Legalese Stipulations~\cite{Bosch16}. In our analysis, we found that the Kohl's app limits a user's ability to delete their account by hiding the deletion option. In the app, the delete-confirming button is inaccessible. Similarly, we found three apps that do not communicate any details about account deletion to users. The AARP app directly asks to call the support, and the Olive Garden app loads its privacy policy. The EventBrite app collects reasons for leaving the app, asks users to enter their password, and submits the deletion request. Users of these apps often pursue account deletion without sufficient information or are forced to spend extra time browsing resources on account deletion on the apps' websites. 
+
+% 42 about consequences and of them 19 have generic statements
+% 21 present only one type of information and of them 17 only state deletion consequences
+Based on eight types of information as summarized in Table~\ref{Tab:info_to_users}, we found that half of our apps only inform users about one kind of account deletion information: deletion consequences. However, most of those apps lack details regarding such information and use generic statements like ``your account and associated data will be deleted." Also, these apps do not provide links to external resources where users can read about the deletion at their leisure. There are other apps (12) that explicitly offer links to additional resources, however, not all resources are about account deletion. Out of 50 apps, only four provide direct access to deletion resources, while the rest show privacy policies or provide Help information.
+
+% These 14 apps further do not recommend pre-activities like unsubscribe services 
+% Other relevant information that our apps lack are ways to undo deletion, time to completion, and alternatives to account deletion. Presenting all of these information during the deletion process can stress cognitively due to information overload~\cite{}. We counter-argue that apps can be more transparent by offering a link to additional resources on account deletion that users can read in their leisure time. 
+
+\subsubsection{Obstruction}
+Under this pattern, users are interrupted or blocked from finding the account deletion feature~\cite{Brignull10}\cite{Gray18}. This pattern impedes the ``seamless" completion of an intended task by adding unnecessary obstacles~\cite{Mathur19}. When locating the account deletion feature in our apps, we faced three types of obstacles. First, apps hid the deletion functionality behind uncommon interfaces~(Table~\ref{Tab:deletion_breadcrumbs}). For instance, we failed to locate the feature in the Opal Screen Time app in typical locations like Account or General Settings. We found the feature behind ``Advanced Features" after seeking the FAQ page. As a result, anticipating the possible locations of a feature became more frustrating, as it required looking into all potential places in the app. Similarly, we found apps using obscure names to indicate account deletion functions. Three apps use terms, like ``delete my data" or ``deactivate account," that operationally differ from permanently removing an account. Also, 17 apps host the deletion feature relatively far from their home screens, requiring 4-6 clicks (the average is 3). 
+
+
+\subsubsection{Disparate Treatment}
+In this pattern, apps treat one group of users differently, mostly putting them at a disadvantage~\cite{Mathur21}. The treatment can be covert in effect as users may be unaware of such differential treatment~\cite{Hannak14}. Of the five apps that use privacy forms to collect account deletion requests, the {Spirit Airlines} app accepts requests only from users residing in seven states~(Fig.~\ref{Fig:discriminative_patterns}, left). In our account setup, we provided a random location, which unfortunately did not belong to any of the given states. As there is no option to apply as a user outside of those seven states, our deletion requests could not be fulfilled due to the address mismatch. Similarly, the {Down Hookup \& Dating} app~(Fig.~\ref{Fig:discriminative_patterns}, right) demonstrates a discriminatory trait through a confirmshaming text towards users who intend to delete their accounts. In particular, the app warns that \textit{``users will have lower priority"} in the future if they wish to join later after deleting their accounts. 
+
+% Can't use this line since CCPA does not recognize account deletion as one of the privacy choices: As per the CCPA regulations, apps should not violate users in exercising their privacy choices~\footnote{https://oag.ca.gov/privacy/ccpa}.
+
+\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.15\textwidth, trim=0 0 0 10, clip]{pdfs/dark-patterns/disparate-spirit-replica.pdf}
+	\hspace{5pt}
+	\raisebox{0.15\height}{\includegraphics[width=0.18\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-down.pdf}}
+	\caption{Examples of Disparate Treatment pattern that allow account deletion only from users residing in specific locations (left) and show a fear-instilling statement directed towards users who exercise account deletion (right).}
+	\label{Fig:discriminative_patterns}
+\end{figure}
+
+Three temporal dark patterns are also identified in our apps. These patterns influence users over time rather than through static interfaces. An example is "Nagging," where users are constantly reminded to perform a specific task repeatedly~\cite{Gray21}. Each of these patterns is described below in detail:
+
+\subsubsection{Attention Redirection}
+This pattern is similar to the ``Click \& Bait" situation in which users are lured in hoping to achieve a specific goal but are redirected to do something else (that may not interest/benefit them)~\cite{Brignull10}. In our case, users set out to ``delete" their ``account" but are pulled into situations where the feature is either ``non-existing" or ``incomplete." In Section~\ref{sec:deletion_patterns}, we discussed two apps, Square Point of Sale and Olive Garden, which do not support account deletion at all. Similarly, the AARP partly support the feature in the app and asks users to call the customer support. Besides, we also found eight apps in which the deletion is fully supported, however, force users to switch between apps. These apps host a ``delete account" (or similar) and use email confirmation to ensure verified deletion. However, by lacking complete account deletion functionality within the app environment, users must shift their attention to third-party apps (e.g. mail app) and wait for a confirmation link from the developers.
+
+\subsubsection{Discovery Obstruction}
+An obstruction pattern involves impeding the "natural" navigation flow of the intended task. We find three kinds of obstacles in our apps. First, the feature is placed at a distant location, and the completion process requires excessive human interactions. 17/50 apps (34\%) host the deletion functionality relatively far from their home screens, requiring 4-6 (average is 3) interactions (clicks and scrolls). Similarly, 10/50 apps require 5-8 (average is 4) interactions to complete the deletion process. The higher the number of interactions, the more time is spent on the phone, which increases the likelihood of abandoning the task.
+
+The second form of barrier is the obscure names used to indicate the deletion element. Table~\ref{Tab:deletion_feature_names} shows three apps using phrases, like "delete my data" or "deactivate account," that operationally differ from removing an account forever. Similarly, apps hide the deletion functionality behind uncommon interfaces, which makes feature discoverability more difficult~(Table~\ref{Tab:deletion_breadcrumbs}). For instance, we failed to locate the feature in the Opal Screen Time app in typical locations like Account or General Settings. Only after seeking the FAQ page, did we find the feature behind "Advanced Features". As a result, anticipating the possible locations of a feature became more frustrating, as it required looking into all potential places in the app.
+
+% consider authentication, reasons explaination, multiple consent mechanisms, usecases where auth and consent could be merged and reasons be skippable.
+\begin{table}[ht]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{Apps that include all three intermediate operations (action confirmation, account verification, and reason gathering) in the account deletion flow. These operations also affect the total number of interactions required to complete the task (except BeReal). Requiring users to switch apps (SA) further hinders the seamless navigation of apps.}
+	\smallskip 
+	\begin{tabular}{l c c c c}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{App} & \textbf{Clicks} & \textbf{Scrolls} & \textbf{Total} & \textbf{Switch Apps} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		Fetch & 4 & 1 & 5 & $\checkmark$ \\
+		\rowcolor{gray!10} Temu & 6 & 0 & 6 & $\checkmark$ \\
+		Airbnb & 5 & 0 & 5 & $\checkmark$ \\
+		\rowcolor{gray!10} TikTok & 8 & 0 & 8 & \\
+		BeReal & 2 & 0 & 2 & \\
+		\rowcolor{gray!10} EventBrite & 4 & 0 & 4 & $\checkmark$ \\
+		Spirit Airlines & 4 & 1 & 5 & $\checkmark$\\
+		\rowcolor{gray!10} Microsoft Word & 9 & 2 & 11 & \\
+		Amazon Business & 7 & 0 & 7 & $\checkmark$\\
+		\rowcolor{gray!10} Miles Travel \& Earn & 5 & 1 & 6 & \\
+		Down Hookup \& Dating & 4 & 0 & 4 & \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}			
+	\end{tabular}
+	\label{Tab:all_ops_apps_interactions}
+\end{table}
+
+\subsubsection{Nagging}
+Apps also hinder the navigation of deletion process by repeating intermediate steps. Five apps confirm user's intention to delete twice at different locations. Also, 19 apps implement both action confirmation and user/account authentication on separate locations. We argue that such implementation is also obstructive due to the repeated nature of basically consenting to deletion. Another obstacle is the "gathering reason" interface without offering a "Skip" option, which seems coercive (13/18 apps), especially when users are asked to elaborate on their experience (4/18 apps). In total, 11/50 apps implement all three operations (confirmation, account verification, and asking reason), which also affects the number of total interactions required to complete the task (Table~\ref{Tab:all_ops_apps_interactions}). These apps need more than the average number of interactions to complete the task. Except in the BeReal app, confirmation and reason selection are on the same screen.
+
+% TODO: old texts for the classification, use the given subsection above 
+\begin{comment}
+
+\subsection{Dark Patterns}
+We observed several dark patterns in our apps that impacted the completion of the account deletion task. These patterns influenced in two forms: static and temporal, each described in detail below with their types as identified in our apps:
+
+\subsubsection{Static Interfaces}
+We examined account deletion interfaces, each screenshot at a time, for any traces of manipulation. In overall, we found four kinds of dark patterns, spread across 28 apps in our data. These patterns are:
+
+\begin{itemize}
+	\item \textbf{Confirmshaming:~}{refers to emotional manipulation using textual and visual elements, tricking users into feeling shame, guilt, fear, and anxiety~\cite {Brignull10}. Seven apps employ confirm shaming through the use of emoticons and persuasive texts. For instance, the {To Good to go} app uses a "sad" icon (covers 50\% of the page) to reflect the consequences of the user's deletion action. Similarly, the {Down Hookup \& Dating} app uses emoticons that evoke different reactions for different actions: sad for deletion and happy for continuous usage of the app~(Fig.~\ref{Fig:confirmshaming_patterns}). Besides visual elements, five apps appeal to users through task-abandoning texts, like "Give another chance," "I changed my mind," "Nevermind," "Nope, Go Back," and "Changed my mind" on actionable elements. The wordings used in these texts are persuasive and informal, whereas other deletion proceeding texts are neutral and formal. The observed discrepancies indicate apps attempt at influencing user behavior into selecting the compelling option - a clear marker of a dark pattern.}
+	
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pngs/confirmshaming_down.png}
+		\hspace{5pt}
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pdfs/confirmshaming_grammarly.pdf}
+		\caption{Examples of Confirmshaming pattern. Apps use persuasive language, through emoticons (left) and texts in a task-abandoning tone (right), that place uneven focus on actionable elements.}
+		\label{Fig:confirmshaming_patterns}
+	\end{figure}
+	
+	% order of action buttons is missing (consider them low)
+	\item \textbf{Aesthetic Manipulation:~}{involves changing styles on interface elements to elevate (or decline) their visibility, which is also a type of interface interference~\cite{Gray18}. Designers use attention-grabbing and asymmetric styles (e.g., colors, font weights) on selective elements to nudge users towards an intended choice~\cite{Gaver1991}\cite{Gray18}. Our analysis found 19 apps exhibiting this pattern at varying intensity levels: mild (17) and aggressive (3). For instance, a mild form of manipulation, as shown in the Fig.~\ref{Fig:aesthetic_patterns} (left), is captured in the McDonald's apps. The screen shows texts on both buttons of the same color (blue), but the "OK" button is overshadowed by the bold "Cancel." Similarly, Fig.~\ref{Fig:aesthetic_patterns}~(right) shows an aggressive form of manipulation from the {Hily Dating} app, in which the background color and the bold font of the text "Give me another chance" is more visually appealing than the rest. In the same screen, the deletion button "Proceed" is de-emphasized with muted colors. Fig.~\ref{Fig:confirmshaming_patterns} (right) and Fig.~\ref{Fig:obstructive_patterns} (left) are other examples where counter-choices to user intention are accentuated through visually prominent styles.}
+	
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pngs/aesthetic_minor_mcdonalds.png}
+		\hspace{5pt}
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pngs/aesthetic_major_hily.png}
+		\caption{Examples of Aesthetic Manipulation pattern. Apps use asymmetric styles to de-emphasize deletion through lighter font weights, a smaller font size, and transparent background colors.}
+		\label{Fig:aesthetic_patterns}
+	\end{figure}
+	
+	% distance (interactions), parent elements
+	\item \textbf{Aesthetic Obstruction:~}{are style changes that disrupt normative interactions. An obstruction pattern impedes users from achieving their goals by adding unnecessary friction~\cite{Mathur19}\cite{Gray18}. As a result, users experience fatigue and are prone to abandoning the intended task. For instance, in Fig.~\ref{Fig:obstructive_patterns} (left), the "delete anyway" button is placed on the left, which is further subdued by the eye-catching appearance of the other element. Four apps implement this placement obstruction by positioning elements at less normative locations. Also, reducing the text size of elements hinders visibility, making it more difficult to spot those elements. Fig.~\ref{Fig:obstructive_patterns} (right) shows an example from the EventBrite app where the text on the "close account" element is smaller than the rest. Another instance is from the Hily app (right screen in Fig.~\ref{Fig:aesthetic_patterns}), where action elements (Deactivate account, Proceed) are hidden at the bottom of the screen below a lengthy success story, and the user has to scroll down to click any of them.}
+	
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pngs/obstructive_spatial_contractor.png}
+		\hspace{5pt}
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pdfs/obstructive_size_eventbrite.pdf}
+		\caption{Examples of Aesthetic Obstruction pattern. Actionable elements are placed at less normative locations (left) and styled with smaller text size which reduces visibility of the "close account" element (right).}
+		\label{Fig:obstructive_patterns}
+	\end{figure}
+	
+	\item \textbf{Disparate Treatment:~}{involves treating one group of users differently, mostly putting them at a disadvantage~\cite{Mathur21}. Users may not be aware of such treatment towards them (covert influence), which makes the matter even worse~\cite{Hannak14}. Of the five apps that use online privacy forms to collect data requests, the {Spirit Airlines} app accepts account deletion requests only from users residing in six states ~(Fig.~\ref{Fig:discriminative_patterns}, left). For users outside of those states, there is no way to identify as an outsider in the request. In our sign-up process in the app, we provided a random location, which unfortunately did not belong to any states. As a result, our deletion request was rejected due to address mismatch. Another form of discrimination is in the {Down Hookup \& Dating} app, where users who wish to join later after deleting account are warned that they will be less prioritized in future. These are two examples that also violate a users' right to non-discrimination under the CCPA regulations~\footnote{https://oag.ca.gov/privacy/ccpa}.}
+	
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pngs/discriminative_spirit.png}
+		\hspace{5pt}
+		\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pngs/discriminative_down.png}
+		\caption{Examples of Disparate Treatment pattern: a) only allows sending account deletion requests from users residing in specific locations (left) and b) fear of lower priority if the account is deleted and the user later rejoins, potentially violating the user's right to non-discrimination (right).}
+		\label{Fig:discriminative_patterns}
+	\end{figure}
+	
+\end{itemize}
+
+\subsubsection{Temporal Manipulation}
+Temporal dark patterns influence users over time. An example is "Nagging," where users are constantly reminded to perform a specific task repeatedly~\cite{Gray21}. In our analysis, we found four types of temporal dark patterns, identified based on interactions and information found in apps. Our main findings on these patterns are:
+
+\begin{itemize}
+	
+	% feature either unsupported or asking to switch platforms outside the app
+	% this pattern is also coercive in nature.
+	\item \textbf{Attention Redirection}: {is similar to the "Click \& Bait" situation in which users are lured in hoping to achieve a specific goal but are redirected to do something else (that may not interest/benefit them)~\cite{Brignull10}. In our case, users set out to "delete" their "account" but are pulled into situations where the feature is either "incomplete" or "non-existing within the app." Table~\ref{Tab:deletion_mechanisms} presents examples from nine apps of such redirection. Three apps require users to switch to the device's email app, find the email containing a confirmation link (from the app), and resume by tapping on the given link. Apps may only require 1-2 interactions after clicking on the link, but such focus shifts are a distraction. Also, apps lacking full functionality support are enough to question the "ease to use" required by Apple for app release. Other examples are leaving users stranded on the app's privacy policy page and asking users to call customer support. These apps fail to serve the user's deletion choice within the mobile environment.}
+	
+	% barrier to ability to perceive functionality and seamless navigation 
+	\item \textbf{Discovery Obstruction}: {An obstruction pattern involves impeding the "natural" navigation flow of the intended task. We find three kinds of obstacles in our apps. First, the feature is placed at a distant location, and the completion process requires excessive human interactions. 17/50 apps (34\%) host the deletion functionality relatively far from their home screens, requiring 4-6 (average is 3) interactions (clicks and scrolls). Similarly, 10/50 apps require 5-8 (average is 4) interactions to complete the deletion process. The higher the number of interactions, the more time is spent on the phone, which increases the likelihood of abandoning the task.
+		
+	The second form of barrier is the obscure names used to indicate the deletion element. Table~\ref{Tab:deletion_feature_names} shows three apps using phrases, like "delete my data" or "deactivate account," that operationally differ from removing an account forever. Similarly, apps hide the deletion functionality behind uncommon interfaces, which makes feature discoverability more difficult~(Table~\ref{Tab:deletion_breadcrumbs}). For instance, we failed to locate the feature in the Opal Screen Time app in typical locations like Account or General Settings. Only after seeking the FAQ page, did we find the feature behind "Advanced Features". As a result, anticipating the possible locations of a feature became more frustrating, as it required looking into all potential places in the app.
+
+		% consider authentication, reasons explaination, multiple consent mechanisms, usecases where auth and consent could be merged and reasons be skippable.
+		\begin{table}[ht]
+			\centering
+			\footnotesize
+			\renewcommand{\arraystretch}{1.2}
+			\caption{Apps that include all three intermediate operations (action confirmation, account verification, and reason gathering) in the account deletion flow. These operations also affect the total number of interactions required to complete the task (except BeReal). Requiring users to switch apps (SA) further hinders the seamless navigation of apps.}
+			\smallskip 
+			\begin{tabular}{l c c c c}
+				\Xhline{1.5\arrayrulewidth}
+				\Xhline{1.5\arrayrulewidth}
+				\textbf{App} & \textbf{Clicks} & \textbf{Scrolls} & \textbf{Total} & \textbf{Switch Apps} \\
+				\Xhline{1.5\arrayrulewidth}
+				\Xhline{1.5\arrayrulewidth}
+				Fetch & 4 & 1 & 5 & $\checkmark$ \\
+				\rowcolor{gray!10} Temu & 6 & 0 & 6 & $\checkmark$ \\
+				Airbnb & 5 & 0 & 5 & $\checkmark$ \\
+				\rowcolor{gray!10} TikTok & 8 & 0 & 8 & \\
+				BeReal & 2 & 0 & 2 & \\
+				\rowcolor{gray!10} EventBrite & 4 & 0 & 4 & $\checkmark$ \\
+				Spirit Airlines & 4 & 1 & 5 & $\checkmark$\\
+				\rowcolor{gray!10} Microsoft Word & 9 & 2 & 11 & \\
+				Amazon Business & 7 & 0 & 7 & $\checkmark$\\
+				\rowcolor{gray!10} Miles Travel \& Earn & 5 & 1 & 6 & \\
+				Down Hookup \& Dating & 4 & 0 & 4 & \\
+				\Xhline{1.5\arrayrulewidth}
+				\Xhline{1.5\arrayrulewidth}			
+			\end{tabular}
+			\label{Tab:all_ops_apps_interactions}
+		\end{table}
+	}
+	
+	\item \textbf{Nagging}: {Apps also hinder the navigation of deletion process by repeating intermediate steps. Five apps confirm user's intention to delete twice at different locations. TikTok is the most time-consuming, which includes three confirmation mechanisms: a consent checkbox, account check, and a popup confirmation (Fig.~\ref{Fig:navigational_obstruction_tiktok}). Also, 19/24 apps implement both action confirmation and user/account authentication on separate locations. We argue that such implementation is also obstructive due to the repeated nature of basically consenting to deletion. Another obstacle is the "gathering reason" interface without offering a "Skip" option, which seems coercive (13/18 apps), especially when users are asked to elaborate on their experience (4/18 apps). In total, 11/50 apps implement all three operations (confirmation, account verification, and asking reason), which also affects the number of total interactions required to complete the task (Table~\ref{Tab:all_ops_apps_interactions}). These apps need more than the average number of interactions to complete the task. Except in the BeReal app, confirmation and reason selection are on the same screen.}
+	
+	% hiding information creates confusion and indecisiveness among users (impairing user decision capabilities) by not informing users correctly or at proper times. Patterns: hiding information, sneaking (automatic reactivation without notifying users.)
+	% cases where apps inform (check information types presented to users) after confirming the deletion (e.g. in the email or confirmation page) 
+	\item \textbf{Hidden Information}: {involves obscuring or delaying important information from users. A few examples of this pattern are Hidden Costs~\cite{Brignull10}, Price Comparison Prevention~\cite{Brignull10}, and Hidden Legalese Stipulations~\cite{Bosch16}. Fig.~\ref{Fig:info_to_users_matrix} shows the distribution of apps that present several types of information to users. The most common information displayed to users is the consequence of deletion. One might question the negative tone used in expressing those consequences; however, after deleting an account, it is expected to lose services and data associated with the account. We argue that the "devil" lies in the details of the description of the consequences. 14/39 apps that inform the effects of deletion use generic statements like "your account and associated data will be deleted." The problem is that these apps neither recommend pre-activities nor provide instructions before deletion. 
+		
+	Other relevant, valuable information for informed account deletion is lacking in many apps, such as grace period and methods to revoke deletion, a period for completion, and alternatives to account deletion. One might consider "Information Overloading" when presenting such information during the deletion~\cite{}. However, apps could also provide additional resources that offer a comprehensive deletion policy. Apps could also nudge users to explore those resources by adding links like "Learn More about Account Deletion." Only 12 apps provide additional resources easily navigated from deletion interfaces. However, only four apps provide resources specifically on account deletion, whereas the rest include privacy policies and contact support email.}
+	
+	% TODO: started with account deletion -> erase data, privacy forms
+	% example apps that clarify both types of deletion and that do not
+	% what are the issues related to such designs (confusion)
+	
+\end{itemize}
+
+\begin{figure*}[th]
+	\centering
+	\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pdfs/tiktok_1.pdf}
+	\hspace{5pt}
+	\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pdfs/tiktok_2.pdf}
+	\hspace{5pt}
+	\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pdfs/tiktok_3.pdf}
+	\hspace{5pt}
+	\includegraphics[width=0.18\textwidth, trim=0 15 0 10, clip]{pdfs/tiktok_4.pdf}
+	
+	\caption{An example of Nagging pattern found in the TikTok app for account deletion feature. Multiple confirmation interfaces are displayed which also increase the number of interactions required to complete the task. Screenshots are shown in the same order as we encountered them in the app.}
+	\label{Fig:navigational_obstruction_tiktok}
+\end{figure*}
+
+	content...
+\end{comment}
+
+\section{Discussion}
+\label{sec:discussion}
+Our qualitative analysis of the status of the Apple's account deletion feature requirement revealed that most apps comply the policy by offering an attainable feature but violate the guidelines in their implementation. Although at glance, the functionality is visible with somewhat ease, however, completion of the deletion task is heavily influenced by manipulative tactics. Dark patterns are visible on a static screen as well as experienced over multiple interactions with the app.  Based on isolated evaluation of app screens one at a time, dark strategies were observed in the form of guilt-trapping, style choices, disruption of element placement norms, and discriminative treatment. Similarly, attempts of shifting user focus were also observed over time across multiple screens of apps, through patterns like Click \& Bait,  Obstruction, and Hidden Information. In this section, we discuss the implications of these findings on the state of practice and research.  
+
+\subsection{Implications for App Store}
+All 50 apps in our data were released before the Apple's account deletion requirement policy. Our results indicate that most apps do not fulfill such requirement and/or violate the transparency guidelines. Before submitting an app for review, Apple requires full access to the app, and if the app includes account-based features, an active account demo or fully-feature demo mode is required during the review process. Based on our findings, we propose the following to the Apple App Store:
+
+\begin{itemize}
+	\item \textbf{Enforcing account deletion literacy:~}{We suggest that the Apple mandate explicitly to provide the account deletion functionality in the demo. Besides, we also observed poor influence of the requirement on apps' privacy policies or other Help resources. Only 0 apps include account deletion in privacy policies, whereas 0 provide links to Help resources during the deletion process. To ensure developers actively participate in the policy compliance, Apple can mandate a URL to be provided during app review which explains the deletion policy and is made publicly available even after release in production.}
+	
+	\item \textbf{Providing acceptable design inspirations:~}{Although Apple answers a range of potential developers' queries on how to integrate the feature, we believe there is a room for ambiguity that might be exploited to create friction in user experience. For example, apps in highly regulated industries (such as banking and financial services, healthcare, gambling, legal cannabis use, and air travel) may use additional customer service flows to confirm and facilitate the account deletion process. In our data, AARP app implements customer support flow mechanism to initiate deletion, which acts as the primary step to begin the process and not as an additional step. One might argue that the nature of apps' services require such additional flows, in our example, the AARP app collects sensitive information like financial and health related data. However, apps might use the generality of such apps as a loophole to escape the requirement.
+	
+	We suggest Apple with an attainable solution, which involves providing examples of the deletion functionality as in screenshots or a flow diagram. One step that the app store has already taken is the recommended location of deletion element to be under Account Settings.  We also observed a potential obstructive pattern due to the inclusion of intermediate steps involved in the process, which Apple approves of. However, apps like TikTok, have exploited those steps in multiple locations, increasing the chances of fatigue and time spent on the app. Through visual illustrations, Apple can be more pro-active in their enforcement of the policy and enabling an easy design process for app developers.
+	}
+\end{itemize}
+
+\subsection{Implications for Research}
+To some extent, Apple provides a set of guidelines on how to design the account deletion feature in mobile apps. However, we found apps already existing in the app store violating those guidelines. Our findings in this paper provide a foundation for future researchers to explore the short and long term impacts of the Apple's account deletion feature requirement policy on new and existing apps in the app store. Based on our findings, we identify the following directions of future research:
+
+% effect of deletion requirement on apps released in Google Playstore (external impact)
+\begin{itemize}
+
+	% user studies to understand the balance between manipulation and necessity, i.e. repeated steps, information overloading, sludges (balanced compromised and deletion framework)
+	\item \textbf{Necessary vs. manipulative design strategies:~}{Apple provides design guidelines for the account deletion feature to promote transparency and better user experience. As account deletion can be extremely damaging if accidentally triggered, it is crucial to implement cautious designs in initiating a deletion. To enhance usability, Apple recommends informing users of consequences and time to complete deletion. Also, leading users to external apps or links is also considered poor design. On the other hand, Apple allows adding intermediate steps like deletion confirmation and account verification to prevent accidental deletions. Omitting or overusing any of these suggestions impacts the user experience and can also be classified under dark patterns. As an app developer, finding a proper balance between necessary and manipulative design is not only critical for compliance with the Apple's review policy but also to maintain trust among users.
+		
+	Based on our findings, we recommend two additional guidelines to improve the current design status of the account deletion feature. Minimizing the occurrence and variability of intermediate steps and deletion mechanisms. In our apps, 19 employ account verification and action confirmation steps, which can merged into a single process. As the former step ensures that the "right people" delete the "right account"; inherently the verification confirms the user action which would not have happened if the user did not intend to. Also, confirmation mechanisms vary within and outside the app:  selecting acknowledgment check-boxes, typing "delete", and clicking on a confirmation email link. By using only one of these forms as part of the verification process, multiple interactions or apps switching can be minimized. 
+		
+	Offering an informative choice environment is another strategy to maintain transparency. In our apps, reminding consequences is the most frequent information shown to users in 39 apps, but 14 of them use generic statements like "all your data will be lost." Several apps offer multiple services in the same platform to increase user engagement or an app is a service platform of a bigger ecosystem. For example, Uber offers various services like ride-hailing, food delivery, and even freight services. Similarly, deleting account from the Gmail app removes user access from other services such as Google Drive, Docs.  Microsoft Word app is another example that informs of the deletion consequences on affected services, however, skimming through each of them during deletion demands more interactions and concentration. A possible solution is to minimize these information on apps' deletion interfaces by providing a link to external website. Interested users can be referred to the link that they can read in their personal time.
+	
+	While our suggestions offer a direction for forward researchers in software engineering community, there is a need of multiple rigorous user studies are required to validate any of those suggestions. The main purpose of conducting such research is to build a one-size-fit-all framework for all apps across various domains. The proposed framework will provide developers and designers with a) proper intermediate steps allowable in the account deletion flow, b) interface design strategies driven by privacy-by-design principles in a pro-user-choice manner, and c) model exemplars for training intelligent systems for automated UI creation for mobile apps.}
+	
+	% automated framework for deletion UI testing (evaluation)
+	\item \textbf{Automated evaluation framework:~}{From an end-user perspective, we identified different types of deletion mechanisms adopted to serve the user request, along with traces of dark patterns across multiple screens within an app. The evaluation of such designs becomes challenging in cases where users are led beyond the main app to external apps on the phone. To analyze compliance over thousands of apps already released in the app store and new apps in the future, there is a need for an automated framework that detects compliance during the app review process. The scope of detection extends to assessing other necessary components like discoverability, informativeness, and potential traces of dark patterns. Automation should be able to identify such switches for apps that ask users to switch apps.}
+	
+	% is there duality in design implementation when it comes to releasing in app store and play store
+	\item \textbf{Impact on other app stores:~}{In this study, we focused on apps from the Apple App Store. Our results show compliance based on design guidelines lacking in most apps. However, with a compulsory requirement for app release, Apple has set a basic standard in favor of user privacy and control.  Future research involves investigating apps in other app stores and if the feature exists, conduct a comparatively analysis of UI implementation. Evaluation rubrics used in our analysis approach cover several aspects of the Apple's guidelines and have been applied on variably popular apps.}
+
+\end{itemize}
+
+\section{Limitations}
+\label{sec:threats}
+The study presented in this paper has several limitations that could potentially jeopardize the validity of our results. An external validity threat arises from our analysis being limited to a sample of apps from ten app categories available in the app store. However, as noted in our Data section, the sampled apps have above-average ratings and have received feedback from thousands of users. Nonetheless, we acknowledge the challenge of generalizing our qualitative findings to millions of apps in the App Store and recommend cautions in interpreting and applying our findings.
+
+A threat to internal validity of our study arises from the fact that three judges conducted our evaluation. However, manual assessment of user interface testing is a common practice in qualitative research~\cite{}. To enhance validity, we conducted a pilot session at the beginning of this process to address judges’ concerns.  Additionally, no time constraints were imposed to minimize the impact of extraneous variables such as boredom and mental fatigue. These measures helped preserve the integrity of our manual assessment, resulting in a low conflict rate of approximately 5\% between judges. We attempted to mitigate personal biases by having each judge present their findings with screenshots from the app wherever possible. For subjective assessment, a voting session is held where majority decides the final outcome. In general, we believe that independent replications of our study should arrive at similar findings.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{bibliography}
+
+\end{document}

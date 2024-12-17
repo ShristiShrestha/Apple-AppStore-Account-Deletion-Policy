@@ -1,0 +1,81 @@
+This is BibTeX, Version 0.99d (TeX Live 2024)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: IEEE-conference-template-062824.aux
+The style file: IEEEtran.bst
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Database file #1: bibliography.bib
+Repeated entry---line 23 of file bibliography.bib
+ : 
+ : ,  AUTHOR     = {}
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+Repeated entry---line 39 of file bibliography.bib
+ : 
+ : ,  AUTHOR       =   {}
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+Repeated entry---line 53 of file bibliography.bib
+ : 
+ : ,  AUTHOR       =   {}
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "Christopher1977"
+Warning--I didn't find a database entry for "Coram1996"
+Warning--I didn't find a database entry for "Knote16"
+Warning--I didn't find a database entry for "Nilsson09"
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+Warning--empty author in 
+Warning--empty title in 
+Warning--empty journal in 
+Warning--empty year in 
+Warning--empty journal in Gunawan21
+
+Done.
+You've used 20 entries,
+            4087 wiz_defined-function locations,
+            945 strings with 11525 characters,
+and the built_in function-call counts, 15069 in all, are:
+= -- 1115
+> -- 422
+< -- 111
++ -- 218
+- -- 78
+* -- 730
+:= -- 2161
+add.period$ -- 38
+call.type$ -- 20
+change.case$ -- 19
+chr.to.int$ -- 273
+cite$ -- 25
+duplicate$ -- 1083
+empty$ -- 1312
+format.name$ -- 96
+if$ -- 3533
+int.to.chr$ -- 0
+int.to.str$ -- 20
+missing$ -- 204
+newline$ -- 85
+num.names$ -- 19
+pop$ -- 535
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 2
+skip$ -- 1146
+stack$ -- 0
+substring$ -- 649
+swap$ -- 824
+text.length$ -- 20
+text.prefix$ -- 0
+top$ -- 5
+type$ -- 20
+warning$ -- 5
+while$ -- 79
+width$ -- 22
+write$ -- 199
+(There were 3 error messages)
