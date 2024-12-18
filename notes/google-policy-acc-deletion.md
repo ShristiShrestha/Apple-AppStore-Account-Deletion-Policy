@@ -1,5 +1,9 @@
 # Google also requires account deletion feature
 
+## [Policy announcement: April 5, 2023](https://support.google.com/googleplay/android-developer/answer/13411745)
+- To give users more control over their data, we're introducing a new account deletion requirement under our User Data policy. If your app allows users to create an account, then it must also allow users to request for their account to be deleted in the app and through a web resource. 
+- All developers must also update their Data safety form in Play Console, where some information may be displayed on your app’s Data safety section on Google Play. Learn more in our Help Center and blog.
+
 ## [Understanding Google Play’s app account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111?sjid=3269338945200515978-NC)
 - If your app enables account creation, you must:
     - provide users with an in-app path to delete their app accounts and associated data; and 
