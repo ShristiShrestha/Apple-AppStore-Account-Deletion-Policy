@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  17 DEC 2024 14:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  18 DEC 2024 21:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1398,23 +1398,7 @@ File: l3backend-pdftex.def 2024-02-20 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count391
 \l__pdf_internal_box=\box136
 )
-(./IEEE-conference-template-062824.aux
-
-LaTeX Warning: Label `Fig:confirmshaming_patterns' multiply defined.
-
-
-LaTeX Warning: Label `Fig:aesthetic_patterns' multiply defined.
-
-
-LaTeX Warning: Label `Fig:obstructive_patterns' multiply defined.
-
-
-LaTeX Warning: Label `Fig:discriminative_patterns' multiply defined.
-
-
-LaTeX Warning: Label `Tab:all_ops_apps_interactions' multiply defined.
-
-)
+(./IEEE-conference-template-062824.aux)
 \openout1 = `IEEE-conference-template-062824.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 75.
@@ -1501,89 +1485,81 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 
 {/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/mnsymbol/MnSymbolC.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 238--238
+Underfull \hbox (badness 10000) in paragraph at lines 241--241
 [][][][]\OT1/ptm/m/n/8 https://developer.apple.com/support/offering-account-del
 etion-in-your-
  []
 
 [2]
-Overfull \hbox (10.6142pt too wide) in paragraph at lines 257--270
- [][] 
- []
-
-
-Overfull \hbox (4.48666pt too wide) in paragraph at lines 286--286
+Overfull \hbox (4.48666pt too wide) in paragraph at lines 297--297
 []|\OT1/ptm/m/n/8 Consequences| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 287--287
+Underfull \hbox (badness 10000) in paragraph at lines 298--298
 []|\OT1/ptm/m/n/8 Completion
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 289--289
+Underfull \hbox (badness 10000) in paragraph at lines 300--300
 []|\OT1/ptm/m/n/8 Undo
  []
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[3]
-<pdfs/discovery-interactions-boxplots.pdf, id=181, 432.61626pt x 248.93pt>
-File: pdfs/discovery-interactions-boxplots.pdf Graphic file (type pdf)
-<use pdfs/discovery-interactions-boxplots.pdf>
-Package pdftex.def Info: pdfs/discovery-interactions-boxplots.pdf  used on inpu
-t line 373.
-(pdftex.def)             Requested size: 190.91748pt x 98.78195pt.
-
-Overfull \hbox (2.24406pt too wide) in paragraph at lines 416--439
- [][] 
- []
-
-[4 <./pdfs/discovery-interactions-boxplots.pdf>]
-Underfull \vbox (badness 1097) has occurred while \output is active []
-
- [5{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/mnsymbol/MnSymbolD.enc}]
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [6]
+ [3]
+<pdfs/discovery-interactions-boxplots.pdf, id=170, 432.61626pt x 248.93pt>
+File: pdfs/discovery-interactions-boxplots.pdf Graphic file (type pdf)
+<use pdfs/discovery-interactions-boxplots.pdf>
+Package pdftex.def Info: pdfs/discovery-interactions-boxplots.pdf  used on inpu
+t line 386.
+(pdftex.def)             Requested size: 190.91748pt x 98.78195pt.
 
-LaTeX Warning: Citation `Christopher1977' on page 7 undefined on input line 553
+Overfull \hbox (2.24406pt too wide) in paragraph at lines 429--452
+ [][] 
+ []
+
+[4 <./pdfs/discovery-interactions-boxplots.pdf>] [5{/usr/local/texlive/2024/tex
+mf-dist/fonts/enc/dvips/mnsymbol/MnSymbolD.enc}]
+
+LaTeX Warning: Citation `Christopher1977' on page 6 undefined on input line 791
 .
 
 
-LaTeX Warning: Citation `Coram1996' on page 7 undefined on input line 553.
+LaTeX Warning: Citation `Coram1996' on page 6 undefined on input line 791.
 
 
-LaTeX Warning: Citation `Knote16' on page 7 undefined on input line 553.
+LaTeX Warning: Citation `Knote16' on page 6 undefined on input line 791.
 
 
-LaTeX Warning: Citation `Nilsson09' on page 7 undefined on input line 553.
+LaTeX Warning: Citation `Nilsson09' on page 6 undefined on input line 791.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 575--575
+Underfull \hbox (badness 10000) in paragraph at lines 813--813
 \OT1/ptm/m/n/8 Verification
  []
 
 
-Overfull \hbox (5.30235pt too wide) in paragraph at lines 575--575
+Overfull \hbox (5.30235pt too wide) in paragraph at lines 813--813
 []|[]| 
  []
 
 
-Overfull \hbox (5.30235pt too wide) in paragraph at lines 581--581
+Overfull \hbox (5.30235pt too wide) in paragraph at lines 819--819
 []|[]| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 585--585
+Underfull \hbox (badness 10000) in paragraph at lines 823--823
 \OT1/ptm/m/n/8 Confirmation
  []
 
 
-Overfull \hbox (5.30235pt too wide) in paragraph at lines 585--585
+Overfull \hbox (5.30235pt too wide) in paragraph at lines 823--823
 []|[]| 
  []
 
@@ -1592,64 +1568,64 @@ Overfull \hbox (5.30235pt too wide) in paragraph at lines 585--585
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/patterns/basic-intera
 ctions.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> 
 allowed
-<pdfs/patterns/basic-interactions.pdf, id=221, 789.95125pt x 357.335pt>
+<pdfs/patterns/basic-interactions.pdf, id=201, 789.95125pt x 357.335pt>
 File: pdfs/patterns/basic-interactions.pdf Graphic file (type pdf)
 <use pdfs/patterns/basic-interactions.pdf>
 Package pdftex.def Info: pdfs/patterns/basic-interactions.pdf  used on input li
-ne 602.
+ne 840.
 (pdftex.def)             Requested size: 729.72432pt x 256.95912pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/patterns/account-veri
 fied-deletion.pdf): PDF inclusion: found PDF version <1.7>, but at most version
  <1.5> allowed
-<pdfs/patterns/account-verified-deletion.pdf, id=223, 1208.515pt x 438.63875pt>
+<pdfs/patterns/account-verified-deletion.pdf, id=203, 1208.515pt x 438.63875pt>
 
 File: pdfs/patterns/account-verified-deletion.pdf Graphic file (type pdf)
 <use pdfs/patterns/account-verified-deletion.pdf>
 Package pdftex.def Info: pdfs/patterns/account-verified-deletion.pdf  used on i
-nput line 611.
+nput line 849.
 (pdftex.def)             Requested size: 1158.32455pt x 358.33768pt.
 
-Overfull \hbox (0.83557pt too wide) in paragraph at lines 611--613
+Overfull \hbox (0.83557pt too wide) in paragraph at lines 849--851
  [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 613--613
-[]\OT1/ptm/m/n/10 Fig. 4: |Ac-count ver-i-fi-ca-tion based pat-tern uses re-
+Underfull \hbox (badness 10000) in paragraph at lines 851--851
+[]\OT1/ptm/m/n/10 Fig. 5: |Ac-count ver-i-fi-ca-tion based pat-tern uses re-
  []
 
-[7 <./pdfs/patterns/basic-interactions.pdf> <./pdfs/patterns/account-verified-d
-eletion.pdf>]
+
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/patterns/privacy-base
 d-deletion.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1
 .5> allowed
-<pdfs/patterns/privacy-based-deletion.pdf, id=458, 1208.515pt x 371.3875pt>
+<pdfs/patterns/privacy-based-deletion.pdf, id=205, 1208.515pt x 371.3875pt>
 File: pdfs/patterns/privacy-based-deletion.pdf Graphic file (type pdf)
 <use pdfs/patterns/privacy-based-deletion.pdf>
 Package pdftex.def Info: pdfs/patterns/privacy-based-deletion.pdf  used on inpu
-t line 620.
+t line 858.
 (pdftex.def)             Requested size: 1148.28706pt x 271.0116pt.
 
-Overfull \hbox (0.83481pt too wide) in paragraph at lines 620--622
+Overfull \hbox (0.83481pt too wide) in paragraph at lines 858--860
  [][] 
  []
 
-
+[6 <./pdfs/patterns/basic-interactions.pdf> <./pdfs/patterns/account-verified-d
+eletion.pdf>]
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/patterns/email-based-
 deletion.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5
 > allowed
-<pdfs/patterns/email-based-deletion.pdf, id=460, 1226.5825pt x 389.455pt>
+<pdfs/patterns/email-based-deletion.pdf, id=439, 1226.5825pt x 389.455pt>
 File: pdfs/patterns/email-based-deletion.pdf Graphic file (type pdf)
 <use pdfs/patterns/email-based-deletion.pdf>
 Package pdftex.def Info: pdfs/patterns/email-based-deletion.pdf  used on input 
-line 629.
+line 867.
 (pdftex.def)             Requested size: 1166.35454pt x 319.19154pt.
 
-Overfull \hbox (0.84421pt too wide) in paragraph at lines 629--631
+Overfull \hbox (0.84421pt too wide) in paragraph at lines 867--869
  [][] 
  []
 
@@ -1658,130 +1634,131 @@ Overfull \hbox (0.84421pt too wide) in paragraph at lines 629--631
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/patterns/live-based-d
 eletion.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5>
  allowed
-<pdfs/patterns/live-based-deletion.pdf, id=462, 1202.4925pt x 362.35374pt>
+<pdfs/patterns/live-based-deletion.pdf, id=441, 1202.4925pt x 362.35374pt>
 File: pdfs/patterns/live-based-deletion.pdf Graphic file (type pdf)
 <use pdfs/patterns/live-based-deletion.pdf>
 Package pdftex.def Info: pdfs/patterns/live-based-deletion.pdf  used on input l
-ine 638.
+ine 876.
 (pdftex.def)             Requested size: 1142.26457pt x 241.90286pt.
 
-Overfull \hbox (0.83339pt too wide) in paragraph at lines 638--640
+Overfull \hbox (0.83339pt too wide) in paragraph at lines 876--878
  [][] 
  []
 
-[8 <./pdfs/patterns/privacy-based-deletion.pdf> <./pdfs/patterns/email-based-de
-letion.pdf> <./pdfs/patterns/live-based-deletion.pdf>]
 
-LaTeX Warning: Citation `Christopher1977' on page 9 undefined on input line 660
+LaTeX Warning: Citation `Christopher1977' on page 7 undefined on input line 902
 .
 
-
+[7 <./pdfs/patterns/privacy-based-deletion.pdf> <./pdfs/patterns/email-based-de
+letion.pdf> <./pdfs/patterns/live-based-deletion.pdf>]
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-too-good.pdf): PDF inclusion: found PDF version <1.7>, but at most vers
 ion <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-too-good.pdf, id=847, 301.125pt x 465.70383p
+<pdfs/dark-patterns/confirmshaming-too-good.pdf, id=833, 301.125pt x 465.70383p
 t>
 File: pdfs/dark-patterns/confirmshaming-too-good.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-too-good.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-too-good.pdf  used o
-n input line 680.
+n input line 922.
 (pdftex.def)             Requested size: 77.39685pt x 119.69444pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-hily.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-hily.pdf, id=849, 312.16624pt x 454.85246pt>
+<pdfs/dark-patterns/confirmshaming-hily.pdf, id=835, 312.16624pt x 454.85246pt>
 
 File: pdfs/dark-patterns/confirmshaming-hily.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-hily.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-hily.pdf  used on in
-put line 682.
+put line 924.
 (pdftex.def)             Requested size: 77.39685pt x 112.76892pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/mild-ae
 sthetic-securus.pdf): PDF inclusion: found PDF version <1.7>, but at most versi
 on <1.5> allowed
-<pdfs/dark-patterns/mild-aesthetic-securus.pdf, id=857, 280.04625pt x 145.54375
+<pdfs/dark-patterns/mild-aesthetic-securus.pdf, id=843, 280.04625pt x 145.54375
 pt>
 File: pdfs/dark-patterns/mild-aesthetic-securus.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/mild-aesthetic-securus.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/mild-aesthetic-securus.pdf  used on
- input line 694.
+ input line 936.
 (pdftex.def)             Requested size: 77.39685pt x 37.44937pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/aesthet
 ic-manipulation-grammarly-replica.pdf): PDF inclusion: found PDF version <1.7>,
  but at most version <1.5> allowed
-<pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf, id=859, 341.2
+<pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf, id=845, 341.2
 75pt x 250.9375pt>
 File: pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf Graphic f
 ile (type pdf)
 <use pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/aesthetic-manipulation-grammarly-re
-plica.pdf  used on input line 696.
+plica.pdf  used on input line 938.
 (pdftex.def)             Requested size: 77.39685pt x 54.63022pt.
-[9 <./pdfs/dark-patterns/confirmshaming-too-good.pdf> <./pdfs/dark-patterns/con
-firmshaming-hily.pdf>]
+
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/aesthet
 ic-obstruction-contractor.pdf): PDF inclusion: found PDF version <1.7>, but at 
 most version <1.5> allowed
-<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=895, 307.1475pt x 
+<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=849, 307.1475pt x 
 384.43625pt>
 File: pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf Graphic file (typ
 e pdf)
 <use pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/aesthetic-obstruction-contractor.pd
-f  used on input line 708.
+f  used on input line 950.
 (pdftex.def)             Requested size: 77.39685pt x 91.05405pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/obstruc
 tive-eventbrite.pdf): PDF inclusion: found PDF version <1.7>, but at most versi
 on <1.5> allowed
-<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=897, 334.24875pt x 360.34625
+<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=851, 334.24875pt x 360.34625
 pt>
 File: pdfs/dark-patterns/obstructive-eventbrite.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/obstructive-eventbrite.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/obstructive-eventbrite.pdf  used on
- input line 710.
+ input line 952.
 (pdftex.def)             Requested size: 77.39685pt x 82.74147pt.
+[8 <./pdfs/dark-patterns/confirmshaming-too-good.pdf> <./pdfs/dark-patterns/con
+firmshaming-hily.pdf> <./pdfs/dark-patterns/mild-aesthetic-securus.pdf> <./pdfs
+/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf>]
 
-LaTeX Warning: Reference `Tab:info_to_users' on page 10 undefined on input line
- 719.
+LaTeX Warning: Reference `Tab:info_to_users' on page 9 undefined on input line 
+961.
 
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/dispara
 te-spirit-replica.pdf): PDF inclusion: found PDF version <1.7>, but at most ver
 sion <1.5> allowed
-<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=911, 334.24875pt x 491.272
-22pt>
+<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=1016, 334.24875pt x 491.27
+222pt>
 File: pdfs/dark-patterns/disparate-spirit-replica.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/disparate-spirit-replica.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/disparate-spirit-replica.pdf  used 
-on input line 735.
+on input line 977.
 (pdftex.def)             Requested size: 77.39685pt x 111.43063pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-down.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-down.pdf, id=913, 411.5375pt x 366.36874pt>
+<pdfs/dark-patterns/confirmshaming-down.pdf, id=1018, 411.5375pt x 366.36874pt>
+
 File: pdfs/dark-patterns/confirmshaming-down.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-down.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-down.pdf  used on in
-put line 737.
+put line 979.
 (pdftex.def)             Requested size: 92.87622pt x 82.68097pt.
-[10 <./pdfs/dark-patterns/mild-aesthetic-securus.pdf> <./pdfs/dark-patterns/aes
-thetic-manipulation-grammarly-replica.pdf> <./pdfs/dark-patterns/aesthetic-obst
-ruction-contractor.pdf> <./pdfs/dark-patterns/obstructive-eventbrite.pdf> <./pd
-fs/dark-patterns/disparate-spirit-replica.pdf> <./pdfs/dark-patterns/confirmsha
-ming-down.pdf>] [11] [12] (./IEEE-conference-template-062824.bbl)
+[9 <./pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf> <./pdfs/dark-pat
+terns/obstructive-eventbrite.pdf> <./pdfs/dark-patterns/disparate-spirit-replic
+a.pdf> <./pdfs/dark-patterns/confirmshaming-down.pdf>] [10] [11]
+(./IEEE-conference-template-062824.bbl)
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -1793,7 +1770,7 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[13] (./IEEE-conference-template-062824.aux
+[12] (./IEEE-conference-template-062824.aux
 * soulpos - computing points - it may take a few seconds *
 \openout4 = `IEEE-conference-template-062824.upb'.
 
@@ -1807,76 +1784,30 @@ L3 programming layer <2024-02-20>
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: There were multiply-defined labels.
-
-
-Package rerunfilecheck Warning: File `IEEE-conference-template-062824.out' has 
-changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `IEEE-conference-template-062824.out
-':
-(rerunfilecheck)             Before: 4A8EFDAD6B9277073B07FF93D9B5A595;4959
-(rerunfilecheck)             After:  ADABAA3A00106F417C7DFBC02EDE17A3;4501.
+Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
+ changed.
+(rerunfilecheck)             Checksum: 305C65815BA460DB5F3EDBB2EAB3382C;4731.
  ) 
 Here is how much of TeX's memory you used:
- 45639 strings out of 474116
- 1030871 string characters out of 5743682
- 1988187 words of memory out of 5000000
- 67159 multiletter control sequences out of 15000+600000
+ 45994 strings out of 474116
+ 1041929 string characters out of 5743682
+ 1976187 words of memory out of 5000000
+ 67524 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,14n,101p,1320b,891s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{table.caption.25} has been referenced but does not 
-exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{figure.caption.24} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{figure.caption.23} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{figure.caption.22} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{figure.caption.21} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{section*.27} has been referenced but does not exist
-, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsubsection.4.6.2} has been referenced but does n
-ot exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsubsection.4.6.1} has been referenced but does n
-ot exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsection.4.6} has been referenced but does not ex
-ist, replaced by a fixed one
-
-</usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol7.pfb><
-/usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol8.pfb></
-usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></u
+ 99i,14n,101p,1405b,2135s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol7.pfb
+></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol8.pfb>
+</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></u
 sr/local/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/t
 exlive/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/20
 24/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-d
 ist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (13 pages, 1581923 bytes)
+Output written on IEEE-conference-template-062824.pdf (12 pages, 1572147 bytes)
 .
 PDF statistics:
- 1444 PDF objects out of 1728 (max. 8388607)
- 880 compressed objects within 9 object streams
- 94 named destinations out of 1000 (max. 500000)
- 423 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1416 PDF objects out of 1440 (max. 8388607)
+ 854 compressed objects within 9 object streams
+ 84 named destinations out of 1000 (max. 500000)
+ 399 words of extra memory for PDF output out of 10000 (max. 10000000)
 
