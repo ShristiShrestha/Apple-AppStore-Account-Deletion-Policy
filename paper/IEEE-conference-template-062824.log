@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  18 DEC 2024 21:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  19 DEC 2024 22:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1754,7 +1754,7 @@ File: pdfs/dark-patterns/confirmshaming-down.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-down.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-down.pdf  used on in
 put line 979.
-(pdftex.def)             Requested size: 92.87622pt x 82.68097pt.
+(pdftex.def)             Requested size: 77.39685pt x 68.9008pt.
 [9 <./pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf> <./pdfs/dark-pat
 terns/obstructive-eventbrite.pdf> <./pdfs/dark-patterns/disparate-spirit-replic
 a.pdf> <./pdfs/dark-patterns/confirmshaming-down.pdf>] [10] [11]
@@ -1803,7 +1803,7 @@ sr/local/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/t
 exlive/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/20
 24/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-d
 ist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (12 pages, 1572147 bytes)
+Output written on IEEE-conference-template-062824.pdf (12 pages, 1572153 bytes)
 .
 PDF statistics:
  1416 PDF objects out of 1440 (max. 8388607)
