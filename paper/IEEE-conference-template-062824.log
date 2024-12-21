@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  19 DEC 2024 22:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  20 DEC 2024 23:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1795,7 +1795,7 @@ Here is how much of TeX's memory you used:
  67524 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,14n,101p,1405b,2135s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,14n,101p,1811b,2135s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol7.pfb
 ></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol8.pfb>
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></u
@@ -1803,11 +1803,11 @@ sr/local/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/t
 exlive/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/20
 24/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-d
 ist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (12 pages, 1572153 bytes)
+Output written on IEEE-conference-template-062824.pdf (12 pages, 1574121 bytes)
 .
 PDF statistics:
- 1416 PDF objects out of 1440 (max. 8388607)
- 854 compressed objects within 9 object streams
+ 1417 PDF objects out of 1440 (max. 8388607)
+ 855 compressed objects within 9 object streams
  84 named destinations out of 1000 (max. 500000)
  399 words of extra memory for PDF output out of 10000 (max. 10000000)
 
