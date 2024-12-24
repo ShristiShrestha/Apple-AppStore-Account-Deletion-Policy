@@ -180,9 +180,13 @@ Existing studies on account deletion implementation reveal dark patterns, such a
 	
 	\begin{comment}
 	\item \textbf{RQ3:~Do the privacy policies of apps reflect the account deletion policy?~}{Under this research question, we seek to identify how account deletion is addressed in apps’ privacy policies. Our objective is to study the influence of the Apple's policy on on apps in exercising users' privacy choices.}
-	\end{comment}
 	
 	\item \textbf{\hl{RQ3:~How do app developers perceive the account deletion policy?~}}\hl{To answer this question, we conduct an interview with mobile app developers. Our goal is to understand different strategies that developers employ to comply with the policy.}
+	\end{comment}
+	
+	%Similar to Apple's requirement policy, apps that allow users to create an account, must also allow to request for their account to be deleted from within or outside the app. 
+	\item \textbf{RQ3:~Do apps comply with the account deletion feature requirement imposed by other appstores?~}{In April 2023, Google announced the account deletion feature requirement in PlayStore. The requirement requires account deletion within and outside the app, and also mandates developers to provide a URL that enables such deletion. Under this research question, we investigate whether and/or how apps comply to the feature requirement imposed by different appstores.}
+
 \end{itemize}
 
 % previously: Data and Approach
@@ -238,7 +242,9 @@ We selected five apps in each category. To diversify our app selection, we handp
 
 \subsection{Approach}
 \label{subsec:approach}
-To conduct our analysis, two judges are tasked with reviewing each app manually, collect screenshots, and log their experiences. All judges hold professional degrees in software development and have an average of 3 years in mobile app design and development. A meeting is held initially to draft an evaluation framework as judges examine each app independently. In the meeting, each judge installs three random apps of their choice, sets up an account, and explores the app for at least 2-3 minutes. Then, judges navigate to the account delete feature and log their experiences with the deletion. Based on Apple's~\footnote{https://developer.apple.com/support/offering-account-deletion-in-your-app/} design guidelines and key findings of our initial meeting, we \hl{identify four metrics to evaluate the deletion feature, each} described as follows:
+To conduct our analysis, two judges initially review each app manually, collect screenshots, and log their experiences. All judges hold professional degrees in software development and have an average of 3 years in mobile app design and development. Judges examine each app on their iPhone 13 (iOS 17.5.1). Starting from the home screen (app's entry), each judge looks for the account deletion feature under the Account and the Settings pages. If needed, resources beyond the app, such as Frequently Asked Questions (FAQs), Customer Support, and privacy policies are also explored. A second meeting is held to discuss and resolve any conflicts. For our analysis, we prepare an evaluation protocol from Apple's~\footnote{https://developer.apple.com/support/offering-account-deletion-in-your-app/} design guidelines, which assess the deletion feature on four aspects described as follows:
+
+% A meeting is held initially to draft an evaluation framework as judges examine each app independently. In the meeting, each judge installs three random apps of their choice, sets up an account, and explores the app for at least 2-3 minutes. Then, judges navigate to the account delete feature and log their experiences with the deletion. 
 
 \begin{itemize}
 	% discovery to completion interactions, intermediate steps, deletion mechanisms
@@ -307,13 +313,12 @@ To conduct our analysis, two judges are tasked with reviewing each app manually,
 	\label{Tab:eval_code_info_to_users}
 \end{table}
 
-For our detailed analysis, judges examine each app on their iPhone 13 (iOS 17.5.1). Starting from the home screen (app's entry), judges look for the account deletion feature under the Account and the Settings pages. If needed, resources beyond the app, such as Frequently Asked Questions (FAQs), Customer Support, and privacy policies are also explored. All screens related to the deletion feature are collected and evaluated on four metrics (e.g. compliance, informativeness) as described before. A second meeting is held to discuss and resolve conflicts among judges. Our supplemental data provides detailed information on our evaluation protocol and individual apps' findings. 
+%For our detailed analysis, judges examine each app on their iPhone 13 (iOS 17.5.1). Starting from the home screen (app's entry), judges look for the account deletion feature under the Account and the Settings pages. If needed, resources beyond the app, such as Frequently Asked Questions (FAQs), Customer Support, and privacy policies are also explored. All screens related to the deletion feature are collected and evaluated on four metrics (e.g. compliance, informativeness) as described before. A second meeting is held to discuss and resolve conflicts among judges. Our supplemental data provides detailed information on our evaluation protocol and individual apps' findings. 
 
 % previously "Findings"
 \section{Findings}
 \label{sec:findings}
-\hl{In this section, we present our findings on the account deletion feature integrated in our apps (Table}~\ref{Tab:apps_summary}) \hl{using the approach described in Section}~\ref{subsec:approach}. Most of our apps allow users to initiate account deletion, indicating
-compliance to the Apple's feature requirement. However, we also uncovered multiple violations of Apple's design guidelines intended to dissuade users from completing the deletion process. Violations include incomplete or hard-to-locate feature, lack of necessary information on account deletion, and tricky interfaces. Our main findings are as follows:
+\hl{In this section, we present our findings on the account deletion feature integrated in our apps (Table}~\ref{Tab:apps_summary}) \hl{using the approach described in Section}~\ref{subsec:approach}. Most of our apps allow users to initiate account deletion, which indicates compliance to the Apple's feature requirement. However, we also uncovered multiple violations of Apple's design guidelines intended to dissuade users from completing the deletion process. Violations include incomplete or hard-to-locate feature, lack of necessary information on account deletion, and tricky interfaces. Our main findings are as follows:
 
 %previous title: Compliance with the Apple's Policy
 \subsection{Compliance with the Feature Requirement}
