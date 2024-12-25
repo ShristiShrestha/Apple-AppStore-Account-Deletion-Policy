@@ -40,10 +40,25 @@ C.~B{\"o}sch, B.~Erb, F.~Kargl, H.~Kopp, and S.~Pfattheicher, ``Tales from the
   dark side: Privacy dark strategies and privacy dark patterns,''
   \emph{Proceedings on Privacy Enhancing Technologies}, 2016.
 
-\bibitem{Schaffner22}
-B.~Schaffner, N.~A. Lingareddy, and M.~Chetty, ``Understanding account deletion
-  and relevant dark patterns on social media,'' \emph{Proceedings of the ACM on
-  Human-Computer Interaction}, vol.~6, pp. 1--43, 2022.
+\bibitem{Christopher1977}
+C.~Alexander, \emph{A Pattern Language}.\hskip 1em plus 0.5em minus 0.4em\relax
+  Oxford University Press, 1977.
+
+\bibitem{Coram1996}
+T.~Coram and J.~Lee, ``Experiences--a pattern language for user interface
+  design,'' in \emph{Proc. of Joint Pattern Languages of Programs Conferences
+  PLOP}, 1996, pp. 1--16.
+
+\bibitem{Knote16}
+R.~Knote, H.~Baraki, M.~S{\"o}llner, K.~Geihs, and J.~M. Leimeister, ``From
+  requirement to design patterns for ubiquitous computing applications,'' in
+  \emph{Proceedings of the European Conference on Pattern Languages of
+  Programs}, 2016, pp. 1--11.
+
+\bibitem{Nilsson09}
+E.~G. Nilsson, ``Design patterns for user interface for mobile applications,''
+  \emph{Advances in Engineering Software}, vol.~40, no.~12, pp. 1318--1328,
+  2009.
 
 \bibitem{Susser19}
 D.~Susser, B.~Roessler, and H.~Nissenbaum, ``Technology, autonomy, and
@@ -83,6 +98,11 @@ C.~M. Gray, S.~S. Chivukula, and A.~Lee, ``What kind of work do" asshole
 C.~M. Gray, Y.~Kou, B.~Battles, J.~Hoggatt, and A.~L. Toombs, ``The dark
   (patterns) side of ux design,'' in \emph{Proceedings of the CHI conference on
   human factors in computing systems}, 2018, pp. 1--14.
+
+\bibitem{Schaffner22}
+B.~Schaffner, N.~A. Lingareddy, and M.~Chetty, ``Understanding account deletion
+  and relevant dark patterns on social media,'' \emph{Proceedings of the ACM on
+  Human-Computer Interaction}, vol.~6, pp. 1--43, 2022.
 
 \bibitem{Gunawan21}
 J.~GUNAWAN, A.~PRADEEP, D.~CHOFFNES, W.~HARTZOG, and C.~WILSON, ``A comparative

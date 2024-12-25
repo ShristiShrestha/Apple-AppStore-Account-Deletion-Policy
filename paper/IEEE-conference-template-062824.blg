@@ -23,10 +23,6 @@ Repeated entry---line 53 of file bibliography.bib
  : ,  AUTHOR       =   {}
 (Error may have been on previous line)
 I'm skipping whatever remains of this entry
-Warning--I didn't find a database entry for "Christopher1977"
-Warning--I didn't find a database entry for "Coram1996"
-Warning--I didn't find a database entry for "Knote16"
-Warning--I didn't find a database entry for "Nilsson09"
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
@@ -37,45 +33,45 @@ Warning--empty year in
 Warning--empty journal in Gunawan21
 
 Done.
-You've used 20 entries,
+You've used 24 entries,
             4087 wiz_defined-function locations,
-            945 strings with 11525 characters,
-and the built_in function-call counts, 15069 in all, are:
-= -- 1115
-> -- 422
-< -- 111
-+ -- 218
-- -- 78
-* -- 730
-:= -- 2161
-add.period$ -- 38
-call.type$ -- 20
-change.case$ -- 19
-chr.to.int$ -- 273
-cite$ -- 25
-duplicate$ -- 1083
-empty$ -- 1312
-format.name$ -- 96
-if$ -- 3533
+            965 strings with 12112 characters,
+and the built_in function-call counts, 17921 in all, are:
+= -- 1339
+> -- 480
+< -- 136
++ -- 250
+- -- 87
+* -- 856
+:= -- 2581
+add.period$ -- 46
+call.type$ -- 24
+change.case$ -- 22
+chr.to.int$ -- 333
+cite$ -- 29
+duplicate$ -- 1285
+empty$ -- 1571
+format.name$ -- 107
+if$ -- 4211
 int.to.chr$ -- 0
-int.to.str$ -- 20
-missing$ -- 204
-newline$ -- 85
-num.names$ -- 19
-pop$ -- 535
+int.to.str$ -- 24
+missing$ -- 238
+newline$ -- 97
+num.names$ -- 23
+pop$ -- 617
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 1146
+skip$ -- 1375
 stack$ -- 0
-substring$ -- 649
-swap$ -- 824
-text.length$ -- 20
+substring$ -- 790
+swap$ -- 982
+text.length$ -- 25
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 20
+type$ -- 24
 warning$ -- 5
-while$ -- 79
-width$ -- 22
-write$ -- 199
+while$ -- 95
+width$ -- 26
+write$ -- 235
 (There were 3 error messages)
