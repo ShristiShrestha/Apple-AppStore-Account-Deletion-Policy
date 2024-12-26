@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  26 DEC 2024 16:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  26 DEC 2024 16:29
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1633,17 +1633,9 @@ Before submitting the final camera ready copy, remember to:
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
  ***********
-
-
-Package rerunfilecheck Warning: File `IEEE-conference-template-062824.out' has 
-changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `IEEE-conference-template-062824.out
-':
-(rerunfilecheck)             Before: 6E900825F2D63F04A89FE55778842F0F;4611
-(rerunfilecheck)             After:  9824CC9FF4F647876CA02E951C3171DF;4576.
+Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
+ changed.
+(rerunfilecheck)             Checksum: AE65CE0CD28BE8BC4C903D9F87E87E4B;4586.
  ) 
 Here is how much of TeX's memory you used:
  45938 strings out of 474116
@@ -1663,7 +1655,7 @@ ocal/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texli
 ve/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/t
 exmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/
 fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (10 pages, 1048539 bytes)
+Output written on IEEE-conference-template-062824.pdf (10 pages, 1048407 bytes)
 .
 PDF statistics:
  668 PDF objects out of 1000 (max. 8388607)
