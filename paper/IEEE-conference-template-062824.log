@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  25 DEC 2024 23:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  26 DEC 2024 12:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1556,57 +1556,118 @@ nput line 947.
 
 
 LaTeX Warning: Reference `Fig:aesthetic_patterns' on page 7 undefined on input 
-line 965.
+line 954.
 
 
 LaTeX Warning: Reference `Fig:aesthetic_patterns' on page 7 undefined on input 
-line 965.
+line 954.
 
 
-Underfull \hbox (badness 1917) in paragraph at lines 965--966
+Underfull \hbox (badness 1917) in paragraph at lines 954--955
  \OT1/ptm/m/it/10 2) Aes-thetic Ma-nip-u-la-tion:: [][][]  \OT1/ptm/m/n/10 De-s
 ign-ers use attention-
  []
 
 
 LaTeX Warning: Reference `Fig:obstructive_patterns' on page 7 undefined on inpu
-t line 981.
+t line 959.
 
 
 LaTeX Warning: Reference `Fig:obstructive_patterns' on page 7 undefined on inpu
-t line 981.
+t line 959.
+
+
+LaTeX Warning: Reference `Fig:discriminative_patterns' on page 7 undefined on i
+nput line 975.
+
+
+LaTeX Warning: Reference `Fig:discriminative_patterns' on page 7 undefined on i
+nput line 975.
 
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/dispara
 te-spirit-replica.pdf): PDF inclusion: found PDF version <1.7>, but at most ver
 sion <1.5> allowed
-<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=250, 334.24875pt x 491.272
+<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=248, 334.24875pt x 491.272
 22pt>
 File: pdfs/dark-patterns/disparate-spirit-replica.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/disparate-spirit-replica.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/disparate-spirit-replica.pdf  used 
-on input line 1075.
-(pdftex.def)             Requested size: 77.39685pt x 111.43063pt.
+on input line 1032.
+(pdftex.def)             Requested size: 72.23969pt x 106.17618pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-down.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-down.pdf, id=252, 411.5375pt x 366.36874pt>
+<pdfs/dark-patterns/confirmshaming-down.pdf, id=249, 411.5375pt x 366.36874pt>
 File: pdfs/dark-patterns/confirmshaming-down.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-down.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-down.pdf  used on in
-put line 1077.
-(pdftex.def)             Requested size: 77.39685pt x 68.9008pt.
+put line 1037.
+(pdftex.def)             Requested size: 72.23969pt x 64.31114pt.
+
+
+pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
+shaming-hily.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
+<1.5> allowed
+<pdfs/dark-patterns/confirmshaming-hily.pdf, id=250, 312.16624pt x 454.85246pt>
+
+File: pdfs/dark-patterns/confirmshaming-hily.pdf Graphic file (type pdf)
+<use pdfs/dark-patterns/confirmshaming-hily.pdf>
+Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-hily.pdf  used on in
+put line 1042.
+(pdftex.def)             Requested size: 72.23969pt x 105.25932pt.
+
+
+pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/mild-ae
+sthetic-securus.pdf): PDF inclusion: found PDF version <1.7>, but at most versi
+on <1.5> allowed
+<pdfs/dark-patterns/mild-aesthetic-securus.pdf, id=251, 280.04625pt x 145.54375
+pt>
+File: pdfs/dark-patterns/mild-aesthetic-securus.pdf Graphic file (type pdf)
+<use pdfs/dark-patterns/mild-aesthetic-securus.pdf>
+Package pdftex.def Info: pdfs/dark-patterns/mild-aesthetic-securus.pdf  used on
+ input line 1047.
+(pdftex.def)             Requested size: 72.23969pt x 37.54288pt.
+
+
+pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/aesthet
+ic-obstruction-contractor.pdf): PDF inclusion: found PDF version <1.7>, but at 
+most version <1.5> allowed
+<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=252, 307.1475pt x 
+384.43625pt>
+File: pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf Graphic file (typ
+e pdf)
+<use pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf>
+Package pdftex.def Info: pdfs/dark-patterns/aesthetic-obstruction-contractor.pd
+f  used on input line 1052.
+(pdftex.def)             Requested size: 72.23969pt x 90.41878pt.
+
+
+pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/obstruc
+tive-eventbrite.pdf): PDF inclusion: found PDF version <1.7>, but at most versi
+on <1.5> allowed
+<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=253, 334.24875pt x 360.34625
+pt>
+File: pdfs/dark-patterns/obstructive-eventbrite.pdf Graphic file (type pdf)
+<use pdfs/dark-patterns/obstructive-eventbrite.pdf>
+Package pdftex.def Info: pdfs/dark-patterns/obstructive-eventbrite.pdf  used on
+ input line 1057.
+(pdftex.def)             Requested size: 72.23969pt x 77.8798pt.
 
 Underfull \vbox (badness 2600) has occurred while \output is active []
 
  [7]
+[8 <./pdfs/dark-patterns/disparate-spirit-replica.pdf> <./pdfs/dark-patterns/co
+nfirmshaming-down.pdf> <./pdfs/dark-patterns/confirmshaming-hily.pdf> <./pdfs/d
+ark-patterns/mild-aesthetic-securus.pdf> <./pdfs/dark-patterns/aesthetic-obstru
+ction-contractor.pdf> <./pdfs/dark-patterns/obstructive-eventbrite.pdf>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [8 <./pdfs/dark-patterns/disparate-spirit-replica.pdf> <./pdfs/dark-patterns/c
-onfirmshaming-down.pdf>] [9] (./IEEE-conference-template-062824.bbl)
+ [9]
+(./IEEE-conference-template-062824.bbl)
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -1634,13 +1695,13 @@ LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
  changed.
-(rerunfilecheck)             Checksum: B1116C9B6DB04726BABBA511D4177B32;4586.
+(rerunfilecheck)             Checksum: 3C12E751F9330401E8C66021E1E1BD92;4578.
  ) 
 Here is how much of TeX's memory you used:
- 45905 strings out of 474116
- 1037478 string characters out of 5743682
+ 45948 strings out of 474116
+ 1039338 string characters out of 5743682
  1957187 words of memory out of 5000000
- 67444 multiletter control sequences out of 15000+600000
+ 67487 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,14n,101p,1811b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1652,11 +1713,11 @@ sr/local/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/t
 exlive/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/20
 24/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-d
 ist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (10 pages, 623964 bytes).
-
+Output written on IEEE-conference-template-062824.pdf (10 pages, 1147755 bytes)
+.
 PDF statistics:
- 606 PDF objects out of 1000 (max. 8388607)
- 436 compressed objects within 5 object streams
+ 656 PDF objects out of 1000 (max. 8388607)
+ 459 compressed objects within 5 object streams
  75 named destinations out of 1000 (max. 500000)
- 270 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 278 words of extra memory for PDF output out of 10000 (max. 10000000)
 

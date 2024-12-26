@@ -791,7 +791,7 @@ The second most frequently mentioned detail is the duration of the deletion proc
 	5       2
 	6       2
 \end{comment}
-Fig.~\ref{Fig:info_num_apps_per_info_count} shows the number of apps in relation to the number of information they provide to users during the account deletion process. Three apps do not offer any details regarding deletion; for example, the AARP app only provides a customer support phone number. Similarly, the Eventbrite app requires users to specify their reason for leaving as well as their account password for verification purposes. On the other hand, four apps—Threads, Microsoft Word, Duolingo, and Cinemark—are the most transparent about their deletion practices. These apps provide comprehensive information, including the time required for deletion, the consequences of deleting an account, notifications related to the process, alternatives to deletion, and options for undoing the deletion. Most apps only provide one information, i.e., deletion consequences (I3). Overall, the majority of our apps offer limited details on their account deletion practices to their end-users.
+Fig.~\ref{Fig:info_num_apps_per_info_count} shows the number of apps in relation to the number of information they provide to users during the account deletion process. Three apps do not offer any details about deletion; for example, the AARP app only provides a customer support phone number. Similarly, the Eventbrite app requires users to specify their reason for leaving and their account password for verification before deleting their account. On the other hand, four apps—Threads, Microsoft Word, Duolingo, and Cinemark—are the most transparent about their deletion practices. These apps provide comprehensive information, including the time needed to complete deletion, the consequences of deletion, alternatives to deletion, the method to undo deletion, and links to more details on deletion. Furthermore, most apps only provide one piece of information, such as the consequences of deletion. Overall, the majority of our apps offer limited details on their account deletion practices to their end-users.
 
 % For instance, the Olive Garden app opens its privacy policy when users click the "delete account" element. The privacy policy allows submitting a "delete personal information" request but provides no details on deletion. Similarly, the EventBrite app lacks an informative process but requires users to set up a password for the account and ask for reasons for leaving the app. Upon completion, the app also does not provide any feedback on deletion.
 
@@ -924,7 +924,7 @@ Fig.~\ref{Fig:info_num_apps_per_info_count} shows the number of apps in relation
 
 \end{comment}
 
-\subsection{ Dark Patterns}
+\subsection{Dark Patterns}
 \label{sec:dark_patterns}
 Patterns, introduced initially to solve design problems~\cite{Christopher1977}, can also be misused to exploit end-users~\cite{Susser19}. Brignull introduced the concept of ``dark patterns," that are deceptive designs created to benefit designers~\cite{Brignull10}. These patterns influence user behaviors in a predictable way, guiding them away from their original goals~\cite{Brignull15}. Studies have explored dark patterns in the fields of e-commerce sites~\cite{Mathur19}, cookie consent collection mechanisms~\cite{Soe20}, and privacy-protecting settings~\cite{Bosch16}. Offering an account deletion functionality potentially turns users away from the app. Also, as per the guidelines, account deletion should remove all user data and activities. For apps that rely on user data for profiling and marketing, facilitating an easy account deletion is counterproductive to their business. Studies have shown that apps use shady practices to divert users from permanently removing their accounts. Strategies include confusing designs to mislead users about the deletion process~\cite{Gray20}\cite{Gray18}. In more extreme cases, users are forced to abandon the process mid-way, being redirected or interrupted~\cite{Liu22}\cite{Schaffner22}\cite{Gunawan21}.
 
@@ -946,17 +946,6 @@ As a part of our usability study, we seek to identify dark patterns adopted for 
 \subsubsection{Confirmshaming}
 This pattern uses emotion-evoking tactics through textual and visual elements. The goal is to trick users into feeling shame, guilt, fear, and anxiety~\cite {Brignull10}. For example, the Too Good To Go app uses a ``sad" icon and guilt-traps users into thinking they might miss out on important opportunities if they delete their accounts~(Fig.~\ref{Fig:confirmshaming_patterns}, left). Similarly, apps also influence users using deletion-abandoning texts, like ``Give another chance," ``Nevermind," ``Nope, Go Back," and ``Changed my mind" on deletion-cancelling elements (e.g. buttons). The wordings of these texts are persuasive and informal, whereas texts used in deletion-oriented elements are neutral and formal. Such discrepancies indicate that apps tend to emotionally appeal and sway users away from deleting their accounts.
 
-\begin{comment}
-\begin{figure}[ht]
-	\centering
-	\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-too-good.pdf}
-	\hspace{5pt}
-	\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-hily.pdf}
-	\caption{Examples of Confirmshaming pattern that use emojis (left) and deletion-abandoning texts on deletion-confirming buttons (right) to influence users into choosing the non-deletion option.}
-	\label{Fig:confirmshaming_patterns}
-\end{figure}
-\end{comment}
-
 %\subsubsection{Interface Interference}
 %Under this pattern, system interfaces are altered to influence users into choosing specific actions over others~\cite{Gray18}. Brignull et al. describe this type of manipulation as Visual Interference, where the interface style and visual presentation steer users toward confident choices. In our apps, we uncovered deceptive designs through aesthetic manipulation and disruption of normal app navigation. 
 
@@ -964,32 +953,10 @@ This pattern uses emotion-evoking tactics through textual and visual elements. T
 
 \subsubsection{Aesthetic Manipulation:}~Designers use attention-grabbing and asymmetric styles (e.g., colors, font weights) on selective elements to nudge users towards the intended choice~\cite{Gaver1991}\cite{Gray18}. In our apps, we found this pattern at varying intensity levels: mild and aggressive. Fig.~\ref{Fig:aesthetic_patterns}~(left) illustrates a mild form of manipulation from the Securus app. The screen shows two buttons of the same colors in the background and the text. However, the bold ``Cancel" button looks more prominent than the ``Confirm" button. Fig.~\ref{Fig:aesthetic_patterns}~(right) shows an aggressive form of this pattern from the Grammarly app. The screen shows a confirmation dialogue in which the ``No, take me back" button is visually more appealing than the ``Yes, continue with account deletion" button. 
 
-\begin{comment}
-\begin{figure}[ht]
-	\centering
-	\raisebox{0.25\height}{\includegraphics[width=0.15\textwidth, trim=0 5 0 5, clip]{pdfs/dark-patterns/mild-aesthetic-securus.pdf}}
-	\hspace{5pt}
-	\includegraphics[width=0.15\textwidth, trim=0 5 0 5, clip]{pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf}
-	\caption{Examples of Aesthetic Manipulation that use asymmetric styles to emphasize non-deletion elements (Cancel) through heavier fonts and a darker background color.}
-	\label{Fig:aesthetic_patterns}
-\end{figure}
-\end{comment}
-
 % Four apps implement this type of obstruction by positioning elements at less normative locations. 
 % subsection{Aesthetic Obstruction}
 % Under this pattern, apps employ aesthetic manipulation to disrupt normative user experience and hindering seamless app navigation. A design is obstructive when users are interrupted or blocked from achieving their goals due to adding unnecessary friction~\cite{Mathur19}\cite{Gray18}.
 Another example is the use of smaller texts on deletion-oriented elements, eventually affecting the element's visibility. Fig.~\ref{Fig:obstructive_patterns} (right) shows an example from the Eventbrite app where the text on the "close account" element is smaller than the rest of the elements shown on the screen. Besides, we also found instances of spatial manipulation in which the deletion-confirming element is placed at less normative location. Fig.~\ref{Fig:obstructive_patterns} (left) shows an example from the Contractor+ app in which the ``confirm \& delete" button is positioned on the left and appears visually subdued by the ``Cancel" button on the right. 
-
-\begin{comment}
-\begin{figure}[ht]
-	\centering
-	\includegraphics[width=0.15\textwidth, trim=0 3 0 20, clip]{pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf}
-	\hspace{5pt}
-	\includegraphics[width=0.15\textwidth, trim=0 3 0 0, clip]{pdfs/dark-patterns/obstructive-eventbrite.pdf}
-	\caption{Other examples of Aesthetic Manipulation pattern that place deletion-focused elements at less normative locations (left) and use smaller texts (right).}
-	\label{Fig:obstructive_patterns}
-\end{figure}
-\end{comment}
 
 %\textit{Hidden Information:~}This pattern includes hiding or delaying options or content relevant to users~\cite{Gray18}. Some examples from literature are Hidden Costs~\cite{Brignull10}, Price Comparison Prevention~\cite{Brignull10}, and Hidden Legalese Stipulations~\cite{Bosch16}. In our analysis, we found that the Kohl's app limits a user's ability to delete their account by hiding the deletion option. In the app, the delete-confirming button is inaccessible. Similarly, we found three apps that do not communicate any details about account deletion to users. The AARP app directly asks to call the support, and the Olive Garden app loads its privacy policy. The EventBrite app collects reasons for leaving the app, asks users to enter their password, and submits the deletion request. Users of these apps often pursue account deletion without sufficient information or are forced to spend extra time browsing resources on account deletion on the apps' websites. 
 
@@ -1008,17 +975,6 @@ Under this pattern, users are interrupted or blocked from finding the account de
 In this pattern, apps treat one group of users differently, mostly putting them at a disadvantage~\cite{Mathur21}. The treatment can be covert in effect as users may be unaware of such differential treatment~\cite{Hannak14}. Of the five apps that use privacy forms to collect account deletion requests, the {Spirit Airlines} app accepts requests only from users residing in seven states~(Fig.~\ref{Fig:discriminative_patterns}, left). In our account setup, we provided a random location, which unfortunately did not belong to any of the given states. As there is no option to apply as a user outside of those seven states, our deletion requests could not be fulfilled due to the address mismatch. Similarly, the {Down Hookup \& Dating} app~(Fig.~\ref{Fig:discriminative_patterns}, right) demonstrates a discriminatory trait through a confirmshaming text towards users who intend to delete their accounts. In particular, the app warns that \textit{``users will have lower priority"} in the future if they wish to join later after deleting their accounts. 
 
 % Can't use this line since CCPA does not recognize account deletion as one of the privacy choices: As per the CCPA regulations, apps should not violate users in exercising their privacy choices~\footnote{https://oag.ca.gov/privacy/ccpa}.
-
-\begin{comment}
-\begin{figure}[ht]
-	\centering
-	\includegraphics[width=0.15\textwidth, trim=0 0 0 10, clip]{pdfs/dark-patterns/disparate-spirit-replica.pdf}
-	\hspace{5pt}
-	\raisebox{0.15\height}{\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-down.pdf}}
-	\caption{Examples of Disparate Treatment pattern that allow account deletion only from users residing in specific locations (left) and show a fear-instilling statement directed towards users who exercise account deletion (right).}
-	\label{Fig:discriminative_patterns}
-\end{figure}
-\end{comment}
 
 %Three temporal dark patterns are also identified in our apps. These patterns influence users over time rather than through static interfaces. An example is "Nagging," where users are constantly reminded to perform a specific task repeatedly~\cite{Gray21}. Each of these patterns is described below in detail:
 
@@ -1069,15 +1025,73 @@ The second form of barrier is the obscure names used to indicate the deletion el
 \subsubsection{Nagging}
 Apps also hinder the navigation of deletion process by repeating intermediate steps. Five apps confirm user's intention to delete twice at different locations. Also, 19 apps implement both action confirmation and user/account authentication on separate locations. We argue that such implementation nags users by indulging users through verifications. Another obstacle is the "gathering reason" requirement without offering a "Skip" option, which seems coercive (13 apps), especially when users are asked to elaborate on their experiences (4 apps). In total, 11 apps implement all three operations (confirmation, account verification, and asking reason), which also affects the number of total interactions required to complete the task. These apps need more than the average number of interactions to complete the task. 
 
-
 \begin{figure*}[ht]
 	\centering
-	\includegraphics[width=0.15\textwidth, trim=0 0 0 10, clip]{pdfs/dark-patterns/disparate-spirit-replica.pdf}
-	\hspace{5pt}
-	\raisebox{0.15\height}{\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-down.pdf}}
-	\caption{Examples of Disparate Treatment pattern that allow account deletion only from users residing in specific locations (left) and show a fear-instilling statement directed towards users who exercise account deletion (right).}
-	\label{Fig:discriminative_patterns}
+	\begin{subfigure}[b]{0.14\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{pdfs/dark-patterns/disparate-spirit-replica.pdf}
+	\end{subfigure}
+	\hspace{0.02\textwidth}
+	\begin{subfigure}[b]{0.14\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{pdfs/dark-patterns/confirmshaming-down.pdf}
+	\end{subfigure}
+	\hspace{0.02\textwidth}
+	\begin{subfigure}[b]{0.14\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{pdfs/dark-patterns/confirmshaming-hily.pdf}
+	\end{subfigure}
+	\hspace{0.02\textwidth}
+	\begin{subfigure}[b]{0.14\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{pdfs/dark-patterns/mild-aesthetic-securus.pdf}
+	\end{subfigure}
+	\hspace{0.02\textwidth}
+	\begin{subfigure}[b]{0.14\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf}
+	\end{subfigure}
+	\hspace{0.02\textwidth}
+	\begin{subfigure}[b]{0.14\textwidth}
+		\centering
+		\includegraphics[width=\textwidth]{pdfs/dark-patterns/obstructive-eventbrite.pdf}
+	\end{subfigure}
 \end{figure*}
+
+\begin{comment}
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.15\textwidth, trim=0 0 0 10, clip]{pdfs/dark-patterns/disparate-spirit-replica.pdf}
+		\hspace{5pt}
+		\raisebox{0.15\height}{\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-down.pdf}}
+		\caption{Examples of Disparate Treatment pattern that allow account deletion only from users residing in specific locations (left) and show a fear-instilling statement directed towards users who exercise account deletion (right).}
+		\label{Fig:discriminative_patterns}
+	\end{figure}
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-too-good.pdf}
+		\hspace{5pt}
+		\includegraphics[width=0.15\textwidth, trim=0 0 0 0, clip]{pdfs/dark-patterns/confirmshaming-hily.pdf}
+		\caption{Examples of Confirmshaming pattern that use emojis (left) and deletion-abandoning texts on deletion-confirming buttons (right) to influence users into choosing the non-deletion option.}
+		\label{Fig:confirmshaming_patterns}
+	\end{figure}
+	\begin{figure}[ht]
+		\centering
+		\raisebox{0.25\height}{\includegraphics[width=0.15\textwidth, trim=0 5 0 5, clip]{pdfs/dark-patterns/mild-aesthetic-securus.pdf}}
+		\hspace{5pt}
+		\includegraphics[width=0.15\textwidth, trim=0 5 0 5, clip]{pdfs/dark-patterns/aesthetic-manipulation-grammarly-replica.pdf}
+		\caption{Examples of Aesthetic Manipulation that use asymmetric styles to emphasize non-deletion elements (Cancel) through heavier fonts and a darker background color.}
+		\label{Fig:aesthetic_patterns}
+	\end{figure}
+	\begin{figure}[ht]
+		\centering
+		\includegraphics[width=0.15\textwidth, trim=0 3 0 20, clip]{pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf}
+		\hspace{5pt}
+		\includegraphics[width=0.15\textwidth, trim=0 3 0 0, clip]{pdfs/dark-patterns/obstructive-eventbrite.pdf}
+		\caption{Other examples of Aesthetic Manipulation pattern that place deletion-focused elements at less normative locations (left) and use smaller texts (right).}
+		\label{Fig:obstructive_patterns}
+	\end{figure}
+\end{comment}
 
 % TODO: old texts for the classification, use the given subsection above 
 \begin{comment}
@@ -1209,8 +1223,6 @@ Temporal dark patterns influence users over time. An example is "Nagging," where
 	\caption{An example of Nagging pattern found in the TikTok app for account deletion feature. Multiple confirmation interfaces are displayed which also increase the number of interactions required to complete the task. Screenshots are shown in the same order as we encountered them in the app.}
 	\label{Fig:navigational_obstruction_tiktok}
 \end{figure*}
-
-	content...
 \end{comment}
 
 \section{Discussion}
