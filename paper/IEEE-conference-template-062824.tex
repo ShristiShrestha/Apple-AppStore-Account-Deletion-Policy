@@ -115,8 +115,8 @@ amahmo4@lsu.edu
 \newcommand{\leftborderbox}[1]{
 	\begin{tcolorbox}[colback=gray!10,colframe=black,
 		%width=0.5\textwidth,
-		left=5pt,
-		top=5pt,
+		left=4pt,
+		top=4pt,
 		%bottom=0pt,
 		before upper=\strut,
 		enhanced, frame hidden, borderline west = {1.25pt}{0pt}{black!85}]
@@ -185,7 +185,7 @@ Existing studies on account deletion implementation reveal dark patterns, such a
 	\end{comment}
 	
 	%Similar to Apple's requirement policy, apps that allow users to create an account, must also allow to request for their account to be deleted from within or outside the app. 
-	\item \textbf{RQ3:~Do apps comply with the account deletion feature requirement set by other app stores?~}{In April 2023, Google also announced a new requirement for the Play Store that aligns with Apple's policy concerning the account deletion feature. As per the requiremetn, apps that allow account creation must provide account deletion option within the app and through external web resources (should be specified in the PlayStore Console). Under this research question, we investigate how apps comply to the similar requirement imposed by different app stores.}
+	\item \textbf{RQ3:~Do apps comply with the account deletion feature requirement set by other app stores?~}{In April 2023, Google also announced a new requirement for the Play Store that aligns with Apple's policy concerning the account deletion feature. Apps that allow account creation must provide account deletion option within the app and through external web resources (should be provided in the PlayStore Console). Under this research question, we investigate the compliance of account deletion feature requirement in other appstores (e.g. Google PlayStore).}
 \end{itemize}
 
 % previously: Data and Approach
@@ -706,7 +706,7 @@ In a survey of around 600 people, Liu et al. reported that users expect to know 
 \label{subsec:info_transparency}
 Our apps generally fail to provide users with detailed information on account deletion. Fig~\ref{Fig:info_apps_per_info_type} shows the distribution of apps across distinct types of information presented to users. Out of 50 apps, 42 warn about the deletion consequences (I3), but lack specifics across apps. Fourteen apps use generic statements like \textit{``account will no longer be available"} and \textit{``all your account data will be removed."} In contrast, seventeen apps mention example data and services affected by the deletion. For instance, the Cinemark app addresses the loss of memberships, gifts, points, and credits linked to the account. Similarly, the Disneyland app mentions services under Walt Disney Family companies, like ABC and Star Wars, that will no longer be available after account termination. Also, only 25 apps remind users that the deletion is permanent and irreversible after deletion. For more information, 11 apps offer a link to external resources (I9) but only five of them contain information about account deletion.
 
-The second most frequently mentioned detail is the duration of the deletion process (I4). These apps either specify a timeframe in hours or days or provide a specific date for when the deletion will be completed. The Peeps app has the shortest duration, removing an account within 24 hours. In contrast, the longest periods are found in the Cinemark app, which takes 45 days, and the Microsoft app, which allows users to choose a deletion timeframe of either 30 or 60 days. Additionally, nine apps provide a grace period (I5) and offer opportunities for users to cancel their deletion requests (I6). Users can undo their account deletion by either re-logging in the app before completion or ignoring the confirmation link in their email. After a deletion request is made, only four apps inform users that updates about the deletion will be sent to their email (I8).
+The second most frequently mentioned detail is the deletion completion time~(I4). These apps either specify a timeframe in hours or days or provide a specific date for when the deletion will be completed. The Peeps app has the shortest duration, removing an account within 24 hours. In contrast, the longest periods are found in the Cinemark app, which takes 45 days, and the Microsoft app, which allows users to choose a deletion timeframe of either 30 or 60 days. Additionally, nine apps provide a grace period (I5) and offer opportunities for users to cancel their deletion requests (I6). Users can undo their account deletion by either re-logging in the app before completion or ignoring the confirmation link in their email. After a deletion request is made, only four apps inform users that deletion updates will be communicated via email~(I8).
 
 \begin{comment}	
 	Information Type   |   Apps
@@ -860,8 +860,6 @@ Fig.~\ref{Fig:info_num_apps_per_info_count} shows the number of apps in relation
 \end{figure}
 
 \begin{comment}
-	
-
 \begin{figure}[ht]
 	\centering
 	% distribution of review length between exp and control groups
@@ -927,6 +925,8 @@ Fig.~\ref{Fig:info_num_apps_per_info_count} shows the number of apps in relation
 \end{figure}
 
 \end{comment}
+
+\leftborderbox{Most of our apps offer users limited information about their account deletion practices. Typically, the details include completion time and deletion consequences. Other information, such as the grace period to undo deletion, alternatives to deletion, and links to the app's deletion resources, is rarely provided to users.}
 
 \subsection{Dark Patterns}
 \label{sec:dark_patterns}
@@ -1033,9 +1033,19 @@ In this pattern, apps treat one group of users differently, mostly putting them 
 
 %Three temporal dark patterns are also identified in our apps. These patterns influence users over time rather than through static interfaces. An example is "Nagging," where users are constantly reminded to perform a specific task repeatedly~\cite{Gray21}. Each of these patterns is described below in detail:
 
-\subsubsection{Other Patterns}
+\subsubsection{Forced Actions}
+Apps require users to verify their identity before processing deletion requests. However, we noticed several intermediate steps involved in the deletion process that can be burdensome for users. For instance, 13 apps require users to provide a reason for leaving the app without offering an option to skip this step. Among these, four apps further require users to describe their experiences. Besides, 11 apps implement all three forms of action confirmation: checking a consent box, re-authenticating user account, and providing a reason for deletion. As a result, users are forced to undergo lengthy process to request account deletion.
+\subsubsection{Hidden Information}
+This pattern involves apps obscuring or delaying information from users; for example, hidden costs~\cite{Brignull10}, price comparison prevention~\cite{Brignull10}, and hidden legalese stipulations~\cite{Bosch16}. Our analysis reveals that only a few apps are expressive of the deletion practices. Most apps primarily inform users about the consequences of deletion. However, they often neglect to clearly communicate other important information, such as how to undo the deletion, how users will be notified once the deletion is complete, and what activities need to be addressed before proceeding with the deletion. Also, only four apps actively offer links to additional resources where users can learn about account deletion. 
+
+We also noticed that some apps do not acknowledge users' deletion actions within the app. Only 37 apps automatically log users out after they delete their accounts, whereas 30 apps briefly notify users that the deletion request has been received. One app, Cold Stone, does neither; it instead redirects users to their email app to send a deletion request. As a result, users can continue using the app as if the deletion had never occurred. Additionally, we received email confirmation of deletion requests from only 14 apps outside of the app.
+
+During the limited time we had for our analysis, ten apps responded with a deletion completion email. Two apps had completion responses that were slightly different from the others. The Fetch app stated that data deletion had been completed in accordance with the CCPA requirement by de-identifying user information while still retaining certain information as allowed by law. In contrast, WeTransfer responded with, "Your subscription has ended," even though no purchases had been made on the app.
+
+\leftborderbox{Based on static components of apps' interfaces and temporal interactions with apps, we identified six dark patterns that discourage users from deleting their accounts. Apps mainly persuade users into abandoning deletion through convincing texts, aesthetic manipulation or elements' placement. In other cases, apps discriminate by barring users from deletion, force users to follow lengthy procedure, or create confusion through unresponsive designs or hidden information about deletion.}
+
 % no feature, tedious intermediate steps, no response after deletion, zombie accounts
-This pattern is similar to the ``Click \& Bait" situation in which users are lured in hoping to achieve a specific goal but are redirected to do something else (that may not interest/benefit them)~\cite{Brignull10}. In Section~\ref{sec:deletion_patterns}, we discussed two apps, Square Point of Sale and Olive Garden, which do not support account deletion at all. Similarly, the AARP partly support the feature in the app and asks users to call the customer support. Besides, we also found eight apps in which the deletion is fully supported, however, force users to switch between apps. These apps host a ``delete account" (or similar) and use email confirmation to ensure verified deletion. However, by lacking complete account deletion functionality within the app environment, users must shift their attention to third-party apps (e.g. mail app) and wait for a confirmation link from the developers.
+% This pattern is similar to the ``Click \& Bait" situation in which users are lured in hoping to achieve a specific goal but are redirected to do something else (that may not interest/benefit them)~\cite{Brignull10}. In Section~\ref{sec:deletion_patterns}, we discussed two apps, Square Point of Sale and Olive Garden, which do not support account deletion at all. Similarly, the AARP partly support the feature in the app and asks users to call the customer support. Besides, we also found eight apps in which the deletion is fully supported, however, force users to switch between apps. These apps host a ``delete account" (or similar) and use email confirmation to ensure verified deletion. However, by lacking complete account deletion functionality within the app environment, users must shift their attention to third-party apps (e.g. mail app) and wait for a confirmation link from the developers.
 
 %In our case, users set out to ``delete" their ``account" but are pulled into situations where the feature is either ``non-existing" or ``incomplete." 
 
@@ -1078,8 +1088,8 @@ The second form of barrier is the obscure names used to indicate the deletion el
 \end{table}
 \end{comment}
 
-\subsubsection{Nagging}
-Apps also hinder the navigation of deletion process by repeating intermediate steps. Five apps confirm user's intention to delete twice at different locations. Also, 19 apps implement both action confirmation and user/account authentication on separate locations. We argue that such implementation nags users by indulging users through verifications. Another obstacle is the "gathering reason" requirement without offering a "Skip" option, which seems coercive (13 apps), especially when users are asked to elaborate on their experiences (4 apps). In total, 11 apps implement all three operations (confirmation, account verification, and asking reason), which also affects the number of total interactions required to complete the task. These apps need more than the average number of interactions to complete the task. 
+%\subsubsection{Nagging}
+%Apps also hinder the navigation of deletion process by repeating intermediate steps. Five apps confirm user's intention to delete twice at different locations. Also, 19 apps implement both action confirmation and user/account authentication on separate locations. We argue that such implementation nags users by indulging users through verifications. Another obstacle is the "gathering reason" requirement without offering a "Skip" option, which seems coercive (13 apps), especially when users are asked to elaborate on their experiences (4 apps). In total, 11 apps implement all three operations (confirmation, account verification, and asking reason), which also affects the number of total interactions required to complete the task. These apps need more than the average number of interactions to complete the task. 
 
 \begin{comment}
 	\begin{figure}[ht]
@@ -1248,9 +1258,14 @@ Temporal dark patterns influence users over time. An example is "Nagging," where
 \end{figure*}
 \end{comment}
 
+\section{Feature Compliance in Google PlayStore}
+\label{sec:playstore_analysis}
+In April of 2023, Google also introduced a similar account deletion feature requirement policy for apps on PlayStore. To investigate how apps respond to both app stores (AppStore and PlayStore), we conduct a second manual analysis of the account deletion feature on the same data as we used before in Section~\ref{subsec:data}. The same analysis approach is followed as described in Section~\ref{subsec:approach}. An additional requirement of Google's policy is that developers must provide a link in the PlayStore console that allows users to delete their accounts outside the app. We verify whether this criterion is fulfilled (or not) by exploring resources, like FAQs and privacy policies, on each app's website. Three apps are excluded as we could not find their Android versions at the time. One app had issue with both enrolling a new user and recovering an old account. Our findings on the remaining 46 apps are as follows:
+
+Six apps that allow account deletion on their iOS versions do not offer this feature on their Android versions. In these apps, we were unable to find the option for account deletion at all. Additionally, the AARP app still provides a customer support phone number when users click the ``delete my account" option. The Square Point of Sale app does not support the account deletion feature on either mobile version but does provide this functionality on its web version. Furthermore, the discovery path of the deletion feature differs between the mobile versions of our two apps. The Fetch app hosts the feature under ``Privacy \& Security" on Android and within the ``Help Center" on its iOS version. Similarly, in the FlightAware Flight Tracker app, the deletion option is located under ``Login \& Security" on Android, whereas the option is directly available under "Accounts" on its iOS version.
+
 \section{Discussion}
 \label{sec:discussion}
-
 % summarize the findings
 In our manual analysis of the account deletion feature in 50 apps revealed that most apps offer account deletion option in the app. However, some apps fail to comply with Apple's design guidelines provided to enhance transparency and better user experience. We also classified entire deletion feature implementation into five design patterns which incorporates different ways that apps employ to collect deletion requests. Based on static and temporal interactions with apps' interfaces, we identified six dark manipulative designed to influence users into abandoning the deletion task. Manipulative tactics include guilt-trapping, style choices, disruption of element placement norms, and discriminative treatment. In this section, we discuss the implications of our findings on the current state of the policy and explore future directions for app stores, HCI researchers, and app developers.  
 
@@ -1285,6 +1300,9 @@ To some extent, Apple provides a set of guidelines on how to design the account 
 	\item \textbf{Impact on other app stores:~}{In this study, we focused on apps from the Apple App Store. Our results show compliance based on design guidelines lacking in most apps. However, with a compulsory requirement for app release, Apple has set a basic standard in favor of user privacy and control.  Future research involves investigating apps in other app stores and if the feature exists, conduct a comparatively analysis of UI implementation. Evaluation rubrics used in our analysis approach cover several aspects of the Apple's guidelines and have been applied on variably popular apps.}
 
 \end{itemize}
+
+\section{Related Works}
+\label{sec:related_works}
 
 \section{Threats to Validity}
 \label{sec:threats}

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  26 DEC 2024 16:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  27 DEC 2024 01:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1534,7 +1534,7 @@ Overfull \hbox (5.30235pt too wide) in paragraph at lines 381--381
  []
 
 [3] [4]
-<pdfs/discovery-interactions-boxplots.pdf, id=179, 432.61626pt x 248.93pt>
+<pdfs/discovery-interactions-boxplots.pdf, id=187, 432.61626pt x 248.93pt>
 File: pdfs/discovery-interactions-boxplots.pdf Graphic file (type pdf)
 <use pdfs/discovery-interactions-boxplots.pdf>
 Package pdftex.def Info: pdfs/discovery-interactions-boxplots.pdf  used on inpu
@@ -1551,7 +1551,7 @@ Overfull \hbox (2.24406pt too wide) in paragraph at lines 573--596
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-down.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-down.pdf, id=213, 411.5375pt x 366.36874pt>
+<pdfs/dark-patterns/confirmshaming-down.pdf, id=221, 411.5375pt x 366.36874pt>
 File: pdfs/dark-patterns/confirmshaming-down.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-down.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-down.pdf  used on in
@@ -1562,7 +1562,7 @@ put line 940.
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-hily.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-hily.pdf, id=214, 312.16624pt x 454.85246pt>
+<pdfs/dark-patterns/confirmshaming-hily.pdf, id=222, 312.16624pt x 454.85246pt>
 
 File: pdfs/dark-patterns/confirmshaming-hily.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-hily.pdf>
@@ -1574,7 +1574,7 @@ put line 946.
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/aesthet
 ic-obstruction-contractor.pdf): PDF inclusion: found PDF version <1.7>, but at 
 most version <1.5> allowed
-<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=216, 307.1475pt x 
+<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=224, 307.1475pt x 
 384.43625pt>
 File: pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf Graphic file (typ
 e pdf)
@@ -1587,7 +1587,7 @@ f  used on input line 951.
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/obstruc
 tive-eventbrite.pdf): PDF inclusion: found PDF version <1.7>, but at most versi
 on <1.5> allowed
-<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=217, 334.24875pt x 360.34625
+<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=225, 334.24875pt x 360.34625
 pt>
 File: pdfs/dark-patterns/obstructive-eventbrite.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/obstructive-eventbrite.pdf>
@@ -1599,7 +1599,7 @@ Package pdftex.def Info: pdfs/dark-patterns/obstructive-eventbrite.pdf  used on
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/dispara
 te-spirit-replica.pdf): PDF inclusion: found PDF version <1.7>, but at most ver
 sion <1.5> allowed
-<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=218, 334.24875pt x 491.272
+<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=226, 334.24875pt x 491.272
 22pt>
 File: pdfs/dark-patterns/disparate-spirit-replica.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/disparate-spirit-replica.pdf>
@@ -1609,7 +1609,8 @@ on input line 967.
 [6] [7 <./pdfs/dark-patterns/confirmshaming-down.pdf> <./pdfs/dark-patterns/aes
 thetic-obstruction-contractor.pdf> <./pdfs/dark-patterns/obstructive-eventbrite
 .pdf> <./pdfs/dark-patterns/disparate-spirit-replica.pdf> <./pdfs/dark-patterns
-/confirmshaming-hily.pdf>] [8] (./IEEE-conference-template-062824.bbl [9])
+/confirmshaming-hily.pdf>] [8] [9] (./IEEE-conference-template-062824.bbl
+[10])
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -1621,7 +1622,7 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[10
+[11
 
 ] (./IEEE-conference-template-062824.aux
 * soulpos - computing points - it may take a few seconds *
@@ -1635,13 +1636,13 @@ L3 programming layer <2024-02-20>
  ***********
 Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
  changed.
-(rerunfilecheck)             Checksum: AE65CE0CD28BE8BC4C903D9F87E87E4B;4586.
+(rerunfilecheck)             Checksum: 5A89CE0F7DAB63B0616B10A1879508ED;5002.
  ) 
 Here is how much of TeX's memory you used:
- 45938 strings out of 474116
- 1038870 string characters out of 5743682
+ 45948 strings out of 474116
+ 1039009 string characters out of 5743682
  1962187 words of memory out of 5000000
- 67477 multiletter control sequences out of 15000+600000
+ 67484 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,14n,101p,1811b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1655,11 +1656,11 @@ ocal/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texli
 ve/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/t
 exmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/
 fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (10 pages, 1048407 bytes)
+Output written on IEEE-conference-template-062824.pdf (11 pages, 1052232 bytes)
 .
 PDF statistics:
- 668 PDF objects out of 1000 (max. 8388607)
- 469 compressed objects within 5 object streams
- 75 named destinations out of 1000 (max. 500000)
- 279 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 683 PDF objects out of 1000 (max. 8388607)
+ 483 compressed objects within 5 object streams
+ 78 named destinations out of 1000 (max. 500000)
+ 295 words of extra memory for PDF output out of 10000 (max. 10000000)
 
