@@ -1,3 +1,14 @@
+# Google's Policy on Account Deletion 
+
+## Outside the app
+- Users must have a readily discoverable option to initiate app account deletion from within your app and `outside of your app (for example, by visiting your website). A link to this web resource must be entered in the designated URL form field within Play Console`.
+    - provide `a web link resource where users can request app account deletion and associated data deletion`. You have the opportunity to show users if you delete other data too.
+- Note: The `console has two options: data deletion and account deletion` URLs for app publish setup. So the appstore listing for the app will show both URLs under Data Safety.
+
+## Paper Draft 
+Besides hosting the account deletion feature on apps, Google's policy also requires developers to provide a link on the console under Data Safety section before publishing an app. The policy states that the link resources should enable users to request account deletion (and associated data deletion). Under developer's console, it is mentioned that the link should prominently display the steps users should take to request account deletion and specify types of data kept or deleted including any retention period. In response, Google provides a "data deletion badge" on the Data Safety on the app's store listing with the provided link shown to users under "Account deletion" section. For each of our apps, we looked for the corresponding badge and the content of the provided deletion link. Our findings are as follows:
+
+
 # Google also requires account deletion feature
 
 ## [Policy announcement: April 5, 2023](https://support.google.com/googleplay/android-developer/answer/13411745)
