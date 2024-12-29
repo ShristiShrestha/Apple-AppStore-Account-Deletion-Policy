@@ -8,6 +8,13 @@
 ## Paper Draft 
 Besides hosting the account deletion feature on apps, Google's policy also requires developers to provide a link on the console under Data Safety section before publishing an app. The policy states that the link resources should enable users to request account deletion (and associated data deletion). Under developer's console, it is mentioned that the link should prominently display the steps users should take to request account deletion and specify types of data kept or deleted including any retention period. In response, Google provides a "data deletion badge" on the Data Safety on the app's store listing with the provided link shown to users under "Account deletion" section. For each of our apps, we looked for the corresponding badge and the content of the provided deletion link. Our findings are as follows:
 
+When it comes to offering a public URL for users to exercise account deletion outside the app, majority of our apps either partly fulfill the requirement or trick users just to bypass the requirement. Table~\ref{} summarizes different patterns our apps employ to fulfill the account deletion feature compliance outside the app. Four apps do not any links and two apps lead to their respective privacy policies that do not address account deletion at all, thereby violating the policy. 14 apps partly fulfill the condition by providing deletion steps within the app, without offering any solution to submit a deletion request outside the app. Two apps ask users to call the customer support, one app asks users to send an email clearly providing user information and the type of request to implement. One app provides a link takes to YouTube video showing account deletion procedure in the app. Only five apps fully comply with Google's additional link requirement, where the link leads to a page where users can read about the accoutn deletion process on the app as well as request for account deletion outside the using a form interface. 
+
+
+
+
+
+
 
 # Google also requires account deletion feature
 

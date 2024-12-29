@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  27 DEC 2024 01:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  28 DEC 2024 20:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1609,8 +1609,15 @@ on input line 967.
 [6] [7 <./pdfs/dark-patterns/confirmshaming-down.pdf> <./pdfs/dark-patterns/aes
 thetic-obstruction-contractor.pdf> <./pdfs/dark-patterns/obstructive-eventbrite
 .pdf> <./pdfs/dark-patterns/disparate-spirit-replica.pdf> <./pdfs/dark-patterns
-/confirmshaming-hily.pdf>] [8] [9] (./IEEE-conference-template-062824.bbl
-[10])
+/confirmshaming-hily.pdf>]
+
+LaTeX Warning: Reference `' on page 8 undefined on input line 1268.
+
+
+Underfull \vbox (badness 1082) has occurred while \output is active []
+
+ [8]
+[9] (./IEEE-conference-template-062824.bbl [10])
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -1634,15 +1641,19 @@ Before submitting the final camera ready copy, remember to:
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
 Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
  changed.
-(rerunfilecheck)             Checksum: 5A89CE0F7DAB63B0616B10A1879508ED;5002.
+(rerunfilecheck)             Checksum: 20746F9E7D2468CED88925325CF9AE34;4997.
  ) 
 Here is how much of TeX's memory you used:
- 45948 strings out of 474116
- 1039009 string characters out of 5743682
+ 45950 strings out of 474116
+ 1039026 string characters out of 5743682
  1962187 words of memory out of 5000000
- 67484 multiletter control sequences out of 15000+600000
+ 67486 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,14n,101p,1811b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1656,7 +1667,7 @@ ocal/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texli
 ve/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/t
 exmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/
 fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (11 pages, 1052232 bytes)
+Output written on IEEE-conference-template-062824.pdf (11 pages, 1054238 bytes)
 .
 PDF statistics:
  683 PDF objects out of 1000 (max. 8388607)
