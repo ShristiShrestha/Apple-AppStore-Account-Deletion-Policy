@@ -96,7 +96,7 @@ amahmo4@lsu.edu
 }
 }
 
-	\newcommand{\emptycircle}{\tikz{\draw (0,0) circle (0.4em);}}
+\newcommand{\emptycircle}{\tikz{\draw (0,0) circle (0.4em);}}
 
 % (0,0) -- (90:0.3em) arc => start from (0,0), draw a vertical 90 arc (00:00 clock)
 % (90:-90:0.3em) -- cycle => continue the vertical arc and go 90 clockwise (-ve, 3:00)
@@ -1278,7 +1278,6 @@ In our manual analysis of the account deletion feature in 50 apps revealed that 
 
 \subsection{Implications for App Stores}
 Our findings reveal variations in the deletion mechanisms that users undergo in our apps to submit a deletion request, such as completing a privacy form, contacting customer support, and sending or replying to emails. Also, apps employ manipulative anti-deletion design strategies to influence users' decisions. Google has an additional requirement of a public feature that allows users to initiate account deletion outside an app. Most apps offer a link to such a feature on the console that appears under the Data Safety section on the Playstore. However, some apps circumvent this requirement by offering irrelevant links instead. In other words, app stores need a more strict strategic approach to enforce this policy that ensures developers are transparent in their deletion practices and addresses the dark patterns that hinder users' ability to delete their accounts. Based on our analysis, we recommend the following measures for app stores:
-
 \begin{itemize}
 	%  Apple can employ powerful multimodal models to break down the interface components and check automatically that the feature exists from the app demos. n our apps, few apps prevent users from deleting their accounts, either due to UI issues or partial feature support. 
 	\item \textbf{Enforcing account deletion literacy:~}{Apple should require account deletion functionality in the pre-relase app demo that illustrates deletion process and post-deletion effects.~\hl{Understandably, feature verification at every update will delay the app release.}~Therefore, the demo used for verification could be in media formats, such as screenshots or short video, that can be automatically evaluated using large multimodal models. Apps could also appstores to verify the live app using a test user (bot or real person). Furthermore, Apple can also mandate a link to a public resource similar to the Google's requirement where users can initate deletion outside the app. The link should also be provided on the app version, which explains developer's account deletion practices including all information summarized in Table~\ref{Tab:eval_code_info_to_users}. The linked resource should also allow users to initate account deletion without logging into their profiles followed by account verification to confirm the request.  We also discovered that apps bait users with deletion links which do not actually meet the requirements. Clearly, an automated content evaluation framework is needed to verify the content of such resource links.}
@@ -1289,10 +1288,16 @@ Our findings reveal variations in the deletion mechanisms that users undergo in 
 	}
 \end{itemize}
 
-\subsection{Implications for Researchers}
-To some extent, Apple provides a set of guidelines on how to design the account deletion feature in mobile apps. However, we found apps already existing in the app store violating those guidelines. Our findings in this paper provide a foundation for future researchers to explore the short and long term impacts of the Apple's account deletion feature requirement policy on new and existing apps in the app store. Based on our findings, we identify the following directions of future research:
+\subsection{Implications for Research}
+% 1. empirical study on the usability of different deletion patterns (in-app, outside the app); investigate dark patterns (necessary friction vs manipulation)
+% 2. account deletion requirement in privacy laws/regulations (CCPA, GDPR), privacy policies
+\begin{itemize}
+	\item \textbf{User Studies on Feature Implementation:~}{Future research should independently investigate the effectiveness of different mechanisms adopted for the account deletion feature. Empirical studies can be conducted through controlled experiments, surveys, and interviews directly with end-users who have exercised account deletion within apps and outside the app. In addition, the effectiveness of the deletion policy should be evaluated for post-deletion effects of the deleted account. For example, the ChatGPT app saves users' email addresses, preventing them from creating new accounts with the same email. Independent research should also investigate how app design influences user deletion behavior. The study should examine manipulative versus necessary designs to prevent accidental or fraudulent deletions by involving both developers and users. Systematic evidence can help guide app stores in strengthening and regulating the policy while acknowledging responses to the policy from users and app developers.}
+	
+	\item \textbf{Regulatory Interventions:~}{Besides Google and Apple, Amazon Appstore has also recently released the account deletion policy, where developers that have apps with account creation can provide a link to the web page where users can request account deletion. Starting in November 2024, the store will display the provided link on the app's detail page under the "User Data Privacy" section. Currently, the link is optional, and the policy does not state that the feature should be provided within apps. Different stores have varying requirements, which can lead to different implementations based on the app's source. For instance, we found apps hosting the deletion option on the iOS version but not on Android. We suggest researchers to collaborate with law regulators to recognize the "right to account deletion" as a privacy right in addition to the "right to delete personal information" under privacy laws such as CCPA and GDPR. Then, the account deletion choice can be offered on the privacy forms, which users can access easily through the app's privacy policy. The goal is to oversee the policy at both state and federal levels through an independent watchdog for app stores and developers. For example, parents can report any app businesses that violate the Children's Online Privacy Protection Act (COPPA) to the Federal Trade Commission (FTC). }
+\end{itemize}
 
-% effect of deletion requirement on apps released in Google Playstore (external impact)
+\begin{comment}
 \begin{itemize}
 
 	% user studies to understand the balance between manipulation and necessity, i.e. repeated steps, information overloading, sludges (balanced compromised and deletion framework)
@@ -1312,17 +1317,22 @@ To some extent, Apple provides a set of guidelines on how to design the account 
 
 \end{itemize}
 
+\end{comment}
+
 \section{Related Works}
 \label{sec:related_works}
 
+
+
 \section{Threats to Validity}
 \label{sec:threats}
-The study presented in this paper has several limitations that could potentially jeopardize the validity of our results. An external validity threat arises from our analysis being limited to a sample of apps from ten app categories available in the app store. However, as noted in our Data section, the sampled apps have above-average ratings and have received feedback from thousands of users. Nonetheless, we acknowledge the challenge of generalizing our qualitative findings to millions of apps in the App Store and recommend cautions in interpreting and applying our findings.
+The study presented in this paper has several limitations that could potentially jeopardize the validity of our results. An external validity threat arises from our analysis being limited to a sample of apps from ten app categories available in the app store. However, our apps are ranked within top 100 list in the store with thousands of users. As a result, users are more likely to initate account deletion on those apps that they have installed or reviewed. Nonetheless, we acknowledge the challenge of generalizing our results to millions of apps in the stores and recommend cautions in interpreting our findings.
 
-A threat to internal validity of our study arises from the fact that three judges conducted our evaluation. However, manual assessment of user interface testing is a common practice in qualitative research~\cite{}. To enhance validity, we conducted a pilot session at the beginning of this process to address judges’ concerns.  Additionally, no time constraints were imposed to minimize the impact of extraneous variables such as boredom and mental fatigue. These measures helped preserve the integrity of our manual assessment, resulting in a low conflict rate of approximately 5\% between judges. We attempted to mitigate personal biases by having each judge present their findings with screenshots from the app wherever possible. For subjective assessment, a voting session is held where majority decides the final outcome. In general, we believe that independent replications of our study should arrive at similar findings.
+A threat to internal validity of our study arises from the fact that two judges conducted our evaluation. However, manual assessment of user interface testing is a common practice in qualitative research~\cite{}. To enhance the validity of our approach, no time constraints were imposed to minimize the impact of extraneous variables such as boredom and mental fatigue. These measures helped preserve the integrity of our manual assessment, resulting in a low conflict rate of approximately 5\% between judges. We attempted to mitigate personal biases by having each judge present their findings with screenshots from the app. In general, we believe that independent replications of our study should arrive at similar findings.
 
 \section{Conclusion}
 \label{sec:conclusion}
+In this paper, we qualitatively evaluate the compliance level of Apple's account deletion feature requirement on 50 mobile apps. Our results show that apps adopt different forms of deletion methods for users to initiate account deletion. Also, most apps lack informational transparency in that users are rarely informed of the account deletion practices. We also uncovered several manipulative designs that are aimed at abandoning the deletion task. We also examined Google's policy compliance on our apps regarding a similar account deletion feature, which requires an additional link for users to request deletion outside the app. Some apps either offer the feature at different locations or do not have the functionality on the Android version at all. Apps also provide irrelevant links that lead to their privacy policy pages, error pages, or the app's web version. Based on our findings, we offer several recommendations for app stores and researchers to improve policy regulation. These recommendations include developing clearer design guidelines for feature implementation, conducting additional user studies to better understand user responses, finding the right balance between necessary friction and manipulative designs, and forming an external body that watches over app stores and developers and regulates the policy at both state and national levels.
 
 \bibliographystyle{IEEEtran}
 \bibliography{bibliography}

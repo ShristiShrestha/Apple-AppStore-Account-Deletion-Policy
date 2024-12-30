@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  29 DEC 2024 01:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  29 DEC 2024 20:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1629,7 +1629,9 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[11] (./IEEE-conference-template-062824.aux
+[11
+
+] (./IEEE-conference-template-062824.aux
 * soulpos - computing points - it may take a few seconds *
 \openout4 = `IEEE-conference-template-062824.upb'.
 
@@ -1645,7 +1647,7 @@ LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
  changed.
-(rerunfilecheck)             Checksum: 3EC527812C7D778C4886496D907F5FD1;4994.
+(rerunfilecheck)             Checksum: 995A5304C82E17779EA7A71320C91566;4979.
  ) 
 Here is how much of TeX's memory you used:
  45950 strings out of 474116
@@ -1654,7 +1656,7 @@ Here is how much of TeX's memory you used:
  67486 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,14n,101p,1431b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,14n,101p,1436b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol10.pf
 b></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol7.pfb
 ></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol8.pfb>
@@ -1665,7 +1667,7 @@ ocal/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texli
 ve/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/t
 exmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/
 fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (11 pages, 1054018 bytes)
+Output written on IEEE-conference-template-062824.pdf (11 pages, 1052955 bytes)
 .
 PDF statistics:
  683 PDF objects out of 1000 (max. 8388607)
