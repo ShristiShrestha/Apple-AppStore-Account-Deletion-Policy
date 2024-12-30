@@ -33,45 +33,45 @@ Warning--empty year in
 Warning--empty journal in Gunawan21
 
 Done.
-You've used 24 entries,
+You've used 26 entries,
             4087 wiz_defined-function locations,
-            965 strings with 12112 characters,
-and the built_in function-call counts, 17921 in all, are:
-= -- 1339
-> -- 480
-< -- 136
-+ -- 250
-- -- 87
-* -- 856
-:= -- 2581
-add.period$ -- 46
-call.type$ -- 24
-change.case$ -- 22
-chr.to.int$ -- 333
-cite$ -- 29
-duplicate$ -- 1285
-empty$ -- 1571
-format.name$ -- 107
-if$ -- 4211
+            976 strings with 12501 characters,
+and the built_in function-call counts, 19440 in all, are:
+= -- 1461
+> -- 516
+< -- 149
++ -- 270
+- -- 93
+* -- 928
+:= -- 2802
+add.period$ -- 50
+call.type$ -- 26
+change.case$ -- 24
+chr.to.int$ -- 363
+cite$ -- 31
+duplicate$ -- 1395
+empty$ -- 1698
+format.name$ -- 115
+if$ -- 4569
 int.to.chr$ -- 0
-int.to.str$ -- 24
-missing$ -- 238
-newline$ -- 97
-num.names$ -- 23
-pop$ -- 617
+int.to.str$ -- 26
+missing$ -- 257
+newline$ -- 103
+num.names$ -- 25
+pop$ -- 661
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 1375
+skip$ -- 1496
 stack$ -- 0
-substring$ -- 790
-swap$ -- 982
-text.length$ -- 25
+substring$ -- 862
+swap$ -- 1070
+text.length$ -- 28
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 24
+type$ -- 26
 warning$ -- 5
-while$ -- 95
-width$ -- 26
-write$ -- 235
+while$ -- 101
+width$ -- 28
+write$ -- 254
 (There were 3 error messages)

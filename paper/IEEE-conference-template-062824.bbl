@@ -147,4 +147,14 @@ A.~Hannak, G.~Soeller, D.~Lazer, A.~Mislove, and C.~Wilson, ``Measuring price
   discrimination and steering on e-commerce web site,'' in \emph{Proceedings of
   the Conference on Internet Measurement Conference}, 2014, pp. 305--318.
 
+\bibitem{Santhanam22}
+P.~Santhanam, H.~Dang, Z.~Shan, and I.~Neamtiu, ``Scraping sticky leftovers:
+  App user information left on servers after account deletion,'' in \emph{IEEE
+  Symposium on Security and Privacy}, 2022, pp. 2145--2160.
+
+\bibitem{Kelly24}
+D.~Kelly and V.~L. Rubin, ``Identifying dark patterns in user account disabling
+  interfaces: Content analysis results,'' \emph{Social Media+ Society},
+  vol.~10, no.~1, 2024.
+
 \end{thebibliography}
