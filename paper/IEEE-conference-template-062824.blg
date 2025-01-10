@@ -8,70 +8,52 @@ Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: bibliography.bib
-Repeated entry---line 23 of file bibliography.bib
- : 
- : ,  AUTHOR     = {}
-(Error may have been on previous line)
-I'm skipping whatever remains of this entry
-Repeated entry---line 39 of file bibliography.bib
- : 
- : ,  AUTHOR       =   {}
-(Error may have been on previous line)
-I'm skipping whatever remains of this entry
-Repeated entry---line 53 of file bibliography.bib
- : 
- : ,  AUTHOR       =   {}
-(Error may have been on previous line)
-I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for ""
 -- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
 -- http://www.michaelshell.org/tex/ieeetran/bibtex/
 -- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
-Warning--empty author in 
-Warning--empty title in 
-Warning--empty journal in 
-Warning--empty year in 
 Warning--empty journal in Gunawan21
 
 Done.
-You've used 26 entries,
+You've used 25 entries,
             4087 wiz_defined-function locations,
             976 strings with 12501 characters,
-and the built_in function-call counts, 19440 in all, are:
-= -- 1461
-> -- 516
+and the built_in function-call counts, 19241 in all, are:
+= -- 1458
+> -- 515
 < -- 149
-+ -- 270
++ -- 269
 - -- 93
-* -- 928
-:= -- 2802
+* -- 915
+:= -- 2779
 add.period$ -- 50
-call.type$ -- 26
+call.type$ -- 25
 change.case$ -- 24
 chr.to.int$ -- 363
-cite$ -- 31
-duplicate$ -- 1395
-empty$ -- 1698
+cite$ -- 26
+duplicate$ -- 1368
+empty$ -- 1670
 format.name$ -- 115
-if$ -- 4569
+if$ -- 4527
 int.to.chr$ -- 0
-int.to.str$ -- 26
-missing$ -- 257
-newline$ -- 103
+int.to.str$ -- 25
+missing$ -- 253
+newline$ -- 100
 num.names$ -- 25
-pop$ -- 661
+pop$ -- 645
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 1496
+skip$ -- 1483
 stack$ -- 0
 substring$ -- 862
-swap$ -- 1070
+swap$ -- 1062
 text.length$ -- 28
 text.prefix$ -- 0
 top$ -- 5
-type$ -- 26
-warning$ -- 5
+type$ -- 25
+warning$ -- 1
 while$ -- 101
-width$ -- 28
-write$ -- 254
-(There were 3 error messages)
+width$ -- 27
+write$ -- 250
+(There were 2 warnings)

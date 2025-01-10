@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  9 JAN 2025 21:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  10 JAN 2025 14:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1614,7 +1614,7 @@ Underfull \hbox (badness 1371) in paragraph at lines 1306--1307
 []\OT1/ptm/m/n/10 We fur-ther stud-ied the com-pli-ance of our apps with
  []
 
-[8] [9] (./IEEE-conference-template-062824.bbl [10])
+[8] [9] [10] (./IEEE-conference-template-062824.bbl)
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -1638,16 +1638,16 @@ L3 programming layer <2024-02-20>
  ***********
 Package rerunfilecheck Info: File `IEEE-conference-template-062824.out' has not
  changed.
-(rerunfilecheck)             Checksum: 3A22FD8ABF00B26B0C8658286F3BBD43;4853.
+(rerunfilecheck)             Checksum: 664D3E29B4E84E2506D2FFADDEDD59DE;4838.
  ) 
 Here is how much of TeX's memory you used:
- 45951 strings out of 474116
- 1039034 string characters out of 5743682
+ 45949 strings out of 474116
+ 1039027 string characters out of 5743682
  1962187 words of memory out of 5000000
- 67486 multiletter control sequences out of 15000+600000
+ 67485 multiletter control sequences out of 15000+600000
  607208 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,14n,101p,1436b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,14n,101p,1553b,2139s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol10.pf
 b></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol7.pfb
 ></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol8.pfb>
@@ -1658,11 +1658,11 @@ ocal/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texli
 ve/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/t
 exmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/
 fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (11 pages, 1054118 bytes)
+Output written on IEEE-conference-template-062824.pdf (11 pages, 1055343 bytes)
 .
 PDF statistics:
- 687 PDF objects out of 1000 (max. 8388607)
- 487 compressed objects within 5 object streams
- 79 named destinations out of 1000 (max. 500000)
+ 686 PDF objects out of 1000 (max. 8388607)
+ 486 compressed objects within 5 object streams
+ 78 named destinations out of 1000 (max. 500000)
  287 words of extra memory for PDF output out of 10000 (max. 10000000)
 
