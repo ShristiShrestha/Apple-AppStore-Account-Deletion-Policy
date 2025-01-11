@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  10 JAN 2025 14:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  11 JAN 2025 00:10
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1551,7 +1551,7 @@ Overfull \hbox (2.24406pt too wide) in paragraph at lines 573--596
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-down.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-down.pdf, id=217, 411.5375pt x 366.36874pt>
+<pdfs/dark-patterns/confirmshaming-down.pdf, id=218, 411.5375pt x 366.36874pt>
 File: pdfs/dark-patterns/confirmshaming-down.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-down.pdf>
 Package pdftex.def Info: pdfs/dark-patterns/confirmshaming-down.pdf  used on in
@@ -1562,7 +1562,7 @@ put line 940.
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/confirm
 shaming-hily.pdf): PDF inclusion: found PDF version <1.7>, but at most version 
 <1.5> allowed
-<pdfs/dark-patterns/confirmshaming-hily.pdf, id=218, 312.16624pt x 454.85246pt>
+<pdfs/dark-patterns/confirmshaming-hily.pdf, id=219, 312.16624pt x 454.85246pt>
 
 File: pdfs/dark-patterns/confirmshaming-hily.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/confirmshaming-hily.pdf>
@@ -1574,7 +1574,7 @@ put line 946.
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/aesthet
 ic-obstruction-contractor.pdf): PDF inclusion: found PDF version <1.7>, but at 
 most version <1.5> allowed
-<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=220, 307.1475pt x 
+<pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf, id=221, 307.1475pt x 
 384.43625pt>
 File: pdfs/dark-patterns/aesthetic-obstruction-contractor.pdf Graphic file (typ
 e pdf)
@@ -1587,7 +1587,7 @@ f  used on input line 951.
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/obstruc
 tive-eventbrite.pdf): PDF inclusion: found PDF version <1.7>, but at most versi
 on <1.5> allowed
-<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=221, 334.24875pt x 360.34625
+<pdfs/dark-patterns/obstructive-eventbrite.pdf, id=222, 334.24875pt x 360.34625
 pt>
 File: pdfs/dark-patterns/obstructive-eventbrite.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/obstructive-eventbrite.pdf>
@@ -1599,7 +1599,7 @@ Package pdftex.def Info: pdfs/dark-patterns/obstructive-eventbrite.pdf  used on
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./pdfs/dark-patterns/dispara
 te-spirit-replica.pdf): PDF inclusion: found PDF version <1.7>, but at most ver
 sion <1.5> allowed
-<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=222, 334.24875pt x 491.272
+<pdfs/dark-patterns/disparate-spirit-replica.pdf, id=223, 334.24875pt x 491.272
 22pt>
 File: pdfs/dark-patterns/disparate-spirit-replica.pdf Graphic file (type pdf)
 <use pdfs/dark-patterns/disparate-spirit-replica.pdf>
@@ -1657,18 +1657,16 @@ Here is how much of TeX's memory you used:
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol10.pf
 b></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol7.pfb
 ></usr/local/texlive/2024/texmf-dist/fonts/type1/public/mnsymbol/MnSymbol8.pfb>
-</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></
-usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></us
-r/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/l
-ocal/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texli
-ve/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/t
-exmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/
-fonts/type1/urw/times/utmri8a.pfb>
-Output written on IEEE-conference-template-062824.pdf (11 pages, 1055569 bytes)
+</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></u
+sr/local/texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/t
+exlive/2024/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/20
+24/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-d
+ist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on IEEE-conference-template-062824.pdf (11 pages, 1038127 bytes)
 .
 PDF statistics:
- 689 PDF objects out of 1000 (max. 8388607)
- 489 compressed objects within 5 object streams
+ 680 PDF objects out of 1000 (max. 8388607)
+ 484 compressed objects within 5 object streams
  79 named destinations out of 1000 (max. 500000)
  287 words of extra memory for PDF output out of 10000 (max. 10000000)
 
