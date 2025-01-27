@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  26 JAN 2025 01:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  26 JAN 2025 23:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1461,23 +1461,23 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [4 <./cs_2.PNG>]
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 3
-05.
+03.
  (/usr/local/texlive/2024/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )<<ot1tt.cmap>>
-Underfull \hbox (badness 3579) in paragraph at lines 305--306
+Underfull \hbox (badness 3579) in paragraph at lines 303--304
 \OT1/ptm/m/n/10 a-tions are used in few apps, such as \OT1/pcr/m/n/10 Deactivat
 e
  []
 
 
-Overfull \hbox (2.24406pt too wide) in paragraph at lines 313--336
+Overfull \hbox (2.24406pt too wide) in paragraph at lines 311--333
  [][] 
  []
 
 [5 <./Fig1.PNG> <./cs_1.pdf>]
 
-LaTeX Warning: Reference `' on page 6 undefined on input line 365.
+LaTeX Warning: Reference `' on page 6 undefined on input line 362.
 
 [6] (./RE25.bbl [7])
 
@@ -1506,11 +1506,11 @@ Package rerunfilecheck Info: File `RE25.out' has not changed.
 Here is how much of TeX's memory you used:
  42070 strings out of 474116
  944699 string characters out of 5743682
- 1955187 words of memory out of 5000000
+ 1956187 words of memory out of 5000000
  63601 multiletter control sequences out of 15000+600000
  600289 words of font info for 115 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 94i,14n,93p,1681b,609s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 94i,17n,93p,1681b,609s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb>
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></
 usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></us
@@ -1519,7 +1519,7 @@ texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/20
 24/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/texmf-
 dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/fonts
 /type1/urw/times/utmri8a.pfb>
-Output written on RE25.pdf (8 pages, 658307 bytes).
+Output written on RE25.pdf (8 pages, 658602 bytes).
 PDF statistics:
  496 PDF objects out of 1000 (max. 8388607)
  360 compressed objects within 4 object streams

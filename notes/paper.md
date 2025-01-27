@@ -1,0 +1,16 @@
+Table showing different dark patterns found in our apps
+- Columns: Pattern, Implementation, Example App, Description
+- Confirmshaming
+    - visuals, texts,
+- Visual interference (nudge)
+    - positional (default)
+    - aesthetic contrast
+- Disparate treatment
+    - state-wise limitation
+    - invoke a sense of loss
+- Forced action
+    - require reason
+    - elaborate reason
+- Hidden information
+    - additional resources
+    - lack of confirmation feedback

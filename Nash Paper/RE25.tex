@@ -295,8 +295,6 @@ Our analysis has also uncovered a \textit{forced action} dark pattern in several
 \label{fig:confirmshaming}
 \end{figure}
 
-
-
 \subsection{Discoverability}
 According to Apple's guidelines, the account deletion option should be \textit{easy to find}. Apple recommends that such feature should be included in the app's account settings. This guideline is intended to target \textit{obstructive discovery}, a dark-pattern that developers use to block users from deleting their account by hiding the feature in unconventional places or using a misleading name for the feature~\cite{Bosch16,Gray18}. 
 
@@ -307,7 +305,7 @@ The feature is named \texttt{Delete Account} in 40 apps, while \texttt{Close Acc
 \begin{table}[ht]
 	\centering
 	\footnotesize
-	\renewcommand{\arraystretch}{1.25}
+	\renewcommand{\arraystretch}{1.4}
 	\caption{Examples of apps where the Delete Account feature is not directly provided under Account Settings.}
 	\smallskip 
 	\begin{tabular}{l l}
@@ -316,19 +314,18 @@ The feature is named \texttt{Delete Account} in 40 apps, while \texttt{Close Acc
 		\textbf{App} & \textbf{Navigation Path} \\
 		\Xhline{1.5\arrayrulewidth}
 		\Xhline{1.5\arrayrulewidth}
-		Miles Travel & Settings $\rightarrow$ Privacy \\
-		\rowcolor{gray!15} Resideo & Exit icon $\rightarrow$ Exit Resideo \\
-		BeReal & Profile $\rightarrow$ Settings $\rightarrow$ Other \\
-		\rowcolor{gray!15} Securus & More $\rightarrow$ My Settings $\rightarrow$ Security \\
-		ChatGPT & Settings $\rightarrow$ Data Control \\
-		\rowcolor{gray!15} Opal Screen Time & Profile $\rightarrow$ Settings $\rightarrow$ FAQ $\rightarrow$ Advanced Features \\
-		Amazon Business & Settings $\rightarrow$ Business Settings \\
-		\rowcolor{gray!15} Toca Boca & Settings $\rightarrow$ More Options \\
-		AirBnB & Settings $\rightarrow$ Privacy and Sharing \\
-		Spirit Airlines & Account $\rightarrow$ Help \\
-		\rowcolor{gray!15} Fetch & My Account $\rightarrow$ Help Center \\
-		Fashion Nova & \parbox{6cm}{Account $\rightarrow$ Help Center $\rightarrow$ I want to edit $\rightarrow$ Personal Details $\rightarrow$ Account ownership and control} \\
-		\rowcolor{gray!15}McDonald's & More $\rightarrow$ Profile $\rightarrow$ Personal Settings \\
+		Miles Travel & Settings $\longrightarrow$ Privacy $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Resideo & Exit $\longrightarrow$ Exit Resideo $\longrightarrow$ delete account \\
+		BeReal & Profile $\longrightarrow$ Settings $\longrightarrow$ Other $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Securus & \parbox[c][0.7cm]{6cm}{More $\longrightarrow$ My Settings $\longrightarrow$ Security $\longrightarrow$ delete account} \\
+		ChatGPT & Settings $\longrightarrow$ Data Control $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Opal Screen Time & \parbox[c][0.7cm]{6cm}{Profile $\longrightarrow$ Settings $\longrightarrow$ FAQ $\longrightarrow$ Advanced Features $\longrightarrow$ delete account} \\
+		Amazon Business & Settings $\longrightarrow$ Business Settings $\longrightarrow$ close account \\
+		\rowcolor{gray!15} AirBnB & \parbox[c][0.4cm]{6cm}{Settings $\longrightarrow$ Privacy and Sharing $\longrightarrow$ delete account }\\
+		Spirit Airlines & Account $\longrightarrow$ Help $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Fetch & My Account $\longrightarrow$ Help Center $\longrightarrow$ delete account \\
+		Fashion Nova & \parbox[c][1.1cm]{6cm}{Account $\longrightarrow$ Help Center $\longrightarrow$ I want to edit $\rightarrow$ Personal Details $\longrightarrow$ Account ownership and control $\longrightarrow$ delete account}  \\
+		\rowcolor{gray!15}McDonald's & \parbox[c][0.7cm]{6cm}{More $\longrightarrow$ Profile $\longrightarrow$ Personal Settings $\longrightarrow$ delete account }\\
 		\Xhline{1.5\arrayrulewidth}
 		\Xhline{1.5\arrayrulewidth}		
 	\end{tabular}
