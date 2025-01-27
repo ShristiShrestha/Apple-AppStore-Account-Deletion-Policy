@@ -49,6 +49,7 @@
 \usepackage{xpatch}
 \usepackage{tikz}
 \usetikzlibrary{fadings}
+\usepackage{soul}
 
 \pgfplotsset{compat=1.11}
 \definecolor{dkgreen}{rgb}{0,0.6,0}
@@ -228,7 +229,7 @@ In apps where deletion is handled out-of-app, users can initiate the account del
 	\renewcommand{\arraystretch}{1.2}
 	\caption{A summary of account deletion design patterns in our apps based on the complexity of sending a deletion request.}
 	\smallskip 
-	\begin{tabular}{p{0.12\textwidth} l c l p{0.46\textwidth}}
+	\begin{tabular}{p{0.12\textwidth} l c l p{0.43\textwidth}}
 		\Xhline{1.5\arrayrulewidth}
 		\Xhline{1.5\arrayrulewidth}
 		\textbf{Pattern} & \textbf{Interactions} & \textbf{Apps} & \textbf{Example App} & \textbf{Description}\\
@@ -245,7 +246,7 @@ In apps where deletion is handled out-of-app, users can initiate the account del
 		& \cellcolor{gray!10}one time password & \cellcolor{gray!10}4 &  \cellcolor{gray!10}Airbnb & \cellcolor{gray!10}sends a security code to user's email address to confirm deletion \\
 		\hline
 		
-		\multirow{2}{*}{\parbox{2cm}{Account deletion form}} & privacy form & 5 & Patreon & loads a form-like interface asking request type and user's personal info \\
+		\multirow{2}{*}{\parbox{2cm}{Account deletion form}} & privacy form & 5 & Patreon & form-like interface asking request type and user's personal info \\
 		& \cellcolor{gray!10}privacy policy & \cellcolor{gray!10}1 & \cellcolor{gray!10}Square Point of Sale & \cellcolor{gray!10}opens privacy policy page with no further directions \\
 		\hline
 		
@@ -258,7 +259,7 @@ In apps where deletion is handled out-of-app, users can initiate the account del
 		\Xhline{1.5\arrayrulewidth}
 		\Xhline{1.5\arrayrulewidth}
 	\end{tabular}
-	\label{Tab:account_deletion_patterns}
+	\label{Tab:account_deletion_design_patterns}
 \end{table*}
 
 
@@ -275,7 +276,7 @@ Our analysis has also uncovered the presence of dark patterns in the account del
 
 \textit{Confirmshaming} is also a common dark pattern that was also commonly observed during our qualitative analysis. This dark-pattern includes employing emotion evoking tactics to trigger a sense of shame, guilt, or fear if a user decided to proceed with deleting their account. For instance, the Down \& Hookup (Fig.~\ref{fig:confirmshaming}) app uses emojis as visual cues to evoke negative emotions when users confirm deleting or deactivating their account, while using a happy emoji next to the transaction cancellation option. 
 
-In several apps (N = ) such warning messages are intentionally worded to steer users away from deleting their account by inducing a sense of loss. For instance, the Down \& Hookup (Fig.~\ref{fig:confirmshaming}) uses the warning message \textit{``users will have lower priority in the future if they wish to join later after deleting their accounts''}. This dark pattern is also known as \textit{disparate treatment}, a tactic that is commonly used to make users feel disadvantaged if they opted for a certain option~\cite{Mathur19}. Other apps use a more expressive language, such as \textit{``Give another chance''} or \textit{``Nope, go back!''} to influence users to cancel the deletion transaction, while neutral language is used for the confirmation option, such as \textit{``Proceed''} or \textit{``OK.''} Tinder, for instance, displays a brief emotional story about a successful relationship that was formed on the app. This design tactic is known as \textit{affect heuristic}, a dark pattern that uses design elements (affectionate images or text) to associate positive emotions with making a decision that the developer desire (not deleting the account)~\cite{Kitkowska23}.  
+In several apps (N = 1) such warning messages are intentionally worded to steer users away from deleting their account by inducing a sense of loss. For instance, the Down \& Hookup (Fig.~\ref{fig:confirmshaming}) uses the warning message \textit{``users will have lower priority in the future if they wish to join later after deleting their accounts''}. This dark pattern is also known as \textit{disparate treatment}, a tactic that is commonly used to make users feel disadvantaged if they opted for a certain option~\cite{Mathur19}. Other apps use a more expressive language, such as \textit{``Give another chance''} or \textit{``Nope, go back!''} to influence users to cancel the deletion transaction, while neutral language is used for the confirmation option, such as \textit{``Proceed''} or \textit{``OK.''} \hl{Hily Dating App}, for instance, displays a \st{brief}~\hl{long} emotional story about a successful relationship that was formed on the app. This design tactic is known as \textit{affect heuristic}, a dark pattern that uses design elements (affectionate images or text) to associate positive emotions with making a decision that the developer desire (not deleting the account)~\cite{Kitkowska23}.  
 
 Our analysis has also uncovered a \textit{forced action} dark pattern in several apps, where apps request users to perform additional action in order to access a certain functionality~\cite{Mathur19}. For instance, 13 apps require users to provide a reason for leaving the app but do not provide an option to skip this step. Among these, four apps further require users to describe their experiences. A total of 11 apps implement all three forms of action confirmation: checking a consent box, re-authenticating user account, and providing a reason for deletion, forcing users to undergo a lengthy process to initiate deletion.
 
@@ -359,7 +360,49 @@ Fig.~\ref{fig:distributions}-b shows that on average, apps display two types of 
 
 Few apps (N = 6), however, display up to six types of information. For example, the Microsoft Word app guides users throughout the deletion process, list the consequences, and provides a link where users can read about account deletion in detail. Users can select 30 or 60 days to complete deletion, and during that period, they can undo deletion by simply logging into the app. Our analysis has also revealed that several apps do not acknowledge users' account deletion actions. Particularly, 37 apps automatically log users out after they delete their accounts, while 30 apps briefly display a message confirming that the deletion request has been received. One app, Cold Stone does neither; upon sending a deletion request via email, the app allow users to resume their activities as if the deletion never happened. Additionally, only 14 apps send an email confirming the receipt of users' deletion requests.
 
-Based on our analysis of UI components, discoverability, and transparency related to the deletion feature, we found that most of the apps adopted at least one type of manipulative design strategy to dissuade users from deleting their accounts (N=40). Out of these apps, 24 displayed only one pattern, which includes a lack of transparency about account deletion practices. Notably, three apps—BeReal, Opal Screentime, and Contractor+—had the highest number of manipulative interfaces. These designs involve unintuitive locations for the deletion option, confirm-shaming messages, imbalanced aesthetics, and the default positioning of the deletion feature. Table~\ref{} summarizes the various manipulative designs found in our apps. Each pattern is accompanied by the design strategy used, an example app, and a summary of how the pattern influences the intended deletion action.
+\hl{Based on our analysis of UI composition, discoverability, and transparency of the deletion feature, we found that most of the reviewed apps (N=40) employ at least one type of anti-deletion dark designs. Out of these apps, 24 exhibit one type of manipulation, which includes hidden information due to the lack of transparency about account deletion practices. Three apps—BeReal, Opal Screentime, and Contractor+—have the most dark patterns. These apps host the deletion feature at unintuitive locations, use guilt-trapping languages, and exploit imbalanced style choices and default position of action elements. Table}~\ref{Tab:account_deletion_dark_patterns} \hl{summarizes six dark patterns found in our apps. Each pattern is accompanied by its design implementation, an example app, and a brief description.}
+
+\begin{table*}[th]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{A summary of account deletion dark patterns used to dissuade users from deleting their accounts in our apps.}
+	\smallskip 
+	\begin{tabular}{p{0.08\textwidth} l c l p{0.47\textwidth}}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{Pattern} & \textbf{Implementation} & \textbf{Apps} & \textbf{Example App} & \textbf{Description}\\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		
+		\multirow{2}{*}{\parbox{1.5cm}{Confirm\\shaming}} & emotional emojis and icons  & 3 & Duolingo & invoke sadness for initiating account deletion (e.g. eyes filled with tears) \\		
+		& \cellcolor{gray!10}second chance request & \cellcolor{gray!10}6 & \cellcolor{gray!10}BeReal & \cellcolor{gray!10} persuasive texts to induce anti-deletion action (e.g. ``I changed my mind") \\
+		\hline
+		
+		\multirow{2}{*}{\parbox{2cm}{Nudging}} &default position & 8 & Contractor+ &  place anti-deletion options on the right or at top of the choices \\
+		& \cellcolor{gray!10}aesthetic appeal & \cellcolor{gray!10}1 & \cellcolor{gray!10}Grammarly  & \cellcolor{gray!10}anti-deletion options visually standout due to styles (color, text size)\\
+		\hline
+		
+		\multirow{2}{*}{\parbox{2cm}{Disparate\\treatment}} & exclusive priviledge & 1 & Spirit Airlines & allows deletion to users in specific states only \\
+		& \cellcolor{gray!10}deletion penalty & \cellcolor{gray!10}1 & \cellcolor{gray!10}Down \& Hookup & \cellcolor{gray!10}returning users condemned with lower priority \\
+		\hline
+		
+		\multirow{2}{*}{\parbox{2cm}{Forced\\action}} & require a reason & 13 & Indeed & must select one of the listed reasons for deleting an account \\
+		& \cellcolor{gray!10}elaborate other reasons & \cellcolor{gray!10}4 & \cellcolor{gray!10}Temu & \cellcolor{gray!10}explain personal reasons other than mentioned in the listed reasons \\
+		\hline
+		
+		\multirow{2}{*}{\parbox{2cm}{Hidden\\information}} & practice transparency & 46 & Indeed & provide 0-2 number of information related to account deletion practices \\
+		& \cellcolor{gray!10}confirmation feedback & \cellcolor{gray!10}15 & \cellcolor{gray!10}Fashion Nova & \cellcolor{gray!10}no in-app (alert) or external confirmation (via email) of the deletion action \\
+		\hline
+		%difficult-to-anticipate locations
+		\multirow{2}{*}{\parbox{2cm}{Obstructive\\discovery}} & unconventional location & 8 & Miles Travel & host the deletion option other than directly under Accounts \\
+		& \cellcolor{gray!10}feature naming & \cellcolor{gray!10}4 & \cellcolor{gray!10}Square Point of Sale & \cellcolor{gray!10}use operationally variant terms to denote deletion (e.g. deactivate account) \\
+		
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:account_deletion_dark_patterns}
+\end{table*}
 
 In summary, to answer RQ\textsubscript{1}, while apps on the app store provide a feature for account deletion, the interpretation (implementation) of the transparency and accessibility requirements in Apple's policy vary among app. For instance, while some apps provide the account deletion feature directly under account settings, several apps have the features 4+ clicks away from the main screen. In some other apps, the user is directed to an external source to initiate the deletion process. Our analysis also shows that apps provide different types, and amount, of information to guide users throughout the deletion process. Some apps provide brief acknowledgment messages, while others provide information to guide users throughout the process from how to initiate deletion to a time line of the process. Our analysis has also uncovered multiple instances of dark patterns such as forced action, obstructive discovery, and hidden information to to steer users away from deleting their accounts. Such patterns also include tactics that are intended to deter users from proceeding with the delete transaction by exploiting their psychological biases, such as confirmshaming, disparate treatment, affect heuristic, and loss aversion. 
 

@@ -1,16 +1,24 @@
-Table showing different dark patterns found in our apps
-- Columns: Pattern, Implementation, Example App, Description
-- Confirmshaming
-    - visuals, texts,
-- Visual interference (nudge)
-    - positional (default)
-    - aesthetic contrast
-- Disparate treatment
-    - state-wise limitation
-    - invoke a sense of loss
-- Forced action
-    - require reason
-    - elaborate reason
-- Hidden information
-    - additional resources
-    - lack of confirmation feedback
+# Table showing different dark patterns found in our apps
+
+- Columns: `Pattern, Implementation, Example App, Description`
+- `Confirmshaming`
+    - visual triggers (N=3): **Duolingo**; emojis and icons to invoke sadness
+    - textual persuasion (N=6): **BeReal**; informal names for exit-deletion option 
+- `Visual interference (nudge)`
+    - default position (N=8): **Contractor+**; placement of exit-deletion option on the right or at top of the list
+    - contrasting aesthetics (N=7): **Grammarly**; exit-deletion options stand out due to prominent styling choices (color, font size)
+- `Disparate treatment`
+    - exclusive priviledge (N=1): **Spirit Airlines**; allows deletion to users in specific states only
+    - consequences framing (N=1): **Down & Hookup**; lower service quality towards returning users after deleting their accounts
+        - seems misunderstood (by me), it simply means the app would have deleted the account and associated data. The data used for learning the user's preferences. Lower priority might be due to algorithm constraint. 
+        - can also be considered as `confirmshaming`
+- `Forced action`
+    - require reason (N=13): **Indeed**; select one of the listed reasons for delete account
+    - elaborate reason (N=4): **Temu**; explain other reasons when not selected from one of the listed reasons
+- `Hidden information`
+    - informational transparency (N=46): **Eventbrite**; provide 0-2 number of information related to account deletion practices 
+    - confirmation feedback (N=15): **Fashion Nova**; missing in-app (toast) or external acknowledgement (email) of the user's deletion action
+- `Obstructive discovery`
+    - unconventional location (N=8): **Miles Travel**; host the deletion option at unintuitive locations
+    - feature naming (N=4): **Square Point of Sale**; use operationally different terms to denote account deletion
+-  
