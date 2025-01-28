@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  27 JAN 2025 13:46
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  27 JAN 2025 19:19
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1339,24 +1339,24 @@ LaTeX Warning: Unused global option(s):
 (./RE25.aux)
 \openout1 = `RE25.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 87.
-LaTeX Font Info:    ... okay on input line 87.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 88.
+LaTeX Font Info:    ... okay on input line 88.
 
 -- Lines per column: 56 (exact).
 (/usr/local/texlive/2024/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -1383,7 +1383,7 @@ Package caption Info: longtable package is loaded.
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 87.
+Package hyperref Info: Link coloring OFF on input line 88.
 
 (./RE25.out) (./RE25.out)
 \@outlinefile=\write7
@@ -1407,13 +1407,13 @@ Package pgfplots notification 'compat/show suggested version=true': you might b
 enefit from \pgfplotsset{compat=1.18} (current compat level: 1.11).
 
 <<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
-LaTeX Font Info:    Trying to load font information for U+msa on input line 118
+LaTeX Font Info:    Trying to load font information for U+msa on input line 119
 .
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 118
+LaTeX Font Info:    Trying to load font information for U+msb on input line 119
 .
 
 (/usr/local/texlive/2024/texmf-dist/tex/latex/amsfonts/umsb.fd
@@ -1423,97 +1423,93 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 
 ] [2]
-Underfull \hbox (badness 2662) in paragraph at lines 205--206
+Underfull \hbox (badness 2662) in paragraph at lines 206--207
 []\OT1/ptm/m/n/10 During the man-ual anal-y-sis pro-cess, each re-searcher
  []
 
-
-LaTeX Warning: Reference `Tab:account_deletion_patterns' on page 3 undefined on
- input line 208.
-
 [3]
-Overfull \hbox (23.44078pt too wide) in paragraph at lines 258--258
+Overfull \hbox (23.44078pt too wide) in paragraph at lines 259--259
 []|$[]$| 
  []
 
-<cs_2.PNG, id=213, 349.305pt x 441.65pt>
+<cs_2.PNG, id=215, 349.305pt x 441.65pt>
 File: cs_2.PNG Graphic file (type png)
 <use cs_2.PNG>
-Package pdftex.def Info: cs_2.PNG  used on input line 271.
+Package pdftex.def Info: cs_2.PNG  used on input line 272.
 (pdftex.def)             Requested size: 139.71951pt x 176.65686pt.
-<Fig1.PNG, id=220, 1149.29375pt x 253.94875pt>
-File: Fig1.PNG Graphic file (type png)
-<use Fig1.PNG>
-Package pdftex.def Info: Fig1.PNG  used on input line 285.
-(pdftex.def)             Requested size: 515.82236pt x 114.27588pt.
 
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./cs_1.pdf): PDF inclusion: 
 found PDF version <1.7>, but at most version <1.5> allowed
-<cs_1.pdf, id=221, 411.5375pt x 366.36874pt>
+<cs_1.pdf, id=222, 411.5375pt x 366.36874pt>
 File: cs_1.pdf Graphic file (type pdf)
 <use cs_1.pdf>
-Package pdftex.def Info: cs_1.pdf  used on input line 293.
+Package pdftex.def Info: cs_1.pdf  used on input line 297.
 (pdftex.def)             Requested size: 164.61208pt x 146.54489pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [4 <./cs_2.PNG>]
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 3
-04.
+08.
  (/usr/local/texlive/2024/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )<<ot1tt.cmap>>
-Underfull \hbox (badness 3579) in paragraph at lines 304--305
+Underfull \hbox (badness 3579) in paragraph at lines 308--309
 \OT1/ptm/m/n/10 a-tions are used in few apps, such as \OT1/pcr/m/n/10 Deactivat
 e
  []
 
 
-Overfull \hbox (2.24406pt too wide) in paragraph at lines 312--334
+Overfull \hbox (2.24406pt too wide) in paragraph at lines 316--338
  [][] 
  []
 
-[5 <./Fig1.PNG> <./cs_1.pdf>]
-Overfull \hbox (1.39818pt too wide) in paragraph at lines 378--378
+[5 <./cs_1.pdf>]
+Overfull \hbox (7.91861pt too wide) in paragraph at lines 426--428
+ [][] 
+ []
+
+
+Overfull \hbox (1.39818pt too wide) in paragraph at lines 572--572
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 382--382
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 576--576
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 386--386
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 580--580
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 390--390
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 584--584
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 394--394
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 588--588
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 398--398
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 592--592
 []|[]| 
  []
 
 
-Overfull \hbox (3.51207pt too wide) in paragraph at lines 371--405
+Overfull \hbox (3.51207pt too wide) in paragraph at lines 565--599
  [][] 
  []
 
 [6]
-Underfull \vbox (badness 1478) has occurred while \output is active []
+Underfull \vbox (badness 1484) has occurred while \output is active []
 
 
-Underfull \vbox (badness 1817) has occurred while \output is active []
+Underfull \vbox (badness 6445) has occurred while \output is active []
 
  [7]
 (./RE25.bbl [8])
@@ -1535,33 +1531,30 @@ Before submitting the final camera ready copy, remember to:
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `RE25.out' has not changed.
 (rerunfilecheck)             Checksum: 6E147F7BD3C186EC76CDA3128768CBE6;3405.
  ) 
 Here is how much of TeX's memory you used:
- 42073 strings out of 474116
- 944792 string characters out of 5743682
- 1993187 words of memory out of 5000000
- 63602 multiletter control sequences out of 15000+600000
+ 42585 strings out of 474116
+ 959177 string characters out of 5743682
+ 1998187 words of memory out of 5000000
+ 64114 multiletter control sequences out of 15000+600000
  600289 words of font info for 115 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 94i,17n,93p,1681b,609s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb>
-</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></
-usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></us
-r/local/texlive/2024/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/local/
-texlive/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/20
-24/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/texmf-
-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/fonts
-/type1/urw/times/utmri8a.pfb>
-Output written on RE25.pdf (9 pages, 664915 bytes).
+ 94i,17n,93p,1681b,2324s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><
+/usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></u
+sr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr
+/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/l
+ocal/texlive/2024/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></usr/local/tex
+live/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2024/
+texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/texmf-dis
+t/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/fonts/ty
+pe1/urw/times/utmri8a.pfb>
+Output written on RE25.pdf (9 pages, 651121 bytes).
 PDF statistics:
- 503 PDF objects out of 1000 (max. 8388607)
- 366 compressed objects within 4 object streams
+ 506 PDF objects out of 1000 (max. 8388607)
+ 370 compressed objects within 4 object streams
  74 named destinations out of 1000 (max. 500000)
- 320 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 315 words of extra memory for PDF output out of 10000 (max. 10000000)
 

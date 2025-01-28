@@ -11,6 +11,7 @@
 \usepackage{enumitem}
 \usepackage{booktabs}
 \usepackage{caption}
+%\usepackage{subcaption}
 \usepackage{cmap}
 \usepackage{colortbl}
 \usepackage{comment}
@@ -39,7 +40,6 @@
 \usepgfplotslibrary{statistics}
 \usepackage{pgf-pie}
 \usepackage{soul}
-%\usepackage{subcaption}
 \usepackage{subfig}
 \usepackage{tabularx}
 \usepackage{tikz}
@@ -48,8 +48,9 @@
 \usepackage{url} 
 \usepackage{xpatch}
 \usepackage{tikz}
-\usetikzlibrary{fadings}
 \usepackage{soul}
+\usetikzlibrary{fadings}
+
 
 \pgfplotsset{compat=1.11}
 \definecolor{dkgreen}{rgb}{0,0.6,0}
@@ -205,10 +206,10 @@ To conduct our analysis, three researchers installed all 50 apps from our datase
 During the manual analysis process, each researcher recorded a screenshot of every screen encountered throughout the deletion process\footnote{Available in our supplemental data}. For each app, each researcher had to briefly describe how the delete account feature is implemented (design pattern), keep track of the number UI interactions needed to locate the feature (discoverability), and the type of information provided throughout the deletion process (transparency). In total, the researchers were able to complete the delete transaction in 49 apps. The Kohl's app delete confirmation button was unreachable due to UI issues. The manual analysis process concluded in three weeks. Individual results were iteratively consolidated. Conflicts in the manual annotations were few and mainly related to label naming. These conflicts were resolved once they emerged after further discussions. In what follows, we discuss our results. 
 
 \subsection{Design Patterns}
-Our qualitative analysis process has uncovered two categories of design patterns that are used to implement the Account Deletion feature: in-app deletion and out-of-app deletion (Table~\ref{Tab:account_deletion_patterns}). Under the first category, all account deletion operations are handled within the app. Two main patterns emerged under this category:
+Our qualitative analysis process has uncovered two categories of design patterns that are used to implement the Account Deletion feature: in-app deletion and out-of-app deletion (Table~\ref{Tab:account_deletion_design_patterns}). Under the first category, all account deletion operations are handled within the app. Two main patterns emerged under this category:
 
 \begin{itemize}
-\item \textbf{In-app UI interaction:} This pattern enables users to submit the account deletion request by clicking and tabbing on app UI controls. The transaction is completed and confirm at the end of the interaction sequence. In some cases, the user has to enter basic input to confirm the request. For instance, the Fiverr Freelance app requests that users to type in the word DELETE to confirm their request. Out of the 50 apps in our sample dataset, 22 apps implement this pattern, with an average of two screen tabs to complete the transaction. After the user confirms the action, they are logged out, and a receipt for the action is confirmed via email or an in-app notification.
+\item \textbf{In-app UI interaction:} This pattern enables users to submit the account deletion request by clicking and tabbing on app UI controls. The transaction is completed and confirm at the end of the interaction sequence. In some cases, the user has to enter basic input to confirm the request. For instance, the Fiverr Freelance app requests that users to type in the word DELETE to confirm their actions. Out of the 50 apps in our sample dataset, 22 apps implement this pattern, with an average of two screen tabs to complete the transaction. After the user confirms the action, they are logged out, and a receipt for the action is confirmed via email or an in-app notification.
 
 \item \textbf{Account verification:} This pattern includes an extra step where users have to re-verify themselves. This is usually achieved by asking users to re-login using their original sign up method, such as email and password, social media account (e.g., Facebook), or third-party email (e.g, Gmail). Another mechanism includes sending a one-time code to the user through email or phone.     
 \end{itemize}
@@ -220,7 +221,7 @@ In apps where deletion is handled out-of-app, users can initiate the account del
 
 \item \textbf{Deletion through email:} This pattern includes sending the user an email with steps to complete the deletion process. The links in the email often directs the user to a web page where they can complete the deletion process. Two apps (N = 2) in our dataset request that users reply to the email to confirm that they initiated the account deletion transaction. 
 
-\item \textbf{Deletion through customer support:} This pattern requests users to engage in a live conversation with customer support, through either live chat or direct phone call, in order to complete the deletion request. For example, during the phone call, the AARP app asks the user to confirm their user name, email address, and zip code. The user has also to declare if they have any other subscriptions linked to the app. The user receives a conformation email upon deletion.     
+\item \textbf{Deletion through customer support:} This pattern requests users to engage in a live conversation with customer support, through either live chat or direct phone call, in order to complete the deletion request. For example, during the phone call, the AARP app asks the user to confirm their user name, email address, and zip code. The user has also to declare if they have any other subscriptions linked to the app. The user receives a confirmation email upon deletion.     
 \end{itemize}
 
 \begin{table*}[th]
@@ -280,13 +281,16 @@ In several apps (N = 1) such warning messages are intentionally worded to steer 
 
 Our analysis has also uncovered a \textit{forced action} dark pattern in several apps, where apps request users to perform additional action in order to access a certain functionality~\cite{Mathur19}. For instance, 13 apps require users to provide a reason for leaving the app but do not provide an option to skip this step. Among these, four apps further require users to describe their experiences. A total of 11 apps implement all three forms of action confirmation: checking a consent box, re-authenticating user account, and providing a reason for deletion, forcing users to undergo a lengthy process to initiate deletion.
 
-\begin{figure*}
-\centering
-\includegraphics[trim={3 0cm 0 0cm}, scale=0.45]{Fig1.PNG}
-\centering
-\caption{Information in apps.}
-\label{fig:distributions}
-\end{figure*} 
+\begin{comment}
+	\begin{figure*}
+		\centering
+		\includegraphics[trim={3 0cm 0 0cm}, scale=0.45]{Fig1.PNG}
+		\centering
+		\caption{Information in apps.}
+		\label{fig:distributions}
+	\end{figure*} 
+\end{comment}
+
 
 \begin{figure}
 \centering
@@ -299,9 +303,9 @@ Our analysis has also uncovered a \textit{forced action} dark pattern in several
 \subsection{Discoverability}
 According to Apple's guidelines, the account deletion option should be \textit{easy to find}. Apple recommends that such feature should be included in the app's account settings. This guideline is intended to target \textit{obstructive discovery}, a dark-pattern that developers use to block users from deleting their account by hiding the feature in unconventional places or using a misleading name for the feature~\cite{Bosch16,Gray18}. 
 
-In our analysis, we measure discoverability as the number of UI interactions needed to locate the delete account feature starting from the home screen of the app. We define an interaction as a screen tab, such as clicking a button or swiping. To ensure the accuracy of our calculations, each researcher individually counted the number of interactions needed to complete the deletion transaction for each app. The results are shown in Fig~\ref{fig:distributions}-a. On average, the delete account feature is within three clicks away from the home screen. Two apps, Imprint Learn and Cold Stone, have their delete features one click away from the home screen, while the apps Fashion Nova, Opal ScreenTime, and TikTok have the feature at least five clicks away. 
+In our analysis, we measure discoverability as the number of UI interactions needed to locate the delete account feature starting from the home screen of the app. We define an interaction as a screen tab, such as clicking a button or swiping. To ensure the accuracy of our calculations, each researcher individually counted the number of interactions needed to complete the deletion transaction for each app. The results are shown in Fig~\ref{fig:apps_distribution}~(a). On average, the delete account feature is within three clicks away from the home screen. Two apps, Imprint Learn and Cold Stone, have their delete features one click away from the home screen, while the apps Fashion Nova, Opal ScreenTime, and TikTok have the feature at least five clicks away. 
 
-The feature is named \texttt{Delete Account} in 40 apps, while \texttt{Close Account} is used in 3 apps. Other variations are used in few apps, such as \texttt{Deactivate Account}, \texttt{Request Account Deletion}, \texttt{Delete my Workspace} and \texttt{Delete my Data}. In 37 apps, the delete account feature is available under Account or Settings as the parent element. However, in 13 apps, delete account is provided under unconventional paths. For instance, the Fashion Nova app requires users to navigate through the path \texttt{Help Center}, \texttt{I want to edit}, \texttt{Personal details}, and \texttt{Account ownership and control} before they can locate the feature. Examples of such paths are shown in Table~\ref{Tab:deletion_breadcrumbs} 
+The feature is named \texttt{Delete Account} in 40 apps, while \texttt{Close Account} is used in 3 apps. Other variations are used in few apps, such as \texttt{Deactivate Account}, \texttt{Request Account Deletion}, \texttt{Delete my Workspace} and \texttt{Delete my Data}. In 37 apps, the delete account feature is available under Account or Settings as the parent element. However, in 12 apps, delete account is provided under unconventional paths. For instance, the Fashion Nova app requires users to navigate through the path \texttt{Help Center}, \texttt{I want to edit}, \texttt{Personal details}, and \texttt{Account ownership and control} before they can locate the feature. Examples of such paths are shown in Table~\ref{Tab:deletion_breadcrumbs} 
 
 \begin{table}[ht]
 	\centering
@@ -315,18 +319,18 @@ The feature is named \texttt{Delete Account} in 40 apps, while \texttt{Close Acc
 		\textbf{App} & \textbf{Navigation Path} \\
 		\Xhline{1.5\arrayrulewidth}
 		\Xhline{1.5\arrayrulewidth}
-		Miles Travel & Settings $\longrightarrow$ Privacy $\longrightarrow$ delete account \\
-		\rowcolor{gray!15} Resideo & Exit $\longrightarrow$ Exit Resideo $\longrightarrow$ delete account \\
-		BeReal & Profile $\longrightarrow$ Settings $\longrightarrow$ Other $\longrightarrow$ delete account \\
-		\rowcolor{gray!15} Securus & \parbox[c][0.7cm]{6cm}{More $\longrightarrow$ My Settings $\longrightarrow$ Security $\longrightarrow$ delete account} \\
-		ChatGPT & Settings $\longrightarrow$ Data Control $\longrightarrow$ delete account \\
-		\rowcolor{gray!15} Opal Screen Time & \parbox[c][0.7cm]{6cm}{Profile $\longrightarrow$ Settings $\longrightarrow$ FAQ $\longrightarrow$ Advanced Features $\longrightarrow$ delete account} \\
-		Amazon Business & Settings $\longrightarrow$ Business Settings $\longrightarrow$ close account \\
-		\rowcolor{gray!15} AirBnB & \parbox[c][0.4cm]{6cm}{Settings $\longrightarrow$ Privacy and Sharing $\longrightarrow$ delete account }\\
-		Spirit Airlines & Account $\longrightarrow$ Help $\longrightarrow$ delete account \\
-		\rowcolor{gray!15} Fetch & My Account $\longrightarrow$ Help Center $\longrightarrow$ delete account \\
-		Fashion Nova & \parbox[c][1.1cm]{6cm}{Account $\longrightarrow$ Help Center $\longrightarrow$ I want to edit $\rightarrow$ Personal Details $\longrightarrow$ Account ownership and control $\longrightarrow$ delete account}  \\
-		\rowcolor{gray!15}McDonald's & \parbox[c][0.7cm]{6cm}{More $\longrightarrow$ Profile $\longrightarrow$ Personal Settings $\longrightarrow$ delete account }\\
+		Miles Travel & Settings $\rightarrow$ Privacy $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Resideo & Exit $\rightarrow$ Exit Resideo $\longrightarrow$ delete account \\
+		BeReal & Profile $\rightarrow$ Settings $\rightarrow$ Other $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Securus & \parbox[c][0.5cm]{6cm}{More $\rightarrow$ My Settings $\rightarrow$ Security $\longrightarrow$ delete account} \\
+		ChatGPT & Settings $\rightarrow$ Data Control $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Opal Screen Time & \parbox[c][0.7cm]{6cm}{Profile $\rightarrow$ Settings $\rightarrow$ FAQ $\rightarrow$ Advanced Features $\longrightarrow$ delete account} \\
+		Amazon Business & Settings $\rightarrow$ Business Settings $\rightarrow$ close account \\
+		\rowcolor{gray!15} AirBnB & \parbox[c][0.4cm]{6cm}{Settings $\rightarrow$ Privacy and Sharing $\longrightarrow$ delete account }\\
+		Spirit Airlines & Account $\rightarrow$ Help $\longrightarrow$ delete account \\
+		\rowcolor{gray!15} Fetch & My Account $\rightarrow$ Help Center $\longrightarrow$ delete account \\
+		Fashion Nova & \parbox[c][1.1cm]{6cm}{Account $\rightarrow$ Help Center $\rightarrow$ I want to edit $\rightarrow$ Personal Details $\rightarrow$ Account ownership and control $\longrightarrow$ delete account}  \\
+		\rowcolor{gray!15}McDonald's & \parbox[c][0.7cm]{6cm}{More $\rightarrow$ Profile $\rightarrow$ Personal Settings $\longrightarrow$ delete account }\\
 		\Xhline{1.5\arrayrulewidth}
 		\Xhline{1.5\arrayrulewidth}		
 	\end{tabular}
@@ -339,26 +343,216 @@ Apple guidelines state that apps should be fully transparent throughout the acco
 To assess the transparency of the delete account feature in our sample apps, the types of information apps provide before, during, an after account deletion, were tracked and categorized during the manual analysis process. At the end of the coding process, nine different categories of information emerged: 
 
 \begin{itemize}
-\item \textbf{Instructions:} A list of steps to guide users through the account deletion process.
+\item \textbf{Instructions (I1):} A list of steps to guide users through the account deletion process.
 
-\item \textbf{Precautions:} Precursor actions the users must take before account deletion, such as transfer balance or cancel subscription. For example, the Temu app suggests reviewing post-sale orders, ongoing transactions, and unused coupons before such items become unavailable after account removal.
+\item \textbf{Precautions (I2):} Precursor actions the users must take before account deletion, such as transfer balance or cancel subscription. For example, the Temu app suggests reviewing post-sale orders, ongoing transactions, and unused coupons before such items become unavailable after account removal.
 
-\item \textbf{Consequences:} Information about the data and services that will be lost after account termination. Apps vary in the amount of information they provide, ranging from specific details of what type of information will be deleted (example) to a single statement stating that \textit{"Deleting your account will remove all of your data."}   
+\item \textbf{Consequences (I3):} Information about the data and services that will be lost after account termination. Apps vary in the amount of information they provide, ranging from specific details of what type of information will be deleted (example) to a single statement stating that \textit{"Deleting your account will remove all of your data."}   
 
-\item \textbf{Completion time:} The time an app takes to completely remove an account from the platform and its servers. Only 10 apps provide a specific time frame, ranging from 48 hours to 30 days. 
+\item \textbf{Completion time (I4):} The time an app takes to completely remove an account from the platform and its servers. Only 10 apps provide a specific time frame, ranging from 48 hours to 30 days. 
 
-\item \textbf{Undo:} The grace period during which users can revoke their account deletion requests along with a description of the methods to regain access to the account that are either pending (for deletion) or completely removed.  This period often ranges from 7 to 60 days.
+\item \textbf{Undo (I5):} The grace period during which users can revoke their account deletion requests along with a description of the methods to regain access to the account that are either pending (for deletion) or completely removed.  This period often ranges from 7 to 60 days.
 
-\item \textbf{Notifications:}  Status of the deletion process. For e.g. an app pre-informs the user that they will be notified via email upon completion of the deletion. 
+\item \textbf{Alternatives (I6):} Options users can use to disengage with the app other than deleting their accounts. For example, several apps offer alternatives to account deletion, such as deactivate account. 
 
-\item \textbf{Alternatives:} Options users can use to disengage with the app other than deleting their accounts. For example, several apps offer alternatives to account deletion, such as deactivate account. 
 
-\item \textbf{More Info:} Additional resources such as help pages for users who are interested account deletion details. In our dataset, 11 apps offer direct links within their interfaces to resources like frequently asked questions (FAQs), a help center, and privacy policies.
+%previously - informing users that they will be notified when deletion is completed
+% SHOULD WE change it to - apps confirming users of the deletion action via in-app alerts or email receipt
+\item \textbf{Notifications (I7):} Status of the deletion process. For instance, an app pre-informs that users will be notified via email of the deletion request updates (e.g. received, completed). 
+
+\item \textbf{More Info (I8):} Additional resources such as help pages for users who are interested account deletion details. In our dataset, 11 apps offer direct links within their interfaces to resources like frequently asked questions (FAQs), a help center, and privacy policies.
 \end{itemize}
 
-Fig.~\ref{fig:distributions}-b shows that on average, apps display two types of information to guide users through account deletion. Fig.~\ref{fig:distributions}-c shows that consequences is most commonly displayed information, with 39 out of the 50 apps in our dataset informing users about the consequences of deleting their accounts. Deletion status is the least communicated type. Only three apps send their users notifications of the actions being taken to complete the account delete transaction. Fig.~\ref{fig:distributions}-b also shows that three apps only provide one type of information to their users. 
+Fig.~\ref{fig:apps_distribution}~(b) shows that on average, apps display two types of information to guide users through account deletion. Fig.~\ref{fig:apps_distribution}~(c) shows that consequences is most commonly displayed information, with 39 out of the 50 apps in our dataset informing users about the consequences of deleting their accounts. Deletion status is the least communicated type. Only three apps send their users notifications of the actions being taken to complete the account delete transaction. Fig.~\ref{fig:apps_distribution}~(b) also shows that three apps only provide one type of information to users. 
 
 Few apps (N = 6), however, display up to six types of information. For example, the Microsoft Word app guides users throughout the deletion process, list the consequences, and provides a link where users can read about account deletion in detail. Users can select 30 or 60 days to complete deletion, and during that period, they can undo deletion by simply logging into the app. Our analysis has also revealed that several apps do not acknowledge users' account deletion actions. Particularly, 37 apps automatically log users out after they delete their accounts, while 30 apps briefly display a message confirming that the deletion request has been received. One app, Cold Stone does neither; upon sending a deletion request via email, the app allow users to resume their activities as if the deletion never happened. Additionally, only 14 apps send an email confirming the receipt of users' deletion requests.
+
+\begin{figure*}[th]
+	\begin{minipage}{0.26\textwidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[
+				ybar,
+				ylabel={Number of apps},
+				xlabel={a) Number of clicks to get to delete account},
+				height=120pt,
+				width={1\textwidth},
+				symbolic x coords={1, 2, 3, 4, 5},
+				xtick=data,
+				axis x line=bottom,
+				axis y line=left,
+				axis line style={-},
+				%xtick={0.7, 2.25}%,
+				%xticklabels={yes,no},
+				xtick style={draw=none, anchor=east}, % Remove ticks from the x-axis
+				ytick style={draw=none}, % Remove ticks from the y-axis
+				ytick distance=5,
+				ymin=0,
+				ymax=25,
+				%axis x line*=bottom, % Remove top x-axis line
+				%axis y line*=left, % Remove right y-axis line
+				ticklabel style={font=\scriptsize},
+				label style={font=\scriptsize},
+				enlarge x limits={0.15}, % Adjust the scaling factor to enlarge or shrink the bars
+				ylabel style={
+					xshift=0pt,
+					yshift=0pt, % Adjust the distance between the y-axis and the ylabel
+				},
+				%grid=major,
+				%xmajorgrids=false,
+				%major grid style={solid, black!10},
+				%grid style={Xaxis,draw=none}% Customize the style of horizontal grid lines			
+				every axis plot/.append style={
+					bar width=7pt, % Adjust the width of the bars
+				} ,			%nodes near coords
+				]
+				
+				\addplot+[ 
+				black!65, fill=black!75,
+				%error bars/.cd,
+				%y dir=both,
+				%y explicit,
+				%error bar style={line width=1pt}, % Adjust the line width of the error bars
+				] coordinates {
+					%	(1, 33) +- (0, 5)  
+					%   (experiment, 0) +- (0, 0)  
+					(1, 9) +- (0, 0) % e.g. Slice Pizza, Cold Stone, WeTransfer, Resideo, AARP, Imprint Learn
+					(2, 18) +- (0, 0) % e.g. Kohl's, Olive Garden, AirBnb, Patreon, EventBrite, Planet Fitness
+					(3, 19) +- (0, 0)  % e.g. ChatGPT, Cinemark, Breeze, Duolingo, Vocabulary, Grammarly
+					(4, 3) +- (0, 0)  % Indeed, TikTok, Opal Screentime
+					(5, 1) +- (0, 0)  % Fashion Nova
+				};
+			\end{axis}	
+		\end{tikzpicture}
+	%	\label{fig:discovery_clicks}
+	\end{minipage}
+	\hfill\hspace{8pt}% 2. Number of information types Vs. Number of apps
+	\begin{minipage}{0.32\textwidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[
+				ybar,
+				ylabel={},
+				xlabel={b) Number of information types shown},
+				height=120pt,
+				width={1\textwidth},
+				symbolic x coords={0, 1, 2, 3, 4, 5, 6},
+				xtick=data,
+				axis x line=bottom,
+				axis y line=left,
+				axis line style={-},
+				%xtick={0.7, 2.25}%,
+				%xticklabels={yes,no},
+				xtick style={draw=none, anchor=east}, % Remove ticks from the x-axis
+				ytick style={draw=none}, % Remove ticks from the y-axis
+				ytick distance=5,
+				ymin=0,
+				ymax=25,
+				%axis x line*=bottom, % Remove top x-axis line
+				%axis y line*=left, % Remove right y-axis line
+				ticklabel style={font=\scriptsize},
+				label style={font=\scriptsize},
+				enlarge x limits={0.1}, % Adjust the scaling factor to enlarge or shrink the bars
+				ylabel style={
+					xshift=0pt,
+					yshift=0pt, % Adjust the distance between the y-axis and the ylabel
+				},
+				%grid=major,
+				%xmajorgrids=false,
+				%major grid style={solid, black!10},
+				%grid style={Xaxis,draw=none}% Customize the style of horizontal grid lines			
+				every axis plot/.append style={
+					bar width=7pt, % Adjust the width of the bars
+				} ,			%nodes near coords
+				]
+				
+				\addplot+[ 
+				black!65, fill=black!75,
+				%error bars/.cd,
+				%y dir=both,
+				%y explicit,
+				%error bar style={line width=1pt}, % Adjust the line width of the error bars
+				] coordinates {
+					%	(1, 33) +- (0, 5)  
+					%   (experiment, 0) +- (0, 0)  
+					(0, 3) +- (0, 0)  
+					(1, 22) +- (0, 0)  
+					(2, 11) +- (0, 0)  
+					(3, 5) +- (0, 0)  
+					(4, 5) +- (0, 0)  
+					(5, 2) +- (0, 0)  
+					(6, 2) +- (0, 0)  
+				};
+			\end{axis}	
+		\end{tikzpicture}
+	%	\label{fig:num_info_shown}
+	\end{minipage}
+	\hfill%3. Types of Information Vs. Number of Apps
+	\begin{minipage}{0.36\textwidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[
+				ybar,
+				ylabel={},
+				xlabel={c) Information type},
+				height=120pt,
+				width={1\textwidth},
+				axis x line=bottom,
+				axis y line=left,
+				axis line style={-},
+				symbolic x coords={I1, I2, I3, I4, I5, I6, I7, I8, I9},
+				xtick=data,
+				%xtick={0.7, 2.25}%,
+				%xticklabels={yes,no},
+				xtick style={draw=none, anchor=east}, % Remove ticks from the x-axis
+				ytick style={draw=none}, % Remove ticks from the y-axis
+				ytick distance=9,
+				ymin=0,
+				ymax=48,
+				%axis x line*=bottom, % Remove top x-axis line
+				%axis y line*=left, % Remove right y-axis line
+				ticklabel style={font=\scriptsize},
+				label style={font=\scriptsize},
+				enlarge x limits={0.1}, % Adjust the scaling factor to enlarge or shrink the bars
+				ylabel style={
+					xshift=0pt,
+					yshift=0pt, % Adjust the distance between the y-axis and the ylabel
+				},
+				%grid=major,
+				%xmajorgrids=false,
+				%major grid style={solid, black!10},
+				%grid style={Xaxis,draw=none}% Customize the style of horizontal grid lines			
+				every axis plot/.append style={
+					bar width=7pt, % Adjust the width of the bars
+				} ,			%nodes near coords
+				]
+				
+				\addplot+[ 
+				black!65, fill=black!75,
+				%error bars/.cd,
+				%y dir=both,
+				%y explicit,
+				%error bar style={line width=1pt}, % Adjust the line width of the error bars
+				] coordinates {
+					%	(1, 33) +- (0, 5)  
+					%   (experiment, 0) +- (0, 0)  
+					(I1, 6) +- (0, 0)  % I1: instructions "step by step guide to the account deletion process"
+					(I2, 11) +- (0, 0)  % I2:  precautions "pre-activities before account deletion"
+					(I3, 42) +- (0, 0)   % I3: consequences "what will happen to data and services"
+					(I4, 13) +- (0, 0)  % I4: completion time "time to completely delete accounts"
+					%(I5, 9) +- (0, 0)  % I5: undo period "grace period for cancel deletion"
+					(I5, 10) +- (0, 0)  % I6: undo choices "ways to cancel deletion"
+					(I6, 6) +- (0, 0) % alternatives "choices other than account deletion"
+					(I7, 4) +- (0, 0)  % I7: notifications "notify users of deletion updates"
+					(I8, 11) +- (0, 0)  % I8: more info "resource links to more info on account deletion"
+				};
+			\end{axis}	
+		\end{tikzpicture}
+	%	\label{fig:type_info_shown}
+	\end{minipage}
+	\caption{Distribution of apps across a) number of clicks required to locate the account deletion feature, b) number of information type shown to users, and c) types of information presented to users.}
+	\label{fig:apps_distribution}
+\end{figure*}
 
 \hl{Based on our analysis of UI composition, discoverability, and transparency of the deletion feature, we found that most of the reviewed apps (N=40) employ at least one type of anti-deletion dark designs. Out of these apps, 24 exhibit one type of manipulation, which includes hidden information due to the lack of transparency about account deletion practices. Three apps—BeReal, Opal Screentime, and Contractor+—have the most dark patterns. These apps host the deletion feature at unintuitive locations, use guilt-trapping languages, and exploit imbalanced style choices and default position of action elements. Table}~\ref{Tab:account_deletion_dark_patterns} \hl{summarizes six dark patterns found in our apps. Each pattern is accompanied by its design implementation, an example app, and a brief description.}
 
