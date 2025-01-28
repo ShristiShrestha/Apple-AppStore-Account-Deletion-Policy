@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.1.16)  28 JAN 2025 15:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.1.16)  28 JAN 2025 16:38
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1521,43 +1521,43 @@ Overfull \hbox (2.24406pt too wide) in paragraph at lines 329--351
  [][] 
  []
 
-
-Overfull \hbox (7.91861pt too wide) in paragraph at lines 454--456
+[6]
+Overfull \hbox (7.91861pt too wide) in paragraph at lines 453--455
  [][] 
  []
 
-[6]
-Overfull \hbox (1.39818pt too wide) in paragraph at lines 600--600
+
+Overfull \hbox (1.39818pt too wide) in paragraph at lines 599--599
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 604--604
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 603--603
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 608--608
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 607--607
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 612--612
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 611--611
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 616--616
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 615--615
 []|[]| 
  []
 
 
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 620--620
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 619--619
 []|[]| 
  []
 
 
-Overfull \hbox (3.51207pt too wide) in paragraph at lines 593--627
+Overfull \hbox (3.51207pt too wide) in paragraph at lines 592--626
  [][] 
  []
 
@@ -1586,7 +1586,7 @@ Package rerunfilecheck Info: File `RE25.out' has not changed.
 Here is how much of TeX's memory you used:
  42636 strings out of 474486
  967590 string characters out of 5742811
- 1999542 words of memory out of 5000000
+ 1979542 words of memory out of 5000000
  64089 multiletter control sequences out of 15000+600000
  600289 words of font info for 115 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1601,7 +1601,7 @@ ograms/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/sshre35/AppData/Local/
 Programs/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/sshre35/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/sshre35/AppData/L
 ocal/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on RE25.pdf (9 pages, 841147 bytes).
+Output written on RE25.pdf (9 pages, 837320 bytes).
 PDF statistics:
  597 PDF objects out of 1000 (max. 8388607)
  75 named destinations out of 1000 (max. 500000)
