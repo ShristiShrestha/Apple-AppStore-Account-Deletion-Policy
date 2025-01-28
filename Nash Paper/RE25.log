@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  27 JAN 2025 21:38
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.4)  27 JAN 2025 23:25
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1436,72 +1436,88 @@ Overfull \hbox (23.44078pt too wide) in paragraph at lines 259--259
 File: cs_2.PNG Graphic file (type png)
 <use cs_2.PNG>
 Package pdftex.def Info: cs_2.PNG  used on input line 273.
-(pdftex.def)             Requested size: 139.71951pt x 176.65686pt.
-[4 <./cs_2.PNG>]
+(pdftex.def)             Requested size: 122.25858pt x 154.5798pt.
+
 
 pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./cs_1.pdf): PDF inclusion: 
 found PDF version <1.7>, but at most version <1.5> allowed
-<cs_1.pdf, id=234, 411.5375pt x 366.36874pt>
+<cs_1.pdf, id=218, 411.5375pt x 366.36874pt>
 File: cs_1.pdf Graphic file (type pdf)
 <use cs_1.pdf>
-Package pdftex.def Info: cs_1.pdf  used on input line 298.
-(pdftex.def)             Requested size: 164.61208pt x 146.54489pt.
+Package pdftex.def Info: cs_1.pdf  used on input line 288.
+(pdftex.def)             Requested size: 144.04028pt x 128.23097pt.
+[4 <./cs_2.PNG>]
+
+pdfTeX warning: /Library/TeX/texbin/pdflatex (file ./disparate-spirit-replica.p
+df): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<disparate-spirit-replica.pdf, id=235, 334.24875pt x 491.27222pt>
+File: disparate-spirit-replica.pdf Graphic file (type pdf)
+<use disparate-spirit-replica.pdf>
+Package pdftex.def Info: disparate-spirit-replica.pdf  used on input line 298.
+(pdftex.def)             Requested size: 116.9888pt x 171.94785pt.
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 3
-09.
+21.
 (/usr/local/texlive/2024/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )<<ot1tt.cmap>>
-Underfull \hbox (badness 3579) in paragraph at lines 309--310
+Underfull \hbox (badness 3579) in paragraph at lines 321--322
 \OT1/ptm/m/n/10 a-tions are used in few apps, such as \OT1/pcr/m/n/10 Deactivat
 e
  []
 
-
-Overfull \hbox (2.24406pt too wide) in paragraph at lines 317--339
- [][] 
- []
-
-[5 <./cs_1.pdf>]
-Overfull \hbox (7.91861pt too wide) in paragraph at lines 426--428
+[5 <./cs_1.pdf> <./disparate-spirit-replica.pdf>]
+Overfull \hbox (2.24406pt too wide) in paragraph at lines 329--351
  [][] 
  []
 
 
-Overfull \hbox (1.39818pt too wide) in paragraph at lines 572--572
-[]|[]| 
- []
-
-
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 576--576
-[]|[]| 
- []
-
-
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 580--580
-[]|[]| 
- []
-
-
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 584--584
-[]|[]| 
- []
-
-
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 588--588
-[]|[]| 
- []
-
-
-Overfull \hbox (15.62456pt too wide) in paragraph at lines 592--592
-[]|[]| 
- []
-
-
-Overfull \hbox (3.51207pt too wide) in paragraph at lines 565--599
+Overfull \hbox (7.91861pt too wide) in paragraph at lines 452--454
  [][] 
  []
 
-[6] [7] (./RE25.bbl [8])
+[6]
+Overfull \hbox (1.39818pt too wide) in paragraph at lines 598--598
+[]|[]| 
+ []
+
+
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 602--602
+[]|[]| 
+ []
+
+
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 606--606
+[]|[]| 
+ []
+
+
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 610--610
+[]|[]| 
+ []
+
+
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 614--614
+[]|[]| 
+ []
+
+
+Overfull \hbox (15.62456pt too wide) in paragraph at lines 618--618
+[]|[]| 
+ []
+
+
+Overfull \hbox (3.51207pt too wide) in paragraph at lines 591--625
+ [][] 
+ []
+
+
+Underfull \vbox (badness 5681) has occurred while \output is active []
+
+ [7]
+(./RE25.bbl
+Underfull \vbox (badness 1371) has occurred while \output is active []
+
+ [8])
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -1521,13 +1537,13 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `RE25.out' has not changed.
-(rerunfilecheck)             Checksum: 6E147F7BD3C186EC76CDA3128768CBE6;3405.
+(rerunfilecheck)             Checksum: F7414B65E38E462C95015453A737CAEB;3405.
  ) 
 Here is how much of TeX's memory you used:
- 42585 strings out of 474116
- 959177 string characters out of 5743682
- 2002187 words of memory out of 5000000
- 64114 multiletter control sequences out of 15000+600000
+ 42594 strings out of 474116
+ 959483 string characters out of 5743682
+ 1992187 words of memory out of 5000000
+ 64122 multiletter control sequences out of 15000+600000
  600289 words of font info for 115 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  94i,17n,93p,1681b,2324s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1540,10 +1556,10 @@ live/2024/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2024/
 texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2024/texmf-dis
 t/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2024/texmf-dist/fonts/ty
 pe1/urw/times/utmri8a.pfb>
-Output written on RE25.pdf (9 pages, 652659 bytes).
+Output written on RE25.pdf (9 pages, 795721 bytes).
 PDF statistics:
- 506 PDF objects out of 1000 (max. 8388607)
- 370 compressed objects within 4 object streams
- 74 named destinations out of 1000 (max. 500000)
- 315 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 603 PDF objects out of 1000 (max. 8388607)
+ 419 compressed objects within 5 object streams
+ 75 named destinations out of 1000 (max. 500000)
+ 320 words of extra memory for PDF output out of 10000 (max. 10000000)
 
