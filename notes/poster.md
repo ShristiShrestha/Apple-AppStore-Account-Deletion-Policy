@@ -25,6 +25,8 @@ Be mindful of the space of the poster. Include the important information, but be
         - PS: not available in the web playstore
 
 # Research Objectives
+- investigate account deletion feature designs of apps in playstore
+-  
 
 # Study Design (methodology)
 - data collection
