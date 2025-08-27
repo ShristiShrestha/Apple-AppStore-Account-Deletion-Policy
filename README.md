@@ -1,5 +1,14 @@
 **Redirection to CHI'26** *last updated in Aug 27th, 2025*
 
+## Dev Community
+- [I've never felt more rejected than when I went through the Apple App Review process](https://dev.to/hzzhdev/ive-never-felt-more-rejected-than-when-i-went-through-the-apple-app-review-process-39pd)
+   - app got rejected
+- [](https://dev.to/aswathpandiyan/effortless-privacy-protection-simplifying-account-deletions-2373)
+   - technical discussion  
+
+
+## Reddit Posts
+
 - [Account Delete using Firebase Auth (App Store rejection**)](https://www.reddit.com/r/reactnative/comments/1ipw1vr/account_delete_using_firebase_auth_app_store/)
     - technical, firebase account
  
