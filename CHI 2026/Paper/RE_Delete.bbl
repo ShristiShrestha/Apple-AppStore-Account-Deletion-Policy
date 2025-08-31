@@ -1,0 +1,216 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{Tay21}
+S.~W. Tay, P.~S. Teh, S.~J. Payne, Reasoning about privacy in mobile
+  application install decisions: Risk perception and framing, International
+  Journal of Human-Computer Studies 145 (2021) 102517.
+
+\bibitem{Acquisti04}
+A.~Acquisti, Privacy in electronic commerce and the economics of immediate
+  gratification, in: ACM Conference on Electronic Commerce, 2004, pp. 21--29.
+
+\bibitem{Acquisti15}
+A.~Acquisti, L.~Brandimarte, G.~Loewenstein, Privacy and human behavior in the
+  age of information, Science 347~(6221) (2015) 509--514.
+
+\bibitem{Waldman20}
+A.~E. Waldman, Cognitive biases, dark patterns, and the ‘privacy paradox’,
+  Current Opinion in Psychology 31 (2020) 105--109.
+
+\bibitem{Keymanesh20}
+M.~Keymanesh, M.~Elsner, S.~Parthasarathy, Toward domain-guided controllable
+  summarization of privacy policies, in: Natural Legal Language Processing
+  Workshop at KDD, 2020.
+
+\bibitem{Bhatia16}
+J.~Bhatia, T.~Breaux, F.~Schaub, Mining privacy goals from privacy policies
+  using hybridized task recomposition, ACM Transactions on Software Engineering
+  and Methodology 25~(3) (2016) 1--24.
+
+\bibitem{Kelley09}
+P.~G. Kelley, J.~Bresee, L.~F. Cranor, R.~W. Reeder, A "nutrition label" for
+  privacy, in: The Symposium on Usable Privacy and Security, 2009.
+
+\bibitem{Li22-1}
+T.~Li, K.~Reiman, Y.~Agarwal, L.~Cranor, J.~Hong, Understanding challenges for
+  developers to create accurate privacy nutrition labels, 2022, pp. 1--24.
+
+\bibitem{Cao22}
+M.~Cao, K.~Ahmed, J.~Rubin, Rotten apples spoil the bunch: an anatomy of google
+  play malware, in: International Conference on Software Engineering, 2022, pp.
+  1919--1931.
+
+\bibitem{Quan18}
+Q.~Wang, B.~Li, P.~V. Singh, Copycats vs. original mobile apps: A machine
+  learning copycat-detection method and empirical analysis, Information Systems
+  Research 29~(2) (2018) 273--291.
+
+\bibitem{Wang19}
+H.~Wang, H.~Li, Y.~Guo, Understanding the evolution of mobile app ecosystems: A
+  longitudinal measurement study of google play, in: The World Wide Web
+  Conference, 2019, p. 1988–1999.
+
+\bibitem{Schaffner22}
+B.~Schaffner, N.~A. Lingareddy, M.~Chetty, Understanding account deletion and
+  relevant dark patterns on social media, Proceedings of the ACM on
+  Human-Computer Interaction 6~(417) (2022) 1--43.
+
+\bibitem{Liu22}
+Y.~Liu, Y.~Jia, Q.~Tan, Z.~Liu, L.~Xing, Liu22, in: How Are Your Zombie
+  Accounts? Understanding Users{\textquoteright} Practices and Expectations on
+  Mobile App Account Deletion, 2022, pp. 863--880.
+
+\bibitem{Bosch16}
+C.~B\"{o}sch, B.~Erb, F.~Kargl, H.~Kopp, S.~Pfattheicher, Tales from the dark
+  side: Privacy dark strategies and privacy dark patterns, ACM Transactions on
+  Software Engineering and Methodology 25~(3) (2016) 1--24.
+
+\bibitem{Hafiz06}
+M.~Hafiz, A collection of privacy design patterns, in: Pattern languages of
+  programs, 2006, pp. 1--13.
+
+\bibitem{Jeroen14}
+J.~van Rest, D.~Boonstra, M.~Everts, M.~van Rijn, R.~van Paassen, Designing
+  privacy-by-design, in: B.~Preneel, D.~Ikonomou (Eds.), Privacy Technologies
+  and Policy, 2014, pp. 55--72.
+
+\bibitem{Mathur19}
+A.~Mathur, G.~Acar, M.~J. Friedman, E.~Lucherini, J.~Mayer, M.~Chetty,
+  A.~Narayanan, Dark patterns at scale: Findings from a crawl of 11k shopping
+  websites, Proceedings of the ACM on Human Computer Interaction 3 (2019)
+  1--32.
+
+\bibitem{Gray18}
+C.~M. Gray, Y.~Kou, B.~Battles, J.~Hoggatt, A.~L. Toombs, The dark (patterns)
+  side of ux design, in: CHI Conference on Human Factors in Computing Systems,
+  2018, pp. 1--14.
+
+\bibitem{Freeman20}
+G.~Freeman, J.~Bardzell, S.~Bardzell, N.~McNeese, Mitigating exploitation:
+  Indie game developers' reconfigurations of labor in technology, The ACM on
+  Human-Computer Interaction 4 (2020) 1--23.
+
+\bibitem{Lingyuan22}
+L.~Li, G.~Freeman, N.~J. McNeese, Channeling end-user creativity: Leveraging
+  live streaming for distributed collaboration in indie game development,
+  Proceedings of the ACM on Human-Computer Interaction 6~(282) (2022) 1--28.
+
+\bibitem{Styhre20}
+A.~Styhre, Who Is an Indie Developer? Sorting Out the Categories, Springer
+  International Publishing, 2020, pp. 107--128.
+
+\bibitem{Yixin17}
+Y.~Qiu, A.~Gopal, I.-H. Hann, Logic pluralism in mobile platform ecosystems: A
+  study of indie app developers on the {iOS} app store, Information Systems
+  Research 28~(2) (2017) 225--249.
+
+\bibitem{Shrestha25}
+G.~S.~S. Shrestha, A.~Mahmoud, No country for indie developers: A study of
+  google play's closed testing requirements for new personal developer
+  accounts, ACM Transactions on Software Engineering and Methodology (2025)
+  1--20.
+
+\bibitem{Peters23}
+C.~Peters, Apple and google app stores v. developers, Washington University
+  Global Studies Law Review 22 (2023) 87.
+
+\bibitem{Kollmer23}
+T.~Kollmer, A.~Eckhardt, Dark patterns, Business \& Information Systems
+  Engineering 65 (2023) 201--208.
+
+\bibitem{Besker18}
+T.~Besker, A.~Martini, R.~Edirisooriya~Lokuge, K.~Blincoe, J.~Bosch, Embracing
+  technical debt, from a startup company perspective, in: International
+  Conference on Software Maintenance and Evolution, 2018, pp. 415--425.
+
+\bibitem{Maulishree21}
+M.~Pandey, V.~Kameswaran, H.~V. Rao, S.~O'Modhrain, S.~Oney, Understanding
+  accessibility and collaboration in programming for people with visual
+  impairments, Proceedings of the ACM on Human-Computer Interaction 5~(CSCW1)
+  (2021) 30.
+
+\bibitem{Lamsweerde09}
+A.~van Lamsweerde, Requirements Engineering: From System Goals to UML Models to
+  Software Specifications, Wiley, 2009.
+
+\bibitem{Li17}
+L.~Li, T.~Bissyand{\'e}, M.~Papadakis, S.~Rasthofer, A.~Bartel, D.~Octeau,
+  J.~Klein, L.~Traon, Static analysis of {A}ndroid apps: {A} systematic
+  literature review, Information and Software Technology 88 (2017) 67--95.
+
+\bibitem{Aydin17}
+A.~Aydin, D.~Piorkowski, O.~Tripp, P.~Ferrara, M.~Pistoia, Visual configuration
+  of mobile privacy policies, in: International Conference on Fundamental
+  Approaches to Software Engineering, 2017, pp. 338--355.
+
+\bibitem{Wang18}
+X.~Wang, X.~Qin, M.~Bokaei, R.~Slavin, T.~Breaux, J.~Niu, Guileak: {T}racing
+  privacy policy claims on user input data for {A}ndroid applications, in:
+  International Conference on Software Engineering, 2018, pp. 37--47.
+
+\bibitem{Acquisti17}
+A.~Acquisti, I.~Adjerid, R.~Balebako, L.~Brandimarte, L.~F. Cranor,
+  S.~Komanduri, P.~G. Leon, N.~Sadeh, F.~Schaub, M.~Sleeper, Y.~Wang,
+  S.~Wilson, Nudges for privacy and security: {U}nderstanding and assisting
+  users' choices online, ACM Computing Surveys 50~(3) (2017) 44.
+
+\bibitem{Papadopoulos17}
+E.~Papadopoulos, M.~Diamantaris, P.~Papadopoulos, T.~Petsas, S.~Ioannidis,
+  E.~Markatos, The long-standing privacy debate: {M}obile websites vs mobile
+  apps, in: International Conference on World Wide Web, 2017, pp. 153--162.
+
+\bibitem{Hoepman14}
+J.-H. Hoepman, Privacy design strategies, in: IFIP International Information
+  Security Conference, 2014, pp. 446--459.
+
+\bibitem{McCoy23}
+M.~S. McCoy, A.~L. Allen, K.~Kopp, M.~M. Mello, D.~J. Patil, P.~Ossorio,
+  S.~Joffe, E.~J. Emanuel, Ethical responsibilities for companies that process
+  personal data, The American Journal of Bioethics 23~(11) (2023) 11--23.
+
+\bibitem{Kitkowska23}
+A.~Kitkowska, Behavioural Public Policy, 2023, Ch. The hows and whys of dark
+  patterns: Categorizations and privacy, pp. 173--198.
+
+\bibitem{Weinmann16}
+M.~Weinmann, C.~Schneider, J.~vom Brocke, Digital nudging, Business and
+  Information Systems Engineering 58~(6) (2016) 433--436.
+
+\bibitem{Thaler09}
+R.~H. Thaler, C.~R. Sunstein, Nudge: Improving Decisions About Health, Wealth,
+  and Happiness Paperback, Penguin Books, 2009.
+
+\bibitem{Mills23}
+S.~Mills, R.~Whittle, R.~Ahmed, T.~Walsh, M.~Wessel, Dark patterns and sludge
+  audits: an integrated approach, Behavioural Public Policy (2023) 1--27.
+
+\bibitem{Zarrabian19}
+D.~Zarrabian, Tip nudging: A 3-part experimental analysis of influencing tips
+  through technological default menus (2019).
+
+\bibitem{Mathur21}
+A.~Mathur, M.~Kshirsagar, J.~Mayer, What makes a dark pattern... dark? design
+  attributes, normative considerations, and measurement methods, in:
+  Proceedings of the 2021 CHI Conference on Human Factors in Computing System,
+  no. 360, 2021, pp. 1--18.
+
+\bibitem{Oordt21}
+S.~{van Oordt}, E.~Guzman, On the role of user feedback in software evolution:
+  a practitioners’ perspective, in: IEEE International Requirements
+  Engineering Conference, 2021, pp. 221--232.
+
+\bibitem{McDonald19}
+N.~McDonald, S.~Schoenebeck, A.~Forte, Reliability and inter-rater reliability
+  in qualitative research: Norms and guidelines for {CSCW} and {HCI} practice,
+  Proceedings of the ACM on Human-Computer Interaction 3 (2019) 1--23.
+
+\bibitem{Braun06}
+V.~Braun, V.~Clarke, Qualitative research in psychology, Using thematic
+  analysis in psychology 3~(2) (2006) 77--101.
+
+\end{thebibliography}

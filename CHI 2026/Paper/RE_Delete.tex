@@ -1,0 +1,680 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+%Custom added Packages
+\usepackage{amsmath,amsfonts}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{cmap}
+\usepackage{colortbl}
+\usepackage{comment}
+\usepackage{datatool}
+\usepackage{enumitem}
+\usepackage{epstopdf}
+\usepackage{etex}
+\usepackage{fancyvrb}
+\usepackage{fixltx2e}
+\usepackage{filecontents}
+\usepackage{float}
+\usepackage{framed}
+\usepackage{fp}
+\usepackage{graphicx}
+\usepackage{hhline}
+\usepackage{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage{lineno}
+\usepackage{listings}
+\usepackage{longtable}
+\usepackage{makecell}
+\usepackage{multirow}
+\usepackage{pdfpages}
+\usepackage{pgf}
+\usepackage{pgfplots}
+\usepackage{pgf-pie}
+\usepackage{pifont}
+\usetikzlibrary{patterns}
+\usetikzlibrary{fadings}
+\usepgfplotslibrary{statistics}
+\usepackage{rotating}
+\usepackage{soul}
+%\usepackage{subcaption}
+\usepackage[caption=false]{subfig}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\usepackage{textcomp}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+\usepackage[normalem]{ulem}
+\usepackage{url} 
+\usepackage{xpatch}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta,arrows}
+
+\definecolor{gray1}{HTML}{DCDCDC}
+\definecolor{gray2}{HTML}{C0C0C0}
+\definecolor{gray3}{HTML}{808080}
+\definecolor{gray4}{HTML}{696969}
+\definecolor{gray5}{HTML}{000000}
+\definecolor{gray6}{HTML}{FFFFFF}
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+\definecolor{lgray}{rgb}{0.98,0.98,0.995}
+\definecolor{darkslategray}{rgb}{0.18, 0.31, 0.31}
+\definecolor{darksienna}{rgb}{0.24, 0.08, 0.08}
+\definecolor{dimgray}{rgb}{0.41, 0.41, 0.41}
+\definecolor{LightOrange}{HTML}{C65911}
+\definecolor{LightBlue}{HTML}{305496}
+\definecolor{LightGreen}{HTML}{548235}
+\definecolor{Gray}{gray}{0.9}
+
+%normal distr
+\pgfmathdeclarefunction{gauss}{2}{%
+  \pgfmathparse{1/(#2*sqrt(2*pi))*exp(-((x-#1)^2)/(2*#2^2))}%
+}
+
+
+\journal{Information and Software Technology}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{A Study of the Apple App Store Account Deletion Policy}
+
+\author{Shristi Shrestha} %% Author name
+            
+\author{Anas Mahmoud} %% Author name
+\address{The Division of Computer Science and Engineering, Louisiana State University, Baton Rouge, LA, 70803}
+
+%% Author affiliation
+%\affiliation{organization={Computer Science and Engineering},%Department and Organization
+%            addressline={Louisiana State University}, 
+%            state={LA},
+%            country={United States}}
+
+
+\begin{abstract}
+On June 30, 2022, Apple enforced a new developer policy requiring that apps in the App Store that support account creation must also support user-initiated account deletion within the app. These requirements are intended to grant end-users more control over their data. However, the influence of this policy on the state of practice is yet to be explored. Understanding how platform policies shape the mobile app landscape is crucial, not only for evaluating their effectiveness but also for guiding policy design and improving compliance. To address this gap, in this paper, we conduct a two-part study to examine the impact of enforcing the policy on app developers’ design decisions and workflows.  In the first study, we qualitatively analyze the delete option of 50 apps, sampled from ten App Store categories. In the second study, we interview 14 iOS app developers to gain first-hand insights into their perceptions of the policy and its requirements. Our qualitative study shows that iOS apps substantially vary in their implementation of the delete option, often employing dark design patterns to deter users from deleting their accounts. Our developer interviews highlight a lack of awareness of the policy along with concerns about its clarity, effectiveness, fairness, and impact on developers' workflows. Based on our findings, we propose strategies to help app stores improve the design, enforcement, and adaptability of their delete account policy. We also suggest several research directions to further investigate the short- and long-term impacts of platform policies and governance on the mobile app market.
+\end{abstract}
+
+\begin{keyword}
+Privacy \sep mobile apps \sep platform policy
+\end{keyword}
+
+\end{frontmatter}
+
+%Approved 
+\section{Introduction}
+The rapid proliferation of mobile applications over the past decade has introduced unprecedented challenges to user privacy. App developers often employ privacy-invasive tactics to collect user data. App users, in contrast, rarely take sufficient measures to protect their information~\cite{Tay21}. This phenomenon, known as the privacy paradox, describes the discrepancy between individuals' privacy attitudes and their actual behaviors~\cite{Acquisti04,Acquisti15,Waldman20}. In particular, due to various cognitive biases, users are unlikely to act rationally when making privacy-sensitive decisions, even when they recognize potential risks to their privacy. 
+
+Modern mobile app stores employ various measures to protect their end-users' information. Submitted apps undergo rigorous reviews to ensure their compliance with developer policies and app store guidelines for security and privacy. Additionally, published apps are required to provide and maintain privacy policies and labels that clearly disclose and justify their data collection, sharing, and usage practices~\cite{Keymanesh20,Bhatia16,Kelley09,Li22-1}. Despite these safeguards, malicious and privacy-invasive apps frequently appear in app store listings~\cite{Cao22,Quan18,Wang19}. 
+
+As part of its ongoing efforts to protect user privacy, the Apple App Store implemented a new developer policy on June 30, 2022, mandating that all apps offering account creation must also provide an option for account deletion. Apple defines account deletion as \textit{``removing the account from the developer's records, along with any data associated with the account that the developer isn't legally required to maintain.''} The goal is to grant users full control over their personal information and data footprint. To ensure compliance, Apple provides guidelines emphasizing transparency and accessibility in implementing account deletion (Fig.~\ref{fig:policy}). Developers must adhere to these guidelines to avoid app rejection and review delays.
+
+\begin{figure*}
+\centering
+\includegraphics[scale=0.5]{guidlines.PNG}
+\centering
+\caption{The Apple App Store Account Deletion Guidelines as of June 2025.}
+\label{fig:policy}
+\end{figure*} 
+
+Account deletion has been studied in recent literature~\cite{Schaffner22,Liu22}. Existing work aim to outline the design patterns used to implement such an option and uncover dark patterns. A dark pattern in the context of privacy refers to a software design tactic that is intentionally engineered to compromise user privacy or restrict their control over their data~\cite{Bosch16,Hafiz06,Jeroen14,Mathur19,Gray18}. This paper aims to examine the impact of enforcing the App Store Account Deletion policy on the state of practice in mobile app market, focusing on its influence on app developers' design decisions and their workflows three full years after it went into effect. 
+
+Our work in this paper contributes to the emerging body of Human-Computer Interaction (HCI) research that aims to understand the dynamics of mobile app developer communities and the impact of platform policies on their ability to innovate and compete ~\cite{Freeman20,Lingyuan22,Styhre20,Yixin17,Shrestha25}. In a market dominated by a few major players (the Apple App Store and Google Play), understanding how platform policies shape industry practices is crucial for informing existing and future policies, mitigating unintended consequences, promoting fairness, and ensuring compliance in of the fastest-growing software ecosystems in the world~\cite{Peters23,Shrestha25}. Specifically, in this paper, we advance the state of research and practice as follows:
+
+\begin{itemize}
+\item We analyze a dataset of 50 iOS apps, categorizing the primary design patterns used to implement the account deletion option and identifying any dark patterns that are used to deter users from deleting their accounts. This analysis aims to provide a thorough assessment of the impact of enforcing the Account Deletion Policy on the state of practice as well as quantify the level of compliance with its discoverability and transparency requirements~\cite{Kollmer23}.     
+
+\item We conduct interviews with 14 iOS app developers to assess their awareness of the account deletion policy, its requirements, and influence on their workflows and design choices. These interviews offer first-hand insights into how developers perceive the policy and provide a comprehensive overview of their experiences with platform governance and policy enforcement~\cite{Li22-1,Besker18,Maulishree21}. 
+
+\item Based on our findings, we propose strategies to inform policy design, help app stores improve policy enforcement, and support developers in achieving better compliance. 
+\end{itemize}  
+
+The remainder of this paper is organized as follows: Section~\ref{sec:bg} reviews existing literature. Section~\ref{sec:method} outlines our research method and lists our research questions. Section~\ref{sec:analysis} examines the current state of practice in the App Store. Section~\ref{sec:interview} describes our developer interview and outline our key findings. Section~\ref{sec:discuss} discusses the implications of our work. Section~\ref{sec:threats} addresses potential threats to validity. Finally, Section~\ref{sec:conc} concludes the paper.
+
+
+
+\section{Related Work}
+\label{sec:bg}
+Mobile apps are designed with specific user goals in mind. A user goal can be defined as an abstract objective that the system should achieve~\cite{Lamsweerde09}. However, due to fierce market competition, app developers often deviate from these original goals. Such deviations frequently manifest as invasive privacy practices, including constant location tracking~\cite{Li17}, unsolicited data collection~\cite{Aydin17,Wang18}, or features deliberately designed to entice users into compromising their privacy in exchange for more personalized experiences ~\cite{Acquisti17,Papadopoulos17}.
+
+Apple's new account deletion policy marks a shift toward prioritizing privacy as a core design principle in mobile app engineering. This Privacy-by-Design approach emphasizes integrating features that protect user privacy and provide greater control over personal data~\cite{Hoepman14}. However, account deletion is often perceived as complex and cumbersome. Many apps retain user data for extended periods to sustain revenue streams and maintain a competitive edge. Additionally, coordinating data removal across multiple systems, databases, and third-party services while ensuring data integrity often presents many technical challenges. Extra precautions are also required to mitigate liability risks associated with unauthorized deletions~\cite{McCoy23}. In response, developers often implement less intuitive deletion workflows, such as requiring additional verification steps or redirecting users to external sources (e.g., a website or customer support) to initiate deletion~\cite{Schaffner22,Liu22}. These tactics can serve as deterrents, making the account deletion process frustrating for users.
+
+Existing pre-policy research on account deletion is limited. Schaffner et al.~\cite{Schaffner22} conducted a two-part study on account deletion practices in social media platforms. In the first part, the authors performed account deletion transactions on 20 different social media apps. In the second part, they surveyed 200 social media users to understand their perceptions and experiences with account deletion. The results showed significant variation in account deletion options across platforms, with vague and inconsistent language often used to describe these options. The study also found that most social media apps offered account deletion only on their websites, not in their mobile apps. Additionally, the study uncovered a plethora of dark patterns in account deletion that led to incomplete deletion transactions. Based on these findings, the authors proposed several recommendations to improve the state of practice.
+
+In another study, Liu et al.~\cite{Liu22} conducted an online survey with 647 participants and an on-site interview with 20 interviewees to assess users' awareness, practices, and expectations regarding account deletion in mobile apps. Their findings revealed a high demand for account deletion, yet many users maintained zombie app accounts, apps they abandoned without deactivating or deleting their accounts. The study also found that the account deletion option was often inaccessible, indirectly preventing users from completing the deletion process. In summary, existing research on pre-policy account deletion highlighted several limitations in current practices, emphasizing the need for more accessible implementations that reduce unnecessary friction and enhance transparency. 
+
+\section{Method}
+\label{sec:method}
+The App Store Account Deletion policy aims to standardize account management practices across iOS apps, granting users greater control over their personal data. However, its impact on app design and development remains unexplored. To bridge this gap, this paper aims to investigates how enforcing the new Apple App Store Account Deletion Policy has influenced design decisions and developer workflows in the mobile app market. Understanding this interplay provides valuable insights for developers navigating the complexities of the app market, helping them meet the privacy requirements of app stores while minimizing delays stemming from prolonged reviews and app rejections. Additionally, this analysis can assist app stores in identifying potential gaps in their policies and enforcement mechanisms, contributing to more effective and balanced regulatory frameworks for software distribution platforms. To guide our analysis, we formulate the following research questions:  
+
+\begin{itemize}
+\item \textbf{RQ\textsubscript{1}}: \textit{What is the current level of compliance in the App Store with the Account Deletion policy?}
+\item \textbf{RQ\textsubscript{2}}: \textit{How do developers perceive the Account Deletion policy and what is its impact on their workflows and design decisions?}
+%\item \textbf{RQ\textsubscript{3}}: \textit{How can app store improve the design of their policy and encourage developer compliance?}
+\end{itemize}  
+
+To answer our research questions, we employ a two-part qualitative research method. In the first study, we analyze the implementation of the delete option in a sample of iOS mobile apps to identify the design patterns used in account deletion and uncover any dark patterns that may go against the policy's requirements and guidelines~\cite{Mathur21}. A delete account dark pattern can be defined as any design tactic the app implements to steer users away from deleting their accounts. This analysis aims to provide an assessment of the ground-truth after three years of enforcing the policy. In the second study, we interview 14 self-identified iOS app developers who published apps after the policy was enforced or updated their apps in response to the policy. Mobile app developers are the primary stakeholders affected by the policy, thus, it is crucial to gauge their perception of the policy and understand its impact on their design decisions and workflows. Interviews allow us to gather targeted, firsthand accounts of developers' experiences with the policy and help app stores understand the long and short term impact of their regulations on app developers~\cite{Li22-1,Besker18,Maulishree21}. The two phases of our study provide complementary insights: the app analysis documents current practices, while the developer interviews expose the motivations and constraints driving those practices. In what follows, we describe both parts of our research in detail.
+
+\section{Study I - iOS App Analysis}
+\label{sec:analysis}
+Our first research question focuses on assessing the current level of compliance in the app store with the requirements of the App Store Account Deletion policy. According to Apple, \textit{``the process for initiating and confirming deletion should be straightforward and transparent.''} In other words, the option should be easy to find, and users should be informed throughout the process. We use these guidelines to answer RQ\textsubscript{1}. Specifically, we qualitatively analyze the implementation of the account deletion option in a sample of 50 apps curated from the App Store. We then examine each app for the presence of dark patterns that developers may use to circumvent the policy~\cite{Gray18}. Additionally, we quantify the discoverability of the account deletion option, or how easy it is to locate, and its transparency, or the amount and type of information provided to guide users throughout the process.
+
+\subsection{Data}
+To conduct our analysis, we sample a dataset of 50 apps from the top ten categories of the Apple App Store. For each category, we identified the top 100 apps as published by App Store charts in July 2025. We excluded the video game category as such apps have different workflows from conventional apps. We then selected the apps ranked as 1st, 20th, 40th, 60th, and 80th in their respective categories. This app selection strategy allowed us to generate a diverse dataset in terms of app size, popularity, and functionality, enhancing the external validity of our results. If an app at a specific rank did not support account creation, or if account creation was not free or tied to an external service (e.g., a banking app), then the app at the very next rank was selected. For instance, in the productivity category, the app at rank 42 was selected as apps at ranks 40 and 41 did not support account creation. Table~\ref{Tab:apps_summary} summarizes our app dataset. The table shows the ranks of the five apps selected from each category, the average star-rating of the five apps, and the number of reviews (minimum - maximum) the apps received as of July 2025. The full list of apps is provided in our supplemental material. 
+
+\begin{table}[th]
+	\centering
+	\footnotesize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{A summary of our apps dataset.}
+	\smallskip 
+	\begin{tabular}{l l c l}
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{Category} & \textbf{Ranks} & \textbf{Avg. Rating} & \textbf{Reviews} \\
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+		
+		LifeStyle & 1, 20, 40, 60, 80 & 4.62 & 62.6K - 5M \\
+		\rowcolor{gray!10} Social Net. & 1, 20, 40, 60, 80 & 4.54 & 19.4K - 1M \\
+		
+		Productivity & 1, 20, 42, 60, 80 & 4.74 & 22K - 2.1M \\
+		\rowcolor{gray!10}Business & 1, 20, 40, 61, 80 & 4.80 & 522 - 3M \\
+		
+		Education & 1, 20, 40, 61, 80 & 4.74 & 122K - 3.1M \\
+		\rowcolor{gray!10}Health & 1, 20, 41, 60, 80 & 4.68 & 485 - 229K \\
+		
+		Entertainment & 1, 20, 40, 60, 80 & 4.82 & 21.8K - 17.1M \\
+		\rowcolor{gray!10}Travel & 1, 20, 40, 60, 80 & 4.74 & 283K - 1.5M \\
+		
+		Shopping & 1, 20, 40, 61, 80 & 4.76 & 172K - 5.3M \\
+		\rowcolor{gray!10}Food \& Drinks & 1, 20, 40, 60, 80 & 4.82 & 16.9K - 4.5M \\ 
+		\Xhline{1.5\arrayrulewidth}
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:apps_summary}
+\end{table}
+
+\subsection{Qualitative Analysis}
+Three researchers participated in our qualitative analysis. All researchers hold professional degrees in Software Engineering and have an average of four years of experience in mobile app development. Each researcher was assigned three main tasks based on Apple's guidelines for implementing the account deletion option: 
+
+\begin{enumerate}
+\item \textbf{Design patterns:} Describe how the delete account option is implemented, including the patterns of interaction with the app to complete the process. 
+
+\item \textbf{Dark patterns:} Highlight any design tactic or interface element that is implemented to either prevent users from deleting their account, unnecessarily complicate the process, or convince them to opt for other options~\cite{Bosch16}.
+
+\item \textbf{Discoverability:} Track the number of UI interactions (taps and scrolls) required to locate the screen where the delete transaction can be initiated and the name of the option. 
+
+\item \textbf{Transparency:} Record all the information the app provides to guide users throughout the account deletion process.
+\end{enumerate}
+
+%here
+Our sample apps were analyzed across 10 sessions, with each session dedicated to apps from a single category. Each researcher independently downloaded the apps on their personal device, created a new account, and attempted to complete the account deletion process. They were also instructed to take a screenshot of each screen, pop up, or message they encountered throughout the process. For each app, researchers first counted the number of UI interactions required to locate the account deletion option. These counts were compared across the three researchers; in cases of discrepancy, the count was repeated until consensus was reached. Researchers then proceeded with the deletion process, documenting all information requests and disclosures encountered during the workflow. Afterward, individual records were compared to ensure consistency and to propose candidate labels for each distinct type of information encountered. By the second session, most recurring labels had stabilized; subsequent sessions allowed refinement and consolidation of the coding scheme.
+
+In addition, researchers were asked to identify the design pattern used for account deletion and to highlight any interactions or UI elements that could be classified as dark patterns. The standard list of dark patterns proposed by Mathur et al.~\cite{Mathur21} was used as a reference list by researchers. Discussions were held at the end of each app's deletion process to reconcile interpretations and assign agreed-upon labels to emerging patterns. In total, the researchers successfully completed the account deletion process for 47 apps. Three apps provided no path for deletion: the Kohl's app had an inaccessible delete confirmation button due to UI issues, the Square Point of Sale app offered only account deactivation, not deletion, and the Spirit Airlines app restricted deletion to accounts registered in seven states, preventing full deletion despite allowing universal account creation.
+
+The manual analysis spanned six weeks. Annotation sessions averaged 80 minutes. Inter-rater conflicts were minimal, primarily related to label granularity and terminology. Conflicts resolved through re-examining screenshots; in rare cases of persistent disagreement, majority voting was applied. Our supplemental material includes the final annotations. In what follows, we present the key findings.
+
+\subsection{Results}
+In this section, we describe our main findings with regards to the four qualitative app analysis tasks described earlier. 
+
+\subsubsection{Design Patterns}
+Our analysis of the account deletion option implemented by the apps in our dataset uncovered that account deletion is handled either in-app and out-of-app. Apps that implement in-app deletion allow users to request account deletion by interacting with the app's UI elements, such as clicking, scrolling, or tabbing. The process is completed and confirmed at the end of the interaction sequence. In our sample dataset of 50 apps, 22 apps implement this pattern, requiring an average of three interactions to complete the request. In two of these apps, users must provide basic input to confirm deletion. For instance, the Fiverr Freelance app requires users to type 'DELETE' to confirm their action. Once confirmed, users are either logged out or receive a confirmation via email or an in-app notification. In some cases, apps require users to re-verify their accounts before proceeding with deletion. This is typically handled by prompting users to re-login using their original sign-up method, such as email and password, a social media account, or a linked third-party email. Alternatively, some apps send a one-time code via email or phone for verification. In our dataset, 16 apps implement this pattern.
+
+Apps that handle deletion out-of-app allow users to initiate the process within the app. However, the transaction is completed externally. For instance, five apps in our dataset require users to fill out and submit a form to request account deletion. Users must provide personal information such as their name, email, address, and phone number. They also select the specific action they want to take, such as deleting or deactivating their account. For example, the Olive Garden app redirects users to its privacy policy when they click 'Delete Account,' where they can find a link to submit a request for deleting personal information.
+
+Other patterns of out-of-app deletion require users to switch to their email app to send or confirm account deletion requests. For example, when a user selects the 'Delete Account' option in the Cold Stone app, the app launches the email client with a pre-filled template containing the user's email address, full name, phone number, request type, and device details. The user must send the email to initiate the deletion process. In our dataset, two apps require users to reply to the developer's email to confirm their deletion request, while five apps send a confirmation link to the user's registered email. Clicking the link directs the user to a webpage where they can complete the deletion process. In few other cases, users are required to engage in a live conversation with customer support, either via live chat or a direct phone call, to initiate account deletion. For example, during a phone call, the AARP app asks users to confirm their username, email address, and zip code. Additionally, users must declare whether they have any other subscriptions linked to the app. A confirmation email is sent once the deletion is processed.   
+
+It is not uncommon for apps to combine patterns in their deletion option. For instance, users of the Fetch app first need to fill out a form to initiate the request. The user has then to respond to a developer email to confirm their request. Four apps combine several patterns in their implementation of the account deletion option. 
+
+\subsubsection{Dark Patterns}
+Our analysis revealed the presence of various dark patterns in the implementation of the account deletion option across our sample apps~\cite{Kitkowska23}, ranging from simple messages that developers use to \textit{nudge} users away from proceeding with the process, to psychological prompts that persuade them to retain their accounts. These patterns can be described as follows:
+
+\paragraph{\textbf{Nudging:}} Several apps in our dataset employ digital \textit{nudging} to persuade users to cancel their deletion requests. A nudge is a UI design choice intended to steer users toward a particular decision~\cite{Weinmann16,Thaler09}. One common nudge we observed is the \textit{contrast effect}, where the option to cancel account deletion is highlighted using eye-catching colors or larger fonts (e.g., Fig.~\ref{fig:nudging}). Additionally, the cancellation option is prominently placed at the top of the list of choices, making it more noticeable, whereas the \textit{Proceed} button (which initiates deletion) appears in a smaller font or a low-contrast color against the background~\cite{Kitkowska23}. Another frequently used nudge is the \textit{default option}, where the cancellation choice is pre-selected by default~\cite{Mills23}. According to Nudge Theory, users are less likely to opt out of a pre-selected choice, making this an effective mechanism for discouraging account deletion~\cite{Thaler09,Zarrabian19}.
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.35]{cs_2.PNG}
+\centering
+\caption{\small An example of using nudging as a dark pattern to steer users away from deleting their account. The screen shows the deletion-initiating screen in the Hily dating app. The delete confirmation button is labeled with the natural label \textit{Proceed}, positioned at the bottom of the list, and styled with a smaller font on a transparent background. The cancel button is labeled with the more persuasive text \textit{Give Another Chance}, positioned at the top, and styled with a larger font on a contrasting background to indicate that the option is selected by default.}
+\label{fig:nudging}
+\end{figure} 
+
+\paragraph{\textbf{Confirmshaming:}} Confirmshaming leverages guilt to burden user decisions by framing certain choices more negatively than others~\cite{Mathur21,Kitkowska23}. In the context of account deletion, this pattern involves using emotionally charged messages or images to discourage users from leaving. For example, the Down \& Hookup app (Fig.~\ref{fig:confirmshaming}) pairs a sad emoji with the delete confirmation option and a happy emoji with the cancel option, nudging users toward the developer’s preferred outcome. Six other apps in our dataset employ similar tactics, using persuasive phrases such as \textit{“Give another chance”} or \textit{“Nope, go back!”} to encourage users to cancel deletion, while the actual confirmation is phrased neutrally, e.g., \textit{“Proceed”} or \textit{“OK.”} The Hily Dating app goes further, presenting a lengthy, emotional story about a successful relationship formed on the platform, an attempt to instill guilt in users by implying they may be giving up the chance for a similar positive outcome if they proceed with account deletion.
+
+\paragraph{\textbf{Disparate treatment:}} Several apps employ this pattern to discourage account deletion by explicitly signaling disadvantages, such as highlight concrete penalties or losses that users will face if they proceed. For example, Down \& Hookup, the online dating app displays the message \textit{``users will have lower priority in the future if they wish to rejoin after deleting their accounts''}, instilling a perception of unequal treatment~\cite{Mathur19,Mathur21}. TikTok uses a financial deterrent, warning that users who delete their accounts \textit{``won't be able to get a refund on any item purchased or received.''}
+
+\begin{figure}
+	\centering
+	\includegraphics[scale=0.35]{cs_1.pdf}
+	\centering
+	\caption{\small An example of the confirmshaming dark pattern in the Down \& Hookup app. Different emojis are used to evoke specific emotions toward three actions: proceeding with deletion, deactivating, or canceling the deletion. In addition, the text message is intended to induce a sense of loss if the user decided to delete their account.}
+	\label{fig:confirmshaming}
+\end{figure}
+
+\paragraph{\textbf{Forced action:}} Our analysis also uncovered the presence of a \textit{forced action} dark pattern in several apps, where users are required to complete additional steps to access a specific functionality~\cite{Mathur19}. For example, 13 apps mandate users to provide a reason for leaving without offering an option to skip this step. Among these, four apps go further by requiring users to describe their experience with the app if their reason does not match any of the predefined options. Eleven apps implement all three forms of action confirmation: checking a consent box, re-authenticating their account, and providing a reason for deletion, forcing users to undergo a lengthy process before they can proceed with account deletion.
+
+\begin{comment}
+	\begin{figure*}
+		\centering
+		\includegraphics[trim={3 0cm 0 0cm}, scale=0.45]{Fig1.PNG}
+		\centering
+		\caption{Information in apps.}
+		\label{fig:distributions}
+	\end{figure*} 
+\end{comment}
+
+\subsection{Discoverability}
+According to Apple's guidelines, the account deletion option should be \textit{easy to find}. Apple recommends that such option should be included under account settings and should be named Delete Account. This guideline is intended to target \textit{obstructive discovery}, a dark pattern that developers use to block users from deleting their account by hiding the option in unconventional places or using a misleading name for the option~\cite{Bosch16,Gray18}. 
+
+In our analysis, we measure discoverability as the number of UI interactions required to locate the delete account option starting from the app's home screen. We define an interaction as a screen tap, such as clicking a button or swiping. The results are shown in Fig.~\ref{fig:apps_distribution}~(a). On average, the option is within three clicks away from the home screen. Two apps, Imprint Learn and Cold Stone, have the option one click away from the home screen, while the apps Fashion Nova, Opal ScreenTime, and TikTok have the option at least five clicks away. 
+
+The option is named \texttt{Delete Account} in 40 apps, while \texttt{Close Account} is used in 3 apps. Other variations are used in the remaining apps, such as \texttt{Deactivate Account}, \texttt{Request Account Deletion}, \texttt{Delete my Workspace} and \texttt{Delete my Data}. In 37 apps, the delete account option is available under Account or Settings as the parent element. However, in 12 apps, delete account is provided under unconventional paths. For instance, the Fashion Nova app requires users to navigate through the path \texttt{Help Center} $\rightarrow$ \texttt{I want to edit} $\rightarrow$ \texttt{Personal details} $\rightarrow$ \texttt{Account ownership and control} before they can locate the delete option. %Examples paths are shown in Table~\ref{Tab:deletion_breadcrumbs} 
+
+\subsection{Transparency}
+Apple guidelines state that apps should be fully transparent throughout the account deletion process. For instance, users should be informed if the deletion request will take additional time to complete as well as the consequences of account deletion. If the app supports in-app purchases, Apple states that the app should help users understand how billing and cancellations will be handled. Furthermore, apps should inform their users if any parts of the their data will be retained. These guidelines aim to target 
+\textit{Hidden Information}, a common dark pattern where developers intentionally hide or delay information from users to block them from completing certain tasks~\cite{Gray18}.  
+
+\begin{figure*}[th]	
+	\begin{minipage}{0.4\textwidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[
+				ybar,
+				ylabel={Number of apps},
+				xlabel={Number of clicks},
+				height=170pt,
+				width={1\textwidth},
+				symbolic x coords={1, 2, 3, 4, 5},
+				xtick=data,
+				axis x line=bottom,
+				axis y line=left,
+				axis line style={-},
+				%xtick={0.7, 2.25}%,
+				%xticklabels={yes,no},
+				xtick style={draw=none, anchor=east}, % Remove ticks from the x-axis
+				ytick style={draw=none}, % Remove ticks from the y-axis
+				ytick distance=5,
+				ymin=0,
+				ymax=25,
+				%axis x line*=bottom, % Remove top x-axis line
+				%axis y line*=left, % Remove right y-axis line
+				ticklabel style={font=\scriptsize},
+				label style={font=\scriptsize},
+				enlarge x limits={0.15}, % Adjust the scaling factor to enlarge or shrink the bars
+				ylabel style={
+					xshift=0pt,
+					yshift=0pt, % Adjust the distance between the y-axis and the ylabel
+				},
+				%grid=major,
+				%xmajorgrids=false,
+				%major grid style={solid, black!10},
+				%grid style={Xaxis,draw=none}% Customize the style of horizontal grid lines			
+				every axis plot/.append style={
+					bar width=7pt, % Adjust the width of the bars
+				} ,			%nodes near coords
+				]
+				
+				\addplot+[ 
+				black!65, fill=black!75,
+				%error bars/.cd,
+				%y dir=both,
+				%y explicit,
+				%error bar style={line width=1pt}, % Adjust the line width of the error bars
+				] coordinates {
+					%	(1, 33) +- (0, 5)  
+					%   (experiment, 0) +- (0, 0)  
+					(1, 9) +- (0, 0) % e.g. Slice Pizza, Cold Stone, WeTransfer, Resideo, AARP, Imprint Learn
+					(2, 18) +- (0, 0) % e.g. Kohl's, Olive Garden, AirBnb, Patreon, EventBrite, Planet Fitness
+					(3, 19) +- (0, 0)  % e.g. ChatGPT, Cinemark, Breeze, Duolingo, Vocabulary, Grammarly
+					(4, 3) +- (0, 0)  % Indeed, TikTok, Opal Screentime
+					(5, 1) +- (0, 0)  % Fashion Nova
+				};
+			\end{axis}	
+		\end{tikzpicture}
+		
+	%	\label{fig:num_info_shown}
+	\end{minipage}
+	\hfill%3. Types of Information Vs. Number of Apps
+	\begin{minipage}{0.4\textwidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[
+				ybar,
+				ylabel={},
+				xlabel= {Number of information types},
+				height=160pt,
+				width={1\textwidth},
+				symbolic x coords={0, 1, 2, 3, 4, 5, 6},
+				xtick=data,
+				axis x line=bottom,
+				axis y line=left,
+				axis line style={-},
+				%xtick={0.7, 2.25}%,
+				%xticklabels={yes,no},
+				xtick style={draw=none, anchor=east}, % Remove ticks from the x-axis
+				ytick style={draw=none}, % Remove ticks from the y-axis
+				ytick distance=5,
+				ymin=0,
+				ymax=25,
+				%axis x line*=bottom, % Remove top x-axis line
+				%axis y line*=left, % Remove right y-axis line
+				ticklabel style={font=\scriptsize},
+				label style={font=\scriptsize},
+				enlarge x limits={0.1}, % Adjust the scaling factor to enlarge or shrink the bars
+				ylabel style={
+					xshift=0pt,
+					yshift=0pt, % Adjust the distance between the y-axis and the ylabel
+				},
+				%grid=major,
+				%xmajorgrids=false,
+				%major grid style={solid, black!10},
+				%grid style={Xaxis,draw=none}% Customize the style of horizontal grid lines			
+				every axis plot/.append style={
+					bar width=7pt, % Adjust the width of the bars
+				} ,			%nodes near coords
+				]
+				
+				\addplot+[ 
+				black!65, fill=black!75,
+				%error bars/.cd,
+				%y dir=both,
+				%y explicit,
+				%error bar style={line width=1pt}, % Adjust the line width of the error bars
+				] coordinates {
+					%	(1, 33) +- (0, 5)  
+					%   (experiment, 0) +- (0, 0)  
+					(0, 3) +- (0, 0)  
+					(1, 22) +- (0, 0)  
+					(2, 11) +- (0, 0)  
+					(3, 5) +- (0, 0)  
+					(4, 5) +- (0, 0)  
+					(5, 2) +- (0, 0)  
+					(6, 2) +- (0, 0)  
+				};
+			\end{axis}	
+		\end{tikzpicture}
+		
+	%	\label{fig:type_info_shown}
+	\end{minipage}
+	\caption{The first chart (left) shows a histogram of the number of clicks required to get to the delete option in our app sample. A total of 23 apps require three clicks or more. The second chart (right) shows a histogram of the number of information types apps in our data set display. Three apps show no information at all.}
+	\label{fig:apps_distribution}
+\end{figure*}
+
+To assess the transparency of the account deletion option in our sample apps, we tracked and categorized the types of information apps provide to users before, during, and after the account deletion process. At the end of the coding process, eight different categories of information emerged. On average, apps display two types of information to guide users through account deletion. A summary of these types, along with examples, are shown in Table~\ref{tab:infoTypes}. 
+
+Figure~\ref{fig:apps_distribution}-b shows that three apps show no information at all to guide their users throughout the process while 22 apps show only one type. Consequences are the most commonly displayed information, with 39 out of the 50 apps in our dataset informing users about the consequences of deleting their accounts. Apps vary in the amount of information they provide about the consequences of account deletion, ranging from specific details of what type of information will be deleted to a single statement stating that \textit{``Deleting your account will remove all of your data.''} Figure~\ref{fig:tiktok} shows the list of consequences TikTok displays when users attempt to delete their account. Deletion status is the least communicated type. Only three apps send their users notifications of the actions being taken to complete the account delete transaction. Six apps in our dataset display six types of information. For example, the Microsoft Word app guides users throughout the deletion process, lists the consequences, and provides a link where users can read about account deletion in detail. Users can select 30 or 60 days to complete deletion, and during that period, they can undo deletion by simply logging into the app. 
+
+\begin{figure}
+	\centering
+	\includegraphics[scale=0.5]{tiktok2.PNG}
+	\centering
+	\caption{TikTok's list of delete account consequences.}
+	\label{fig:tiktok}
+\end{figure}
+
+\begin{table*}
+\footnotesize 
+\centering
+\renewcommand{\arraystretch}{1.2}
+\caption{The different types of information provided by our app sample during deletion. For each type we show the type name, number of apps displaying the type (Apps), description, and example.}
+\smallskip 
+\begin{tabular}{l|l|p{.356\textwidth}|p{0.3\textwidth}}
+\hline
+\Xhline{1.5\arrayrulewidth}
+\textbf{Type} & \textbf{Apps} & \textbf{Description} & \textbf{Example} 
+\\\hline \Xhline{1.5\arrayrulewidth}
+
+Instructions & 6 & A step-by-step guide of the account deletion process on the app. & \\
+\hline
+Precautions & 11 & Actions users should take before deleting an account to ensure minimal conflicts in the future. & Transfer balance or cancel subscription.  \\ 
+\hline
+Consequences & 42 & Information about the data and services that will be lost after account termination. & \textit{``Deleting your account will remove all of your data.''} Figure~\ref{fig:tiktok}\\ 
+\hline
+Time & 13 & The time apps take to completely remove an account from their platforms and servers. & 48 hours to 30 days.  \\ 
+\hline
+Undo & 10 & The grace period during which users can revoke their account deletion requests, along with a description of the methods to recover accounts. & 7 to 60 days.  \\
+\hline
+Alternatives & 6 & Options users can use to disengage with the app other than deleting their accounts.  & Deactivate or hide profile.\\ 
+\hline
+Notifications & 4 & Informing in advance whether and how apps will communicate status of the deletion request to users in the future.  & 
+\textit{``We will email you when deletion is complete.''}
+
+\\
+\hline
+More Info & 11 & Additional resources for users who are interested in more information about account deletion. &  Frequently asked questions (FAQs), a help center, and privacy policies.  
+\\\hline \Xhline{1.5\arrayrulewidth}
+\end{tabular}
+
+\label{tab:infoTypes}
+\end{table*}
+
+\subsection{Summary}
+In summary, our qualitative analysis revealed that even three years after its enforcement, the App Store Account Deletion policy has yet to standardize industry practices, with the current landscape still resembling the pre-enforcement state~\cite{Liu22,Schaffner22}. While most apps in our dataset (N = 47) provide an account deletion option, the interpretation and implementation of Apple's transparency and accessibility requirements vary significantly. For instance, while some apps place the deletion option directly under account settings, others require users to navigate for four or more clicks from the main screen. In some cases, users are redirected to an external source to initiate the process. Additionally, the amount and type of guidance provided to users vary: some apps only offer a brief acknowledgment message, whereas others include detailed instructions, from initiating deletion to outlining the expected timeline. Our analysis also uncovered multiple instances of dark patterns designed to discourage account deletion. These include \textit{forced action}, \textit{obstructive discovery}, and \textit{hidden information}, which make the process more cumbersome. Furthermore, developers employ psychological tactics to deter users from proceeding, such as using \textit{confirmshaming} to induce feelings of shame and guilt around account deletion. A summary of our findings in shown in Table~\ref{Tab:account_deletion_dark_patterns}.
+
+
+\begin{table*}
+	\centering
+	\scriptsize
+	\renewcommand{\arraystretch}{1.2}
+	\caption{A summary of account deletion dark patterns used to dissuade users from deleting their accounts.}
+	\smallskip 
+	\begin{tabular}{l | c | p{0.12\textwidth} | p{0.47\textwidth}}
+		\Xhline{1.5\arrayrulewidth}
+		\textbf{Pattern} & \textbf{Num. Apps} & \textbf{Ex. Apps} & \textbf{Descriptive examples}\\
+		\Xhline{1.5\arrayrulewidth}
+
+Confirmshaming & 9 & Dulingo, BeReal & Invoking sadness for initiating account deletion (e.g. using an emoji of eyes filled with tears) or persuasive texts to induce anti-deletion action.\\
+\hline
+Nudging & 9 & Contractor+, Grammarly  & Placing anti-deletion options on the right or as the top choice. Making the deletion cancellation option visually standout using colors or font size. \\
+\hline
+
+Disparate treatment & 2 & Spirit Airlines & Allowing only users in specific location to delete their account. Disadvantaging returning users. \\
+\hline
+Forced action & 17 & Indeed, Temu & Forcing users to provide personal reasons for deletion. \\
+\hline
+Hidden information & 46 & Indeed, Fashion Nova & providing insufficient information related to account deletion. Providing no in-app alerts or external confirmations of the deletion action. \\
+\hline
+Obstructive discovery & 12 & Square Point, Miles Travel & Using uncommon terms to denote deletion (e.g. deactivate account). Not listing the deletion option directly under Accounts.\\
+
+
+		\Xhline{1.5\arrayrulewidth}
+	\end{tabular}
+	\label{Tab:account_deletion_dark_patterns}
+\end{table*}
+
+
+\section{Study II: Developer Interview}
+\label{sec:interview}
+Our qualitative analysis of iOS app deletion option highlights a substantial variation in the implementation of account deletion option in practice (\textbf{RQ\textsubscript{1}}). However, it is still unclear why such inconsistencies among apps exist. Our second research question (\textbf{RQ\textsubscript{2}}) aims to uncover the reasons behind these divergent implementations by interviewing developers who are directly responsible for designing and implementing deletion workflows. Interviews are commonly used in software engineering research to generate elaborate discussions of subjects where developer experience is critical~\cite{Li22-1,Besker18,Oordt21}. Our goal is to reveal organizational constraints, technical challenges, and decision-making trade-offs (e.g., compliance, usability, business incentives) that are not observable from the app interface alone. In what follows, we describe our interview setup, thematic response analysis, and main findings.  
+
+\subsection{Interview Structure}
+To recruit our interviewees, we reached out to several local app developers. Our selection criteria included iOS developers who have published an app on the App Store or pushed an update with the delete option after June 30, 2022. To recruit interviewees, we used convenience sampling; we leveraged our connections with a local technology incubator that provides logistic support for technology startups. A total of 23 developers who are registered with the incubator were contacted through email. Fourteen developers met our inclusion criteria. Our interview is semi-structured, consisting of four open-ended questions, followed by four demographic questions:   
+\\
+\\
+\noindent\textbf{Open interview questions:}					
+			\begin{itemize}[leftmargin=20pt]
+					\setlength\itemsep{2pt}
+\item How did you learn about the Account Deletion policy?
+\item How did you implement the Delete Account option?
+\item Do you fully delete users' data if they requested account deletion?
+\item What are your views on the policy?
+					\end{itemize}
+					\vspace{2pt}
+					\textbf{Demographic questions:}
+					\begin{itemize}[leftmargin=20pt]
+\item What type of service does your app provide?
+\item When did you publish your app?
+\item How old are you (optional)?
+\item How many years of experience do you have as a developer (optional)?
+				\end{itemize}
+
+Eight interviews were conducted in person, while six were conducted online over Zoom. Each interviewee had to sign our IRB consent form before the interview. They were also informed that they could opt out of completing the interview at any time and that no personally identifiable information would be disclosed. Interviews were conducted over the period of 38 days from June 1st to July 8th 2025 and they took on average 34 minutes each. In the first part of the interview, we described the study and explained what our objectives were, we then asked the first set of open questions, and concluded with the demographic questions. The interviews were recorded and then transcribed\footnote{Transcripts are provided in supplemental data}.  
+
+\subsection{Thematic Analysis}
+To analyze the results, three researchers conducted an inductive and iterative thematic analysis of our interviewees' responses. Two responses were initially coded in a group pilot session. Several generic themes emerged in the data. Each researcher then coded the rest of the interviews individually~\cite{McDonald19}. A group session was then held to consolidate individual annotations and reconcile discrepancies~\cite{Braun06}. Given the direct nature of our questions, conflicts were limited and only pertained to naming the theme category. Such conflicts were resolved after further discussion of the theme. Once the labels were determined, coding proceeded with no conflicts. The analysis concluded in four days. 
+
+\subsection{Results}
+The average age of our developer interviewees is 27.0 [22 - 42] years old, and the average years of experience is 5 [2 - 10] years. The apps cover a broad range of application domains, including productivity, online dating, social networking, and health. Eleven apps were released for the first time after June 2022, and three apps were published before. In what follows, we present our findings.  
+
+\begin{table*}
+\footnotesize 
+\centering
+\renewcommand{\arraystretch}{1.2}
+\caption{Interview Participants Demographics Data.}
+\smallskip 
+\begin{tabular}{l|l|l|l|c}
+\hline
+\textbf{Participant} & \textbf{App. Domain} & \textbf{Release date} & \textbf{Age} & \textbf{Years of Exp.}
+\\\hline \Xhline{1.5\arrayrulewidth}
+\Xhline{1.5\arrayrulewidth}
+\textbf{P\textsubscript{1}}  &	Social Networking	&	Jul-23	&	22	&	2 \\
+\textbf{P\textsubscript{2}}	&	Sharing Economy	&	Feb-24	&	26	&	4 \\
+\textbf{P\textsubscript{3}}	&	Social Media	&	Nov-23	&	22	&	2 \\
+\textbf{P\textsubscript{4}}	&	Productivity&		Jan-22&		32	&	8 \\
+\textbf{P\textsubscript{5}}	&	Productivity&		Aug-21&		42	&	10 \\
+\textbf{P\textsubscript{6}}	&	Lifestyle	&	Mar-23&		23	&	3 \\
+\textbf{P\textsubscript{7}}	&	Health	&	May-23 & 	27		&	6 \\
+\textbf{P\textsubscript{8}}	&	Productivity	&	Mar-22&		26&		4 \\
+\textbf{P\textsubscript{9}}	&	Travel	&	22-Sep&		31	&	7 \\
+\textbf{P\textsubscript{10}} &		Online dating	&	Jun-24 &	22&		2 \\
+\textbf{P\textsubscript{11}}	&	Lifestyle&		Mar-25	&	25	&	3 \\
+\textbf{P\textsubscript{12}}	&	Rental&		Dec-24 &	26&		6 \\ 
+\textbf{P\textsubscript{13}}	&	Entertainment	&	May-25	&	32&		10 \\
+\textbf{P\textsubscript{14}}	&	Social Networking	&	Sep-24	&	23	&	3 \\
+\Xhline{1.5\arrayrulewidth}
+\end{tabular}
+\label{tab:survey}
+\end{table*}
+
+\subsubsection{Awareness of the Policy}
+The majority of our interviewees (N = 9) indicated that they only became aware of the policy during either app submission or update. Four (N = 4) interviewees indicated that they learned about it from social media (e.g., Reddit). Only one interviewee indicated that they learned about the policy from the App Store's newsletter. These results suggest that Apple did not communicate their new policy well with developers, leading to several app rejections and delays. Several (N = 5) interviewees indicated that they had to \textit{``band-aid''} a solution to avoid delaying the release, leading to technical debt that had to be resolved at later releases of the app. An interviewee stated that \textit{``we implemented a quick fix to pass the review. We did not have time for testing until later releases.''}  
+
+\subsubsection{Implementation of account deletion}
+All interviewees indicated that they provided a delete account option. However, as our app analysis revealed, the implementation of the option varied substantially among apps. Only four (N = 4) developers indicated entirely handling the deletion process in-app, while the rest (N = 10) only initiated the process in app but handled the deletion out-of-app, citing reasons related to the process being \textit{``too risky''} or too complex to handle in-app. For instance, several interviewees (N = 3) indicated that their apps shared users' data with third-party services. Deleting users' data from these external systems or creating and testing an automated deletion flow for such apps was described as a \textit{``logistic nightmare.''} Our results also showed that the majority of our interviewees implemented a mechanism for users to verify themselves through emails or text messages to initiate the deletion process. 
+
+\subsubsection{Deleting user data}
+Eleven (N = 11) of our interviewees reported not fully deleting their users' data. Five (N = 5) of these interviewees explained that they only marked the account as \textit{``deleted''} in the database. Several interviewees cited liability concerns as the reason for not fully deleting data. For example, apps that share data with third-party service providers, such as health professionals or the IRS, are legally required to retain certain user data. The developer of an app that connects pet owners to veterinarians noted that they \textit{``are legally required to keep that data.''} Another type of data commonly retained is messages exchanged between users. One interviewee explained that while they did not delete these messages, they mark them as \textit{``From a deleted account.''}
+
+\subsubsection{Views on the policy} Our interview response analysis uncovered four categories of developers' perceptions of the Account Deletion policy and its requirements:
+
+\begin{itemize}
+\item \textbf{Clarity:} The majority of our interviewees (N = 10) view the requirements as being vague, leading to confusion and uncertainty when it comes to the exact expectations of the policy. For example, three interviewees (N = 3) suggested that the policy should provide details on what they consider \textit{easy-to-find} or \textit{straightforward} in different application domains. An interviewee stated that their app was rejected because the delete account option was hard to find, indicating that they \textit{``had to move the Delete Account button around several times''} before they were approved. Four interviewees indicated that they had to communicate with Apple to clarify certain parts of the policy and how it applied to their specific apps. For instance, an interviewee stated that \textit{``we got rejected twice. We emailed Apple to clarify.''} 
+
+Concerns were also raised about the alignment between the policy and regional laws of privacy, especially when it comes to navigating conflicts between Apple's deletion rules and legal retention requirements (e.g., GDPR and HIPAA). Apps dealing with regulated data (e.g., health, finance, legal) must retain user data. A developer with an app that operates internationally indicated facing challenges reconciling Apple's policy with local laws like GDPR, which have specific requirements for data deletion and user rights. The developer stated that \textit{``it took us three weeks to make sure we were compliant in the EU.''} 
+
+\item \textbf{Effectiveness:} Nine (N = 9) interviewees raised concerns about the effectiveness of the policy, indicating that enforcing such requirements can have a limited impact on the state of practice. An interviewee stated that \textit{``most users do not care about deleting their data,''} while another interviewee running an app with 10k+ users indicated that they have never received a delete account request after rolling out the delete account option. An interviewee cited the lack of rigorous policy enforcement as the reason he believed that the requirements \textit{``did not make a difference.''} 
+
+Our interview also exposed a general feeling among developers that app store policies do not carry substantial value for users or developers, only including legal changes that minimize liability for app stores. An interviewee indicated that \textit{``they [Apple] change their policies all the time to protect themselves. We don't keep up.''} Another stated that \textit{``we hardly look at the newsletter. It's mostly irrelevant stuff.''}
+
+\item \textbf{Redundancy:} Several interviewees (N = 3) indicated that the data deletion requirements were redundant, stating that their privacy policies and labels were sufficient to communicate their privacy practices with users. An interviewee stated that \textit{``we declare in our labels the types of data we will be sharing with third-parties.''}  Another stated that \textit{``users should know from the policy and the labels what type of data we collect and retain.''}
+
+\item \textbf{Fairness:} Several interviewees (N = 7) raised concerns about the fairness of the policy, indicating that data retention requirements drastically varied among app domains. For example, in certain domains, implementing a delete account option requires minimum intervention, while for other apps that have complex data pipelines, permanently deleting user data can pose a major change that needed more resources to handle transactions such as subscription management and recurring payments. Concerns were also raised about the fact that enforcing strict in-app deletion mechanisms disproportionately affects small developers who may lack the resources to comply, while larger companies can absorb the costs. An interviewee stated that they \textit{``don't have the resources to have a team dedicated to implementing such a complex option.''}
+
+Other interviewees indicated that the policy was not equally enforced, indicating that some major apps (e.g., social media giants) may receive leniency, while small developers risk app rejection for minor compliance gaps. An interviewee stated that \textit{``we looked at several of the heavy-hitters. None of them fully delete data,''} elaborating that the policy \textit{``adds extra overhead on small creators.''} Another participant stated that their app was rejected even though they replicated the Delete Account sequence from a popular app, stating that, \textit{``we filed multiple appeals, explaining how we copied Instagram delete account sequence.''} In fact, several interviewees indicated that they neglected full compliance due to the lack of equal enforcement by Apple. An interviewee stated that \textit{``I don’t believe it is [the policy] something that applies to everyone.''} 
+\end{itemize}
+
+\subsection{Summary}
+In summary, to answer \textbf{RQ\textsubscript{2}}, our interview revealed that the Account Deletion policy has negatively impacted developers' workflows, causing review delays and app rejections. Additionally, developers found the policy vague, raising concerns about its clarity, fairness, and effectiveness. Efforts to comply with the policy requirements often resulted in technical debt that had to be addressed in later releases. Our interview also showed that while developers provide access to the option in their apps, they do not always fully delete users' data. Concerns are also raised about the requirements being redundant to privacy policies and nutrition labels. 
+
+
+\section{Discussion and Implications}
+\label{sec:discuss}
+As of 2025, user privacy remains a tremendous challenge for mobile app stores. The Account Deletion policy of the Apple App Store is a step in this long-term challenge of balancing users' privacy with apps' data needs. Our work in this paper represents a first of its kind effort to empirically assess the impact of such policy on the state of practice three full years after it went into effect. Our results showed that the policy's effectiveness remains unclear. Apps in the app store vary in their level of compliance with the policy; while some apps fully adhere to the requirements, dark patterns are present in the majority of apps. Developers commonly exploit their knowledge of human psychology to dissuade users from completing the process of deleting their account  (RQ\textsubscript{1}). These results are aligned with pre-policy research on account deletion~\cite{Liu22,Schaffner22}, indicating that enforcing the policy did not have a substantial impact on the state of practice. Our developer interviews (RQ\textsubscript{2}) uncovered several underlying causes of non-compliance with the policy, suggesting that observed inconsistencies may not be accidental, developers face vague, ambiguous, and sometimes redundant policy requirements, which create confusion about what constitutes compliance. In this section, we discuss the implications of these findings on the state of practice and research. 
+
+\subsection{Implications for Policy Design}
+Our findings indicate that non-compliance is largely driven by systemic challenges in policy design and enforcement, rather than mere negligence or disregard for user privacy. Based on these findings, we present several strategies that can help app stores enhance the design of their policy as well as promote compliance. These strategies can be described as follows:  
+
+\paragraph{\textbf{Guidance}} A common theme that appeared in our interview was related to the clarity and exceptions of the policy. Developers frequently cited the vagueness of the policy as a reason for non-compliance. To improve clarity and foster better compliance, Apple can provide developers with comprehensive guidelines that outline both recommended design patterns and explicitly discouraged anti-patterns. Such guidelines can include visual examples of user-friendly deletion flows, such as placing the option prominently in account settings, minimizing friction, and offering transparent information about data retention. Common dark patterns that obscure the deletion option should also be outlined. 
+Given our interviews results, we anticipate that clear and accessible documentation and sample implementations would help developers align with Apple's expectations, reduce policy confusion, and ultimately lead to more consistent and user-respecting app experiences. This would not only protect users' autonomy and privacy but also reduce developers' risk of rejection during app review, thus, fostering a more predictable and trust-centered development environment. 
+
+\paragraph{\textbf{Adaptive Policies}} Our interviews uncovered concerns about the inflexibility of policy requirements and their inability to adapt to various app business models, indicating that a \textit{one-size-fits-all} policy may fail to address the specific data needs of different apps. These findings suggest that the App Store could benefit from more customized account deletion requirements that are tailored to apps' data retention and regulatory obligations. App stores can provide some sort of a service where app developers declare their application domain, data needs, and justify their data retention requirements. The service can then produce a flowchart or a tailored a deletion workflow that fits these needs.
+
+\paragraph{\textbf{Compliance Incentive}} Concerns are also raised about the fairness of the policy or whether it is being enforced equally on app creators, emphasizing the need for more transparency and better enforcement mechanisms. For instance, app stores can use some sort of an incentive system to indicate the level of compliance with the deletion requirements. Apps that fully comply get rewarded with a badge that would appear next to their privacy policy or privacy nutrition labels. The badge can also inform users ahead of installation of the app's data deletion strategies. For apps, the badge can translate to tangible perks, such as priority reviews, fast-track approvals, and better visibility in search rankings for compliant apps. In an extremely competitive app market, these forms of incentives can encourage app developers to revise their Account Deletion option in pursuit of a compliance badge. The system can also be enhanced by considering the consistency between app privacy claims in their privacy policies, privacy labels, and delete account option.
+
+\subsection{Implications for Research}
+Our findings provide a foundation for future HCI and software engineering studies to explore the short- and long-term impacts of app store account deletion policies on developers, users, and the mobile app market. By connecting insights from our app analysis (RQ\textsubscript{1}) and developer interviews (RQ\textsubscript{2}), we identified the some of the potential underlying roots of non-compliance and their consequences, which inform the following directions for future research:
+
+\paragraph{\textbf{Impact on developer workflows}} Our interviews revealed that app store policies are often vague, redundant, and difficult to implement, leading developers to prioritize short-term compliance over maintainable code. These workflow challenges can result in technical debt, review delays, and app rejections. When connected to our app analysis, it becomes clear that many of the observed inconsistencies in deletion implementation, such as hidden options, confusing navigation, or incomplete data removal, stem directly from these policy-driven workflow pressures. Future research can examine how platform policies affect developer practices and identify interventions to reduce unintended consequences, particularly for startups and small teams with limited engineering resources.
+
+%\paragraph{\textbf{Impact on coding strategies and technical implementation}} While our app analysis showed widespread variation in the implementation of account deletion, interviews indicated that developers sometimes deliberately avoid fully deleting data due to ambiguous or burdensome requirements. Future studies could explore static and dynamic code analysis to detect discrepancies between intended design and actual implementation. This line of research can inform the development of automated tools and platform-level frameworks that enable compliant deletion without introducing technical debt or discouraging adoption.
+
+\paragraph{\textbf{User perception and dark patterns}} Our app analysis uncovered dark patterns such as forced action, obstructive discovery, hidden information, and confirmshaming that make account deletion more cumbersome. Future work could investigate how these patterns influence user perception, trust, and privacy behaviors. User studies can explore how users experience deletion flows, whether they understand the consequences of partial deletion, and how interfaces might be redesigned to empower users and reduce manipulative practices. For instance, furure studies can quantify the impacts of different dark patterns on users' behaviors. Such insights can be used to inform develoeprs and app stores about high-risk patterns that should be entirely avoided. 
+
+\paragraph{\textbf{Policy design and platform support}} Our studies highlight systemic challenges in policy clarity, fairness, and enforcement. Future research could examine how app stores can provide clearer guidance, standardized deletion APIs, or verification mechanisms to simplify compliance while ensuring genuine data removal. Such investigations could combine policy analysis, developer experience studies, and platform design experiments to improve transparency, fairness, and effectiveness of privacy regulations in app ecosystems.
+
+\section{Threats to Validity}
+\label{sec:threats}
+This study has several limitations that may impact the validity of our results. A threat to external validity stems from the fact that our analysis included 50 apps across ten App Store categories, which may limit the generalizability of our findings. Nonetheless, sampling ten production apps from the top 100 apps in each category can be sufficient to provide a reasonable representation of industry practices in the domain~\cite{Schaffner22}. Additionally, the process of installing an app, creating an account, and deleting it is time-intensive. Expanding the sample would significantly increase effort and could compromise data integrity. While our sample was sufficient to assess the current state of practice, we acknowledge that our results may vary if different sets of apps are analyzed.
+
+Another threat to external validity is our sample size of 14 developers, which may not fully represent the perspectives of all app iOS developers. However, our inclusion criteria restricted our eligible population to iOS developers who published production-level apps or pushed account deletion after the policy was enforced. Nonetheless, despite the small sample size, prior studies suggest that a sample of 14 developers can be sufficient for identifying key trends in similar research contexts~\cite{Li22-1,McDonald19}. 
+
+Additionally, we focused solely on Apple's App Store Account Deletion policy. Google Play introduced a similar policy in May 2024, stating that \textit{``non-compliant apps may face additional enforcement actions, such as removal from Google Play.''} However, since the policy is still in its early stages, its impact remains uncertain. Future research should investigate how account deletion is implemented across different app stores to provide a more comprehensive analysis.
+
+A threat to internal validity arises from the manual nature of our data analysis. However, manual dataset labeling is a well-established method in qualitative research~\cite{McDonald19}. To enhance validity, we used established evidence in the literature to guide our pattern analysis~\cite{Mathur21}, imposed no time constraints to mitigate fatigue-related errors, and required researchers to document all interactions via screenshots to resolve labeling conflicts. These measures helped maintain data integrity, resulting in a low conflict rate between researchers. Overall, we believe that independent replications of our study should yield similar findings.
+
+
+\section{Conclusion}
+\label{sec:conc}
+In this paper, we investigated the impact of enforcing the App Store Account Deletion policy on the state of practice in the App Store. Using qualitative research methods, we analyzed the delete account option in 50 iOS apps and conducted a survey with 14 app developers to gauge their perception of the policy and uncover the potential underlying reasons for none-compliance. Our results revealed that apps vary substantially in their level of compliance with the discoverability and transparency guidelines of the policy. In addition, various types of dark patterns were detected in the implementation of the option across multiple apps, including using design tactics to steer users away from deleting their accounts. Our interview revealed that while developers provided features for account deletion, the majority of their apps did not fully delete their users' data. Concerns were also raised about the clarity of the policy requirements, their effectiveness, and fairness. 
+
+%Here
+Based on our findings, we suggest several guidelines for policy design. In particular, app stores should provide more details to outline their exact expectations, taking into account the specific data needs of different apps. App developers, on the other hand, should plan out the account deletion pipeline during the design phase to avoid review delays and app rejections. Finally, we suggest that future research should aim to understand the effects of app store policies on developers and users and implement strategies to mitigate their impacts on innovation and fairness in the mobile app market. 
+
+
+
+\bibliographystyle{elsarticle-num}
+\bibliography{IST}
+
+\end{document}
+
+\endinput
+
+
+%Methodological concerns - The protocol described in III.B is not sufficiently detailed, which impairs verifiability and replicability. How were the conflicts resolved? What is the resolution protocol adopted here? Also, it is not clear how the taxonmy of patterns described in p. 4 is obtained: how did authors ensure that saturation was reached and that these are the only clusters of (three) relevant patterns? Finally, in section E ‘discoverability’ the authors report they manually computed the number of interactions required to delete the account. This is problematic as appears as an error prone procedure. Please, discuss the limitations due to this approach.
+
+%Recruitment strategy involved selecting developers that have published at least one update. However, this might results in including developers that never had to deal with issues associated with the deletion of account, thus limiting the representativeness of the pool of participants.
+
+%2. How did the authors validate their interview instrument to ensure its suitability for investigating the topic?
+%3. How long did the interviews take on average (minimum and maximum)?
+%4. When did the authors conduct the interviews (period of time)?
+
+%Similar to the first qualitative study, the authors fail to provide an overview before presenting the details. The authors directly start by reporting details to the individual questions of their interview guide without providing an overview of the identified categories and their frequency in the dataset.
+
+%\begin{table*}
+%\footnotesize 
+%\centering
+%\renewcommand{\arraystretch}{1.2}
+%\caption{Interview responses and the themes identified under the open-ended questions \textbf{Q\textsubscript{1}}, \textbf{Q\textsubscript{2}}, \textbf{Q\textsubscript{3}}, and \textbf{Q\textsubscript{4}}.}
+%\smallskip 
+%\begin{tabular}{l|l|l|p{0.156\textwidth}|p{0.156\textwidth}|p{0.156\textwidth}}
+%\hline
+%\Xhline{1.5\arrayrulewidth}
+%\textbf{Participant} & \textbf{App. Domain} & \textbf{Awareness (\textbf{Q\textsubscript{1}}) } & \textbf{Design pattern (\textbf{Q\textsubscript{2}}) } & \textbf{Deletion (\textbf{Q\textsubscript{3}}) } & \textbf{Perception Q\textsubscript{4}}
+%\\\hline \Xhline{1.5\arrayrulewidth}
+%\textbf{P\textsubscript{1}} & Social networking	& During submission	& Out-of-app	 & No	& Clarity,  Effectiveness, Fairness \\\hline
+%\textbf{P\textsubscript{2}} & Sharing economy	& During submission	& Out-of-app	 & Partially 	& Clarity, Effectiveness, Redundancy \\\hline 
+%\textbf{P\textsubscript{3}} & Social media & 	Social media & 	In-app	& Yes	& Effectiveness  \\\hline
+%\textbf{P\textsubscript{4}} & Productivity & During submission	& Out-of-app & 	Yes	& Clarity \\\hline 
+%\textbf{P\textsubscript{5}} & Productivity 	& During submission	& Out-of-app	 & Partially & 	Clarity, Fairness\\\hline
+%\textbf{P\textsubscript{6}} & Lifestyle	& During submission	& In-app & 	Partially	& Clarity, Fairness \\\hline
+%\textbf{P\textsubscript{7}} & Health	& Social media	& Out-of-app & 	No	& Clarity, Effectiveness, Redundancy  \\\hline
+%\textbf{P\textsubscript{8}} & Productivity &	During submission	& Out-of-app	 & Partially &	Effectiveness, Fairness \\\hline
+%\textbf{P\textsubscript{9}} & Travel	& During submission	& In-app &	Partially	& Redundancy, Effectiveness, Clarity  \\\hline
+%\textbf{P\textsubscript{10}} & Online dating	& App store newsletter & 	Out-of-app	& partially	& Clarity, Fairness \\\hline
+%\end{tabular}
+%
+%\label{tab:survey}
+%\end{table*}
+
+%%
+%% End of file `elsarticle-template-num.tex'.
+

@@ -1,0 +1,39 @@
+# From Policy to Practice: An Empirical Investigation of the App Store Account Deletion Policy
+- submitted to CHI'26
+
+This repository contains the data used to study the current practices of account deletion feature implementation. Our data consists of 50 mobile apps, sampled from ten app store categories. The structure of our data is as follows:
+- [Analysis/feature-discovery.xlsx](./Analysis/feature-discovery.xlsx): contains account deletion feature discovery analysis in three parts:
+  - `feature-naming`: variable names used to denote account deletion feature in our sampled apps.
+  - `feature-distance`: number of clicks required to estimate user effort required to locate the account deletion feature.
+  - `feature-nav-paths`: sequence of pages navigated during the account deletion feature discovery process from an app's home page (the first page as open the app).
+- [Analysis/feature-completion.xlsx](./Analysis/feature-completion.xlsx)
+  - `info-to-users`: lists eight types of account deletion related information provided to users within the apps.
+  - `completion-steps`: number of clicks required to complete intermediate steps (consequences confirmation, user authentication, and reasons for deletion) involved in the account deletion process. 
+  - `in-app-deletion-ack`: breakdown of whether and how apps' acknowledge users' request for account deletion. It includes:
+    - do apps automatically clear the login session and log the user out?
+    - do apps show request confirmation as alerts or notifications or toasts?
+    - do apps allow relogging in immediately after requesting account deletion?
+      - does relogging in creates a new account?
+      - If relogging in simply creates a new account, do apps inform the user of such an action?
+    - do apps allow re-creating a new account with the same account (requested to deleted previously) information ?
+  - `outside-app-ack`: breakdown of whether apps confirmation account deletion requests outside the app, like via email. If so, how informative such confirmation emails are to the user? In other words, does a confirmation email includes
+    - what data will be deleted upon completion of account deletion?
+    - When will the deletion be completed?
+    - How will the app notify users of the account deletion completion?
+    - Where can use call or email to get more information on account deletion or their request status?
+    - Links to external resources, such as FAQ, Help Center, and/or privacy policy, that contain the details of user account deletion.
+- [Analysis/feature-pattern.xlsx](./Analysis/feature-pattern.xlsx) contains the classification of account deletion feature implementation into five patterns.
+  - `granular-steps`: contains different mechanisms employed for sending an account deletion request from apps. 
+    - **Entirely-in-app**: simple clicks within the app do the trick, no need to exit out of the app.
+    - **Email Confirmation link**: apps send a confirmation link to the user's email address. The user confirms deletion by tapping on the link which opens the request in the device's web browser. 
+    - **Send Email (or Reply)**: the user has to send an email to submit a deletion request.
+    - **Privacy Form**: the user submits an account deletion request from a privacy request form. Under CCPA and GDPR, apps are required to provide interfaces for users to exercise their privacy rights like, right to data and right to limit the sell of their personal data. In few apps, we found apps utilizing the same privacy request form to collect account deletion requests from users.
+    - **Link to Privacy Policy**: Under this category, apps open their privacy policy when users click on the account deletion element on the app.
+    - **Call Support**: Apps require users to call the customer support for submitting an account deletion request.
+- [Analysis/dark-pattern.xlsx](./data/Analysis/feature-pattern.xlsx) contains different types of dark patterns adopted for the account deletion UI.
+  - `confirmshaming`: UIs intended to induce emotions of shame, guilt, and fear among users for initiating the deletion.
+  - `nudging`: design choices intended to encourage users to cancel or undo their account deletion requests. 
+  - `discrimination`: account deletion option removed for some users or certain group of users. We viewed this as disparate treatment.
+  - `forced action`: includes complex intermediate steps required to submit deletion requests, which to an extent redirect users' attention from the main goal. Some actions are outside the app.
+  - `obstructive discovery:` involves the absence of the deletion option, use of variant names for deletion feature element and, the feature distance from the app's home page. 
+  - `hidden information`: number of types of information on account deletion users are provided during the deletion process.

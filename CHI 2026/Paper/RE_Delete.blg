@@ -1,0 +1,65 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: RE_Delete.aux
+Reallocating 'name_of_file' (item size: 1) to 15 items.
+The style file: elsarticle-num.bst
+Reallocating 'name_of_file' (item size: 1) to 4 items.
+Database file #1: IST.bib
+Repeated entry---line 499 of file IST.bib
+ : @article{Acquisti15
+ :                    
+I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "Tab:account_deletion_dark_patterns"
+Warning--empty pages in Keymanesh20
+Warning--empty pages in Kelley09
+Warning--empty booktitle in Li22-1
+Warning--empty chapter and pages in Styhre20
+Warning--empty chapter and pages in Lamsweerde09
+Warning--empty pages in Lamsweerde09
+Warning--can't use both author and editor fields in Kitkowska23
+Warning--empty publisher in Kitkowska23
+Warning--empty chapter and pages in Thaler09
+Warning--empty pages in Thaler09
+Warning--there's a number but no series in Mathur21
+You've used 44 entries,
+            2952 wiz_defined-function locations,
+            953 strings with 13699 characters,
+and the built_in function-call counts, 15192 in all, are:
+= -- 1385
+> -- 525
+< -- 19
++ -- 204
+- -- 160
+* -- 963
+:= -- 1952
+add.period$ -- 44
+call.type$ -- 44
+change.case$ -- 40
+chr.to.int$ -- 0
+cite$ -- 55
+duplicate$ -- 550
+empty$ -- 1755
+format.name$ -- 196
+if$ -- 3991
+int.to.chr$ -- 0
+int.to.str$ -- 44
+missing$ -- 47
+newline$ -- 140
+num.names$ -- 46
+pop$ -- 339
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 1083
+stack$ -- 0
+substring$ -- 856
+swap$ -- 173
+text.length$ -- 19
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 11
+while$ -- 134
+width$ -- 46
+write$ -- 370
+(There was 1 error message)
