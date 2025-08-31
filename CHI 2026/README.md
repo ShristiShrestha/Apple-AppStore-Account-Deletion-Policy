@@ -1,7 +1,7 @@
 # From Policy to Practice: An Empirical Investigation of the App Store Account Deletion Policy
 - submitted to CHI'26
 
-This repository contains the data used to study the current practices of account deletion feature implementation. Our data consists of 50 mobile apps, sampled from ten app store categories. The structure of our data is as follows:
+This repository contains the data used to study the current practices of account deletion feature. Our data consists of 50 mobile apps, sampled from ten app store categories. The structure of our data is as follows:
 - [Analysis/feature-discovery.xlsx](./Analysis/feature-discovery.xlsx): contains account deletion feature discovery analysis in three parts:
   - `feature-naming`: variable names used to denote account deletion feature in our sampled apps.
   - `feature-distance`: number of clicks required to estimate user effort required to locate the account deletion feature.
