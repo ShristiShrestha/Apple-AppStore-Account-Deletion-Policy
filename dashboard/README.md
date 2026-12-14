@@ -5,7 +5,7 @@ An interactive, accessible dashboard for this project's supplementary data (`dat
 How 50 iOS apps (10 App Store categories × 5) implement the account deletion option: discovery, request mechanism, intermediate steps, information given, acknowledgement and dark patterns. Also the IRB documents and condensed interview transcripts.
 
 **Local URL:** http://localhost:8602/ (fixed port, always reused)
-**Published URL (after setup):** `https://<github-user>.github.io/<repo-name>/` (see [DEPLOY.md](DEPLOY.md))
+**Published URL:** https://shristishrestha.github.io/Apple-AppStore-Account-Deletion-Policy/ (see [DEPLOY.md](DEPLOY.md))
 
 ## Sections
 

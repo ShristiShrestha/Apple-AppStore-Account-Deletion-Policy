@@ -7,7 +7,7 @@ Supplementary data (`data/Supplement Data.zip`) and its interactive dashboard (`
 | | Address |
 |---|---|
 | **Local** | **http://localhost:8602/** (fixed port, always reused) |
-| GitHub Pages | `https://<github-user>.github.io/<repo-name>/` (once the repo and Pages are set up, see [dashboard/DEPLOY.md](dashboard/DEPLOY.md)) |
+| GitHub Pages | https://shristishrestha.github.io/Apple-AppStore-Account-Deletion-Policy/ (deployed from the `dashboard` branch, see [dashboard/DEPLOY.md](dashboard/DEPLOY.md)) |
 
 ## Run it locally
 
